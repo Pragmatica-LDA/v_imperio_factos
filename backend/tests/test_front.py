@@ -50,25 +50,15 @@ def corpus(fake):
     return a, b, c, d
 
 
-def test_exige_autenticacao(seeded):
-    assert APIClient().get("/api/front/overview/").status_code == 401
+def test_acesso_publico_sem_login(seeded):
+    assert APIClient().get("/api/front/overview/").status_code == 200
 
 
-def test_login_por_token(seeded):
-    get_user_model().objects.create_user("leitor", password="segredo")
-    r = APIClient().post("/api/auth/token/", {"username": "leitor", "password": "segredo"}, format="json")
-    assert r.status_code == 200 and r.json()["token"]
-
-
-def test_login_ignora_sessao_aberta_no_admin(seeded):
-    """Com sessão do admin no browser, o login por token não pode exigir CSRF."""
-    u = get_user_model().objects.create_user("leitor", password="segredo")
-    c = APIClient(enforce_csrf_checks=True)
-    c.force_login(u)
-    r = c.post("/api/auth/token/", {"username": "leitor", "password": "segredo"}, format="json")
-    assert r.status_code == 200 and r.json()["token"]
-    bad = c.post("/api/auth/token/", {"username": "leitor", "password": "x"}, format="json")
-    assert bad.status_code == 400
+def test_token_invalido_nao_bloqueia(seeded):
+    """Um token antigo no browser não pode dar 401 num endpoint público."""
+    c = APIClient()
+    c.credentials(HTTP_AUTHORIZATION="Token invalido")
+    assert c.get("/api/front/overview/").status_code == 200
 
 
 def test_historias_agrupam_por_entidades_salientes(corpus):

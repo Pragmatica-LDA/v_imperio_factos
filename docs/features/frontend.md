@@ -47,18 +47,17 @@ edições, entidades, notícias.
 Tabela paginada com filtros (título, meio, tipo de peça, datas, tema, entidade). Pesquisa rápida no cabeçalho
 (entidades e aliases, temas, títulos).
 
-### Login
-Token DRF via `POST /api/auth/token/` (utilizador Django; `front.LoginView`), guardado no `localStorage`. 401 → volta ao login.
-O login não usa autenticação por sessão: com sessão aberta no admin (os cookies de `localhost` são partilhados entre
-portas) o DRF exigia CSRF e respondia 403.
+### Acesso
+Público, sem login (desde 2026-11-30). Os endpoints `/api/front/*` herdam de `front.PublicView` (`AllowAny`, sem
+autenticação, para um token antigo ou uma sessão do admin nunca darem 401/403). O resto da API (`/api/`, backoffice)
+continua autenticado.
 
 ## Endpoints
-`backend/api/front.py`, só leitura, autenticados:
+`backend/api/front.py`, só leitura, públicos:
 - `GET /api/front/overview/` — tudo da homepage. Pré-calculado pela tarefa periódica `api.tasks.warm_front_overview`
   (60 s, fila `maintenance`), guardado por 2 × `cache.front_s`.
 - `GET /api/front/articles/?q&site&topic&entity&piece_type&since&until&limit&offset`
 - `GET /api/front/articles/<id>/`, `/api/front/entities/<id>/`, `/api/front/topics/<id>/`, `/api/front/search/?q`
-- `POST /api/auth/token/`
 
 ## Ficheiros-chave
 `backend/api/front.py`, `backend/api/tasks.py`, `backend/tests/test_front.py` (11 testes);

@@ -22,8 +22,6 @@ router.register("audit", views.AuditLogViewSet, basename="audit")
 urlpatterns = [
     path("stats/", stats.StatsView.as_view(), name="stats"),
     path("stats/crawl-health/", stats.CrawlHealthView.as_view(), name="crawl-health"),
-    # Login do front-office: utilizador + password → token DRF.
-    path("auth/token/", front.LoginView.as_view(), name="auth-token"),
     path("front/overview/", front.OverviewView.as_view(), name="front-overview"),
     path("front/articles/", front.ArticlesView.as_view(), name="front-articles"),
     path("front/articles/<int:pk>/", front.ArticleDetailView.as_view(), name="front-article"),

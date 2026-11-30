@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { auth, login, useApi } from './api'
+import { useApi } from './api'
 import { SiteTag } from './components/ui'
 import { dateLong } from './format'
 import Archive from './pages/Archive'
@@ -11,17 +11,10 @@ import { href, useRoute } from './router'
 import type { SearchResult } from './types'
 
 export default function App() {
-  const [logged, setLogged] = useState(() => Boolean(auth.get()))
-  useEffect(() => {
-    const out = () => setLogged(false)
-    window.addEventListener('factos:logout', out)
-    return () => window.removeEventListener('factos:logout', out)
-  }, [])
-  if (!logged) return <Login onDone={() => setLogged(true)} />
-  return <Shell onLogout={() => { auth.clear(); setLogged(false) }} />
+  return <Shell />
 }
 
-function Shell({ onLogout }: { onLogout: () => void }) {
+function Shell() {
   const route = useRoute()
   return (
     <div className="paper">
@@ -31,7 +24,6 @@ function Shell({ onLogout }: { onLogout: () => void }) {
           <nav className="mast-nav">
             <a href={href.home()} className={route.name === 'home' ? 'on' : ''}>Agora</a>
             <a href={href.archive()} className={route.name === 'archive' ? 'on' : ''}>Arquivo</a>
-            <button type="button" className="link-btn" onClick={onLogout}>Sair</button>
           </nav>
         </div>
         <div className="mast-main">
@@ -93,30 +85,6 @@ function SearchBox() {
           <a className="search-all" href={href.archive({ q })}>Procurar "{q}" no arquivo →</a>
         </div>
       ) : null}
-    </div>
-  )
-}
-
-function Login({ onDone }: { onDone: () => void }) {
-  const [u, setU] = useState('')
-  const [p, setP] = useState('')
-  const [err, setErr] = useState<string | null>(null)
-  const [busy, setBusy] = useState(false)
-  return (
-    <div className="login-wrap">
-      <form className="login" onSubmit={async (e) => {
-        e.preventDefault()
-        setBusy(true)
-        setErr(null)
-        try { await login(u, p); onDone() } catch (x) { setErr((x as Error).message) } finally { setBusy(false) }
-      }}>
-        <div className="wordmark">Factos<span className="wordmark-dot">.</span></div>
-        <p className="muted">Acesso interno</p>
-        <label>Utilizador<input autoComplete="username" value={u} onChange={(e) => setU(e.target.value)} required /></label>
-        <label>Password<input type="password" autoComplete="current-password" value={p} onChange={(e) => setP(e.target.value)} required /></label>
-        {err && <p className="login-err" role="alert">{err}</p>}
-        <button type="submit" disabled={busy}>{busy ? 'A entrar…' : 'Entrar'}</button>
-      </form>
     </div>
   )
 }

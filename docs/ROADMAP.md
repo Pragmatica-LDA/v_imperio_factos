@@ -3,6 +3,13 @@
 Registo cronológico do que foi sendo feito. Mais recente primeiro.
 Cada entrada resume a sessão; o detalhe vive em `docs/features/<area>.md`.
 
+## 2026-11-30 — Front-office público (sem login)
+Removida a autenticação do front-end: `/api/front/*` passa a `AllowAny` (`front.PublicView`), sai o login por token
+(`/api/auth/token/`, ecrã de login e botão "Sair"). Backoffice e admin continuam autenticados. Primeiro deploy no Coolify
+em curso (Build Pack Docker Compose; variáveis do `.env.coolify.example` obrigatórias).
+- Áreas: [frontend](features/frontend.md#acesso)
+- Commits: —
+
 ## 2026-10-15 — Coolify: Postgres dentro da stack
 O Postgres deixou de ser recurso gerido do Coolify: serviço `db` (pgvector) no `docker-compose.coolify.yml`, volume
 `pgdata`, `POSTGRES_HOST=db` fixo. Backups ficam por fazer (`pg_dump`).

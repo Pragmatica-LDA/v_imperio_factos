@@ -347,15 +347,6 @@ button { font: inherit; cursor: pointer; }
 .pager button { background: none; border: 1.5px solid var(--ink); padding: 6px 14px; }
 .pager button:disabled { opacity: 0.3; cursor: default; }
 
-/* Login ---------------------------------------------------------------------------------------------- */
-.login-wrap { min-height: 100vh; display: grid; place-items: center; }
-.login { width: 340px; display: flex; flex-direction: column; gap: 12px; border-top: 3px double var(--ink); border-bottom: 3px double var(--ink); padding: 26px 0; }
-.login .wordmark { font-size: 4rem; }
-.login label { display: flex; flex-direction: column; gap: 4px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; }
-.login input { padding: 9px 10px; border: 1.5px solid var(--ink); background: #fbf8f2; font: 1rem var(--sans); }
-.login button { background: var(--ink); color: var(--paper); border: 0; padding: 11px; font-weight: 600; letter-spacing: 0.06em; }
-.login-err { color: var(--neg); margin: 0; }
-
 .colophon { margin-top: 60px; padding-top: 12px; border-top: 3px double var(--rule); font-size: 0.72rem; color: var(--muted); text-align: center; }
 
 /* Responsivo ----------------------------------------------------------------------------------------- */

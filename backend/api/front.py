@@ -22,9 +22,9 @@ from django.shortcuts import get_object_or_404
 from django.utils import timezone
 from drf_spectacular.types import OpenApiTypes
 from drf_spectacular.utils import OpenApiParameter, extend_schema
-from rest_framework.authtoken.views import ObtainAuthToken
 from rest_framework.exceptions import ValidationError
 from rest_framework.pagination import LimitOffsetPagination
+from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -383,10 +383,11 @@ def compute_overview(now) -> dict:
     }
 
 
-class LoginView(ObtainAuthToken):
-    """Utilizador + password → token DRF. Sem autenticação por sessão: uma sessão aberta no admin (os cookies de
-    localhost são partilhados entre portas) faria o DRF exigir CSRF e o login falhava com 403."""
+class PublicView(APIView):
+    """Front-office público: só leitura, sem login. Sem autenticação, para um token antigo ou uma sessão do admin
+    nunca darem 401/403."""
 
+    permission_classes = [AllowAny]
     authentication_classes: list = []
 
 
@@ -402,7 +403,7 @@ def warm_overview() -> dict:
     return data
 
 
-class OverviewView(APIView):
+class OverviewView(PublicView):
     @extend_schema(responses=OpenApiTypes.OBJECT)
     def get(self, request):
         """Tudo o que a homepage do front-office precisa (pré-calculado pela tarefa `api.tasks.warm_front_overview`)."""
@@ -414,7 +415,7 @@ class OverviewView(APIView):
 
 # Arquivo --------------------------------------------------------------------------------------------------------
 
-class ArticlesView(APIView):
+class ArticlesView(PublicView):
     @extend_schema(responses=OpenApiTypes.OBJECT, parameters=[
         OpenApiParameter(n, t) for n, t in (("q", OpenApiTypes.STR), ("site", OpenApiTypes.STR),
                                             ("topic", OpenApiTypes.INT), ("entity", OpenApiTypes.INT),
@@ -511,7 +512,7 @@ def related_articles(article, analysis_id: int | None, exclude: set[int]) -> dic
     return {"same_topic": top(same), "other_topics": top(other)}
 
 
-class ArticleDetailView(APIView):
+class ArticleDetailView(PublicView):
     @extend_schema(responses=OpenApiTypes.OBJECT)
     def get(self, request, pk: int):
         """Notícia com análise (entidades, temas, fontes), versões, duplicados e notícias relacionadas."""
@@ -585,7 +586,7 @@ def _articles_of(analysis_filter: Q) -> tuple[dict[int, int], dict]:
     return keep, arts
 
 
-class EntityDetailView(APIView):
+class EntityDetailView(PublicView):
     @extend_schema(responses=OpenApiTypes.OBJECT)
     def get(self, request, pk: int):
         """Entidade: menções ao longo do tempo, sentimento, papéis, entidades e temas associados, notícias."""
@@ -631,7 +632,7 @@ class EntityDetailView(APIView):
         })
 
 
-class TopicDetailView(APIView):
+class TopicDetailView(PublicView):
     @extend_schema(responses=OpenApiTypes.OBJECT)
     def get(self, request, pk: int):
         """Tema: caminho, subtemas, temperatura ao longo do tempo, notícias, entidades e meios."""
@@ -672,7 +673,7 @@ class TopicDetailView(APIView):
         })
 
 
-class SearchView(APIView):
+class SearchView(PublicView):
     @extend_schema(responses=OpenApiTypes.OBJECT, parameters=[OpenApiParameter("q", OpenApiTypes.STR)])
     def get(self, request):
         """Pesquisa rápida para o front-office: entidades (nome e aliases), temas e títulos."""
