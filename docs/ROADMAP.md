@@ -8,7 +8,7 @@ No detalhe da notícia, as entidades ficam sublinhadas onde aparecem (cor pelo p
 também pelo apelido) e os trechos de cada fonte citada ficam realçados, com legenda para ligar/desligar. Contagem de
 menções no texto e aviso das fontes não encontradas. `backend/api/annotate.py`, campo `text_marks`.
 - Áreas: [frontend](features/frontend.md#marcações-no-texto-implementado)
-- Commits: —
+- Commits: 150b908
 
 ## 2026-12-03 — Pesquisa no Typesense
 A pesquisa do front-office (cabeçalho e selector da comparação) passa ao Typesense: ignora acentos ("andre" → André
