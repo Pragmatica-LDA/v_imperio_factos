@@ -207,6 +207,11 @@ OLLAMA_API_KEY = env("OLLAMA_API_KEY", default="")
 FETCH_PROXY_URL = env("FETCH_PROXY_URL", default="https://pricingtool.pragmatica.pt/api/v1/lab/fetch")
 FETCH_PROXY_TOKEN = env("FETCH_PROXY_TOKEN", default="")
 
+# Pesquisa (Typesense): URL interno e API key só no ambiente; prefixo das coleções (isola ambientes no mesmo servidor).
+TYPESENSE_URL = env("TYPESENSE_URL", default="http://typesense:8108")
+TYPESENSE_API_KEY = env("TYPESENSE_API_KEY", default="")
+TYPESENSE_PREFIX = env("TYPESENSE_PREFIX", default="factos_")
+
 LOGIN_URL = "/admin/login/"
 
 # Benchmark de LLMs (app benchmark): timeouts, contexto do Ollama e pasta dos artigos da PoC

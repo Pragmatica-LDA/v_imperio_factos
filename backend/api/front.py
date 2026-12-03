@@ -11,6 +11,7 @@ Indicadores derivados (a análise não tem sentimento global da notícia):
 
 from __future__ import annotations
 
+import logging
 import math
 from collections import Counter, defaultdict
 from datetime import timedelta
@@ -38,6 +39,9 @@ from topics.models import ArticleTopic, Topic, TopicTemperature
 
 SENTIMENT_VALUE = Case(When(sentiment="positivo", then=Value(1.0)), When(sentiment="negativo", then=Value(-1.0)),
                        default=Value(0.0), output_field=FloatField())
+
+
+log = logging.getLogger(__name__)
 
 
 def P(key):
@@ -692,15 +696,30 @@ class SearchView(PublicView):
         q = (request.query_params.get("q") or "").strip()
         if len(q) < 2:
             return Response({"entities": [], "topics": [], "articles": []})
-        ents = (Entity.objects.exclude(status="merged")
-                .filter(Q(canonical_name__icontains=q) | Q(aliases__alias__icontains=q)).distinct()
-                .annotate(n=Count("mentions", distinct=True)).order_by("-n")[:8])
-        topics = Topic.objects.exclude(status="merged").filter(name__icontains=q).order_by("-temperature")[:6]
-        arts = list(_active_articles().filter(title__icontains=q).order_by("-t")[:8])
+        from api import search
+
+        try:
+            ids = search.search(q)
+            by_id = lambda qs, key: sorted(qs, key=lambda o: key.index(o.pk))  # noqa: E731
+            ents = by_id(Entity.objects.filter(pk__in=ids["entities"]).exclude(status="merged")
+                         .annotate(n=Count("mentions", distinct=True)), ids["entities"])
+            topics = by_id(Topic.objects.filter(pk__in=ids["topics"]).exclude(status="merged"), ids["topics"])
+            arts = by_id(_active_articles().filter(pk__in=ids["articles"]), ids["articles"])
+            engine = "typesense"
+        except search.SearchUnavailable as exc:
+            # Sem Typesense: pesquisa no Postgres (sem tolerância a erros nem a acentos).
+            log.warning("pesquisa: %s; a usar o Postgres", exc)
+            ents = (Entity.objects.exclude(status="merged")
+                    .filter(Q(canonical_name__icontains=q) | Q(aliases__alias__icontains=q)).distinct()
+                    .annotate(n=Count("mentions", distinct=True)).order_by("-n")[:8])
+            topics = Topic.objects.exclude(status="merged").filter(name__icontains=q).order_by("-temperature")[:6]
+            arts = list(_active_articles().filter(title__icontains=q).order_by("-t")[:8])
+            engine = "postgres"
         return Response({
             "entities": [{"id": e.pk, "name": e.canonical_name, "type": e.type, "n": e.n} for e in ents],
             "topics": [{"id": t.pk, "name": t.name, "temperature": round(t.temperature, 3)} for t in topics],
             "articles": enrich(arts),
+            "engine": engine,
         })
 
 

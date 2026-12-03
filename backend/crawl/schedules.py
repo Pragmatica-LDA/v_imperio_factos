@@ -10,6 +10,7 @@ PERIODIC = [
     ("Temas: temperatura", "topics.tasks.recompute_temperature", "maintenance", 900),
     ("Análise: retomar pendentes", "analysis.tasks.drain_pending", "analysis", 300),
     ("Front-office: pré-calcular o overview", "api.tasks.warm_front_overview", "maintenance", 60),
+    ("Pesquisa: sincronizar o Typesense", "api.tasks.sync_search", "maintenance", 120),
 ]
 
 

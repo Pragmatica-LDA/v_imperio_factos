@@ -47,6 +47,21 @@ edições, entidades, notícias.
 Tabela paginada com filtros (título, meio, tipo de peça, datas, tema, entidade). Pesquisa rápida no cabeçalho
 (entidades e aliases, temas, títulos).
 
+
+### Pesquisa (Typesense)
+- **O quê**: a pesquisa do cabeçalho e do selector de entidades (`/api/front/search/?q`) usa o **Typesense**: ignora
+  acentos ("andre" → André Ventura, "luis montenegro" → Luís Montenegro), tolera erros ("montenrgro" → Luís Montenegro)
+  e procura por prefixo enquanto se escreve. Entidades por nome e aliases (nome pesa 2×, desempate pelo nº de menções),
+  temas (desempate pela temperatura) e títulos (desempate pela data). A resposta traz `engine` (`typesense`/`postgres`).
+- **Índice** (`backend/api/search.py`): coleções `factos_entities`, `factos_topics`, `factos_articles`
+  (`TYPESENSE_PREFIX`). A tarefa `api.tasks.sync_search` (2 min, fila `maintenance`) faz upsert de todas as entidades e
+  temas e das notícias novas ou com versão nova; fundidas e notícias não activas filtram-se na pesquisa.
+  `manage.py search_reindex` apaga e reconstrói tudo (`--sync` só sincroniza); ~2 s para 4 mil entidades e mil notícias.
+- **Fallback**: se o Typesense falhar (ou `search.enabled=false`, ou sem `TYPESENSE_API_KEY`), a pesquisa volta ao
+  Postgres (`icontains`, sem tolerância a erros nem a acentos) e o erro fica no log.
+- **Parâmetros**: `search.num_typos` (2), `search.min_len_1typo` (4), `search.min_len_2typo` (7), `search.*_limit`,
+  `search.timeout_s`, `search.import_batch`.
+- **Adicionado/alterado em**: 2026-12-03.
 ### Comparar (`#/comparar`, `#/comparar/<id>`)
 Comparação de entidades lado a lado (`pages/Compare.tsx`); mínimo, máximo, período por omissão e máximo de dias vêm
 de `limits` (`/compare/` e `/comparisons/`, parâmetros `compare.*`) e o tom médio é pintado com `thresholds.tone`. Estado no URL (`?e=12,34&days=30` ou

@@ -42,6 +42,8 @@ x-backend: &backend
     LLM_MAX_RETRIES: ${LLM_MAX_RETRIES:-2}
     FETCH_PROXY_URL: ${FETCH_PROXY_URL:-https://pricingtool.pragmatica.pt/api/v1/lab/fetch}
     FETCH_PROXY_TOKEN: ${FETCH_PROXY_TOKEN:-}
+    TYPESENSE_URL: http://typesense:8108
+    TYPESENSE_API_KEY: ${TYPESENSE_API_KEY}
     RAW_HTML_ROOT: /data/raw
   volumes:
     - raw_html:/data/raw
@@ -138,6 +140,23 @@ services:
       start_period: 20s
     restart: unless-stopped
 
+  # Pesquisa do front-office (entidades, temas, títulos): tolerância a erros e acentos. Índice reconstruível
+  # (manage.py search_reindex), por isso o volume não precisa de backup.
+  typesense:
+    image: typesense/typesense:28.0
+    command: --data-dir /data --api-key=${TYPESENSE_API_KEY} --enable-cors=false
+    volumes:
+      - typesense:/data
+    labels:
+      - coolify.expose=false
+      - coolify.managed=true
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/8108' || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
   # Broker do Celery: sem eviction e com AOF, para nunca perder tarefas.
   redis-broker:
     image: redis:8.8.3-alpine
@@ -171,6 +190,7 @@ services:
     restart: unless-stopped
 
 volumes:
+  typesense:
   pgdata:
   raw_html:
   redisbroker:

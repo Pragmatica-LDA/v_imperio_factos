@@ -3,6 +3,13 @@
 Registo cronológico do que foi sendo feito. Mais recente primeiro.
 Cada entrada resume a sessão; o detalhe vive em `docs/features/<area>.md`.
 
+## 2026-12-03 — Pesquisa no Typesense
+A pesquisa do front-office (cabeçalho e selector da comparação) passa ao Typesense: ignora acentos ("andre" → André
+Ventura) e tolera erros ("montenrgro" → Luís Montenegro). Serviço novo nos dois compose, sincronização periódica
+(`api.tasks.sync_search`), `manage.py search_reindex`, fallback para o Postgres. Parâmetros `search.*`.
+- Áreas: [frontend](features/frontend.md#pesquisa-typesense) · [arquitectura](features/arquitectura.md)
+- Commits: —
+
 ## 2026-12-03 — Comparar entidades, notícias iguais entre meios, meios dinâmicos
 - **Comparar** (`#/comparar`, `/api/front/compare/`): 2–6 entidades num período (notícias, quota de atenção, tom, por
   meio, série diária sobreposta, temas partilhados, tipos de peça, papéis, notícias em comum). Estado no URL, partilhável.

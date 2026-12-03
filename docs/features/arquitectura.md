@@ -34,6 +34,7 @@ o CLI, o agente de gestão e o front-end React usam todos a mesma API.
   | `db` | `pgvector/pgvector:0.8.7-pg18-trixie` | Postgres 18 + pgvector; extensão activada pela migração `core.0001_vector_extension` |
   | `redis-broker` | `redis:8.8.3-alpine` | broker do Celery: `noeviction` + AOF, volume persistente |
   | `redis-cache` | `redis:8.8.3-alpine` | cache do front-office: `allkeys-lru`, sem persistência, `maxmemory` configurável |
+  | `typesense` | `typesense/typesense:28.0` | pesquisa do front-office (acentos e erros); volume `typesense`, porta 8118 no host; índice reconstruível ([frontend](frontend.md#pesquisa-typesense)) |
   | `migrate` | `manage.py migrate` | one-shot; backend, workers e beat só arrancam depois de terminar com sucesso |
   | `backend` | `runserver` (dev) | imagem `factos-backend` (Python 3.13-slim); gunicorn é o `CMD` por omissão da imagem |
   | `worker-crawl` | `celery worker -Q discovery,crawl,revisits,maintenance` | concorrência em `CELERY_CRAWL_CONCURRENCY` |
@@ -66,7 +67,7 @@ o CLI, o agente de gestão e o front-end React usam todos a mesma API.
 - **Serviços**: `nginx` (build do React + proxy de `/api`, `/admin`, `/dashboard`, `/static` para o Django;
   `docker/nginx/`), `migrate` (uma vez por deploy: migrate, ensure_superuser, bootstrap), `backend` (gunicorn,
   healthcheck em `/api/health/`), `worker-crawl`, `worker-analysis`, `beat`, `redis-broker` (AOF, noeviction),
-  `redis-cache` (LRU), `db`. Volume `raw_html` partilhado em `/data/raw`.
+  `redis-cache` (LRU), `typesense` (pesquisa; API key em `TYPESENSE_API_KEY`), `db`. Volume `raw_html` partilhado em `/data/raw`.
 - **Postgres**: serviço `db` da própria stack (`pgvector/pgvector:0.8.7-pg18-trixie`, volume `pgdata`, healthcheck
   `pg_isready`); `POSTGRES_HOST=db` fixo no compose. Backups não vêm do Coolify: fazer `pg_dump` por fora.
 - **Imagem do backend**: `backend/Dockerfile.coolify` (multi-stage, `collectstatic` no build, utilizador sem privilégios);
@@ -80,7 +81,7 @@ o CLI, o agente de gestão e o front-end React usam todos a mesma API.
   admin `/admin/`). Configuração no Coolify: Build Pack **Docker Compose** (não Dockerfile), Base Directory `/`,
   Docker Compose Location `/docker-compose.coolify.yml`; domínio no serviço `nginx`; `DJANGO_ALLOWED_HOSTS` e
   `DJANGO_CSRF_TRUSTED_ORIGINS` com o domínio (sem o CSRF o admin recusa gravar). Variáveis obrigatórias: `POSTGRES_*`
-  (sem password o `db` sai logo e o deploy falha por "unhealthy"), `DJANGO_SECRET_KEY`, superuser, `OLLAMA_API_KEY` e
+  (sem password o `db` sai logo e o deploy falha por "unhealthy"), `DJANGO_SECRET_KEY`, superuser, `OLLAMA_API_KEY`, `TYPESENSE_API_KEY` e
   `FETCH_PROXY_TOKEN`. Mudar variáveis exige Redeploy.
 - **Numa BD nova** os parâmetros `llm.*` nascem com os valores do código (`anthropic` / `claude-haiku-5-5`): mudar para
   `ollama` / `gemma4:31b` no admin (ver [analise](analise.md)).

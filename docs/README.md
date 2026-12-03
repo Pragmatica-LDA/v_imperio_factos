@@ -29,7 +29,7 @@ Implementado e ligado de ponta a ponta (tarefas Celery) até duplicados, tempera
 enriquecimento e a detecção de IA dedicada; o front-end inicial já existe. Ver [ROADMAP](ROADMAP.md).
 
 ## Stack
-Django 6.0 + DRF (backend), React 19 + Vite (frontend), Celery + beat (tarefas), Redis (broker e cache, instâncias separadas),
+Django 6.0 + DRF (backend), React 19 + Vite (frontend), Celery + beat (tarefas), Redis (broker e cache, instâncias separadas), Typesense (pesquisa),
 Postgres 18 + pgvector, httpx (crawl), LLM gemma4:31b no Ollama Cloud (análise; trocável por parâmetro). Tudo em Docker Compose (`docker compose up --build`). API-first e gestão por agentes
 via CLI + skill. Detalhe e propostas por confirmar em [arquitectura](features/arquitectura.md).
 
