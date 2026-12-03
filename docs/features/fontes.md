@@ -48,7 +48,11 @@ Detalhe em [docs/sites/](../sites/) e [parsers](parsers.md).
 - **Público**: bloqueia explicitamente cerca de 150 bots de IA, **incluindo o Claude Code**. Os agentes Claude não
   fazem pedidos ao publico.pt (trocar o User-Agent seria evasão). O crawl é corrido pelo utilizador, com o
   crawler dele; as amostras são fornecidas por ele em `sites/`.
-- **Adicionado/alterado em**: 2026-10-13.
+- **Servidor (Coolify)**: o Público responde 403 a todos os pedidos vindos do IP do servidor (localmente dava 200).
+  Decisão do utilizador (2026-12-03): sites bloqueados no servidor passam a ler pelo proxy ([crawl](crawl.md#leitura-por-proxy-implementado)),
+  com User-Agent de browser. Isto contorna o bloqueio do site; o risco legal fica para a fase legal
+  ([README](../README.md#adiado)). Os agentes Claude continuam a não fazer pedidos ao publico.pt.
+- **Adicionado/alterado em**: 2026-10-13; 2026-12-03.
 
 ### Pontos de entrada e cadências (implementado)
 - **Seed** (`sources/seed.py`, aplicado por `manage.py bootstrap`):
@@ -72,7 +76,7 @@ Detalhe em [docs/sites/](../sites/) e [parsers](parsers.md).
   a [análise](analise.md) liga-a directamente à entidade desse meio.
 
 ## Modelo de dados
-- **Site**: slug, parser_module, min_delay_s, skip_premium_on_discovery, entity (FK), activo.
+- **Site**: slug, parser_module, `fetch_via` (direct | proxy), min_delay_s, skip_premium_on_discovery, entity (FK), activo.
 - **EntryPoint**: site, kind, URL, interval_s, next_run_at, config.
 - **DiscoveryRun**: entry point, contadores (found, excluded, new, updated, skipped_old, error, urls_fetched), timestamps.
 

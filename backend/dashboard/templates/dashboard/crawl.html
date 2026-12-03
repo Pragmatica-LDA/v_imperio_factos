@@ -237,7 +237,7 @@
     const rows = data.results || [];
     document.getElementById("fetches-table").innerHTML = rows.length ? `
       <table><thead><tr><th>Data</th><th>Site</th><th>Artigo</th><th class="num">HTTP</th><th>Resultado</th>
-        <th>Qualidade</th><th>Motivo</th><th class="num">ms</th></tr></thead><tbody>
+        <th>Qualidade</th><th>Motivo</th><th>Via</th><th class="num">ms</th></tr></thead><tbody>
       ${rows.map((f) => {
         const url = f.final_url || f.url;
         const status = f.http_status ?? "—";
@@ -249,7 +249,7 @@
             <a href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="Abrir no site" aria-label="Abrir no site">↗</a></td>
           <td class="num ${httpBad ? "kind-error" : ""}">${esc(status)}</td>
           <td class="${OUTCOME_BAD.has(f.outcome) ? "kind-error" : ""}">${esc(OUTCOME_LABEL[f.outcome] || f.outcome)}</td>
-          <td>${quality}</td><td>${esc(REASON_LABEL[f.reason] || f.reason)}</td>
+          <td>${quality}</td><td>${esc(REASON_LABEL[f.reason] || f.reason)}</td><td>${esc(f.via || "direct")}</td>
           <td class="num">${esc(f.duration_ms ?? "—")}</td></tr>`;
       }).join("")}
       </tbody></table>` : `<div class="empty">Ainda não há leituras.</div>`;

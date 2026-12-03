@@ -97,6 +97,7 @@ class Fetch(models.Model):
     redirect_chain = models.JSONField(default=list, blank=True)
     raw_path = models.CharField(max_length=500, blank=True)
     duration_ms = models.PositiveIntegerField(null=True, blank=True)
+    via = models.CharField(max_length=10, default="direct", help_text="direct | proxy (Site.fetch_via na altura)")
     outcome = models.CharField(max_length=20, choices=OUTCOME_CHOICES, db_index=True)
     error = models.TextField(blank=True)
     # Diagnóstico da extracção (crawl/quality.py): campos em falta, corpo curto, ruído…

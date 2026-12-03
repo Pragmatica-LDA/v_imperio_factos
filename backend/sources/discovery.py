@@ -31,8 +31,8 @@ def expand_urls(ep: EntryPoint, now=None) -> list[str]:
 
 def _get(ep: EntryPoint, url: str, run: DiscoveryRun) -> http.HttpResult | None:
     ratelimit.acquire_blocking(ep.site)
-    res = http.get(url)
-    run.urls_fetched.append({"url": url, "status": res.status, "ms": res.duration_ms})
+    res = http.get(url, site=ep.site)
+    run.urls_fetched.append({"url": url, "status": res.status, "ms": res.duration_ms, "via": res.via})
     kind = http.failure_kind(res)
     if kind or res.status != 200:
         failures.record(url=url, kind=kind or "http_other", http_status=res.status,

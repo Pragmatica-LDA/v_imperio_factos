@@ -64,6 +64,23 @@ página, guarda-a completa e extrai apenas o artigo. É o ponto de entrada de ca
 - **Estados do `Article`**: discovered | active | out_of_scope | deleted | failed.
 - **Adicionado/alterado em**: 2026-10-13.
 
+### Leitura por proxy (implementado)
+- **O quê**: `Site.fetch_via` = `direct` (omissão) | `proxy`, editável no admin (lista de Sites). Com `proxy`, a
+  descoberta e as leituras desse site passam pela API lab/fetch da Pricing Tool (`FETCH_PROXY_URL`, token em
+  `FETCH_PROXY_TOKEN`, só no ambiente); `crawl/http.py` `get_via_proxy`. Os sites que funcionam directos ficam directos.
+- **Tradução da resposta**: o status do site vem em `session.status_code` (o envelope responde 502 quando o site falha,
+  404 incluído). Erros do próprio proxy (token, limites, indisponível) são falhas `network`, nunca um 403 do site.
+  Timeout próprio: `crawl.proxy_timeout_s` (90 s). `Fetch.via` e `DiscoveryRun.urls_fetched[].via` registam o caminho;
+  o dashboard mostra a coluna "Via".
+- **Limitações**: o proxy segue redirects sem devolver a cadeia nem o URL final, por isso nesses sites perde-se a detecção
+  de apagamento por redirect e o registo de URLs novos por 301 (404/410 continuam a contar). O proxy usa um User-Agent de
+  browser (Chrome Android), não o `crawl.user_agent`.
+- **Limites e custo do serviço**: 1000 pedidos/hora, 100 000/mês; ~0,0002 € por artigo e ~0,0007 € por homepage. JN +
+  Público no proxy ≈ 2400 pedidos/dia (~72 000/mês). Uso: `GET <base>/lab/usage`.
+- **Testado** (2026-12-03): JN pelo proxy dá a mesma extracção que directo (homepage com 105 itens; artigo com 9 blocos e
+  636 palavras, sem erros de qualidade). 8 testes em `tests/test_proxy.py`.
+- **Adicionado/alterado em**: 2026-12-03.
+
 ### Falhas técnicas
 - **O quê**: timeouts, 5xx, 403/429 e bloqueios **não** são dados editoriais. Vão para `TechnicalFailure`, com retry e backoff
   (`failures.backoff_s`, máximo `failures.max_attempts`); `sweep_failures` corre a cada 5 min. Reenvio manual em `POST /api/failures/<id>/retry`.
@@ -72,7 +89,7 @@ página, guarda-a completa e extrai apenas o artigo. É o ponto de entrada de ca
 ## Modelo de dados
 - **Article**: site, ID interno, status, `next_revisit_at`, `revisit_reason`, `revisit_topic`, `late_revisit_done`, `version_count`, `change_ratio_total`.
 - **ArticleURL**: artigo, URL, tipo (canónico, alias, redirect).
-- **Fetch**: artigo, timestamp, HTTP, URL final, `outcome`, `quality` + `quality_ok`, `raw_path`.
+- **Fetch**: artigo, timestamp, HTTP, URL final, `via` (direct | proxy), `outcome`, `quality` + `quality_ok`, `raw_path`.
 - **HomepageAppearance**: artigo, zona, posição, timestamp.
 - **TechnicalFailure**: fetch, tipo de erro, nº de tentativas, estado.
 

@@ -35,7 +35,7 @@ def fetch_article(self, article_id: int, reason: str = "new") -> dict:
     if not conn.set(lock, 1, nx=True, ex=FETCH_LOCK_S):
         return {"skipped": "leitura já em curso"}
     try:
-        res = http.get(article.canonical_url)
+        res = http.get(article.canonical_url, site=article.site)
         fetch = process_fetch(article, reason, res)
     finally:
         conn.delete(lock)

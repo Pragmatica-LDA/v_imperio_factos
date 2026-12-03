@@ -1,4 +1,8 @@
-"""Cliente HTTP do crawl. Segue redirects à mão para guardar a cadeia (301 vs 302 importa nas versões)."""
+"""Cliente HTTP do crawl. Segue redirects à mão para guardar a cadeia (301 vs 302 importa nas versões).
+
+Sites com `fetch_via = "proxy"` passam pela API lab/fetch (FETCH_PROXY_URL). O proxy segue os redirects sozinho e não
+devolve a cadeia nem o URL final: nesses sites perde-se a detecção de apagamento por redirect e o registo de URLs novos
+por 301 (404/410 continuam a contar)."""
 
 from __future__ import annotations
 
@@ -7,6 +11,8 @@ from dataclasses import dataclass, field
 from urllib.parse import urljoin
 
 import httpx
+
+from django.conf import settings
 
 from core import parameters
 
@@ -23,6 +29,8 @@ class HttpResult:
     duration_ms: int = 0
     error_kind: str | None = None   # timeout | network | too_large
     error: str = ""
+    via: str = "direct"             # direct | proxy
+    meta: dict = field(default_factory=dict)   # proxy: custo, bytes, user agent… (não vai para a BD)
 
     @property
     def permanent_redirect(self) -> bool:
@@ -37,7 +45,9 @@ def _headers() -> dict:
     }
 
 
-def get(url: str, client: httpx.Client | None = None) -> HttpResult:
+def get(url: str, client: httpx.Client | None = None, site=None) -> HttpResult:
+    if site is not None and getattr(site, "fetch_via", "direct") == "proxy":
+        return get_via_proxy(url)
     timeout = float(parameters.get("crawl.timeout_s"))
     max_bytes = int(parameters.get("crawl.max_bytes"))
     own = client is None
@@ -66,6 +76,50 @@ def get(url: str, client: httpx.Client | None = None) -> HttpResult:
         res.error_kind, res.error = "timeout", str(exc) or "timeout"
     except httpx.HTTPError as exc:
         res.error_kind, res.error = "network", f"{type(exc).__name__}: {exc}"
+    finally:
+        res.duration_ms = int((time.monotonic() - started) * 1000)
+        if own:
+            client.close()
+    return res
+
+
+def get_via_proxy(url: str, client: httpx.Client | None = None) -> HttpResult:
+    """Leitura pela API lab/fetch. O status do site vem em `session.status_code`; o envelope responde 502 quando o
+    site falha (404 incluído). Erros do próprio proxy (auth, limites, indisponível) são falhas de rede, nunca 403."""
+    res = HttpResult(url=url, via="proxy", final_url=url)
+    if not settings.FETCH_PROXY_TOKEN:
+        res.error_kind, res.error = "network", "proxy: FETCH_PROXY_TOKEN vazio"
+        return res
+    own = client is None
+    client = client or httpx.Client(timeout=float(parameters.get("crawl.proxy_timeout_s")))
+    started = time.monotonic()
+    try:
+        resp = client.post(settings.FETCH_PROXY_URL, json={"url": url},
+                           headers={"Authorization": f"Token {settings.FETCH_PROXY_TOKEN}"})
+        try:
+            body = resp.json()
+        except ValueError:
+            body = {}
+        session = body.get("session") if isinstance(body, dict) else None
+        if not isinstance(session, dict) or session.get("status_code") is None:
+            detail = (body.get("error") or body.get("detail")) if isinstance(body, dict) else None
+            res.error_kind, res.error = "network", f"proxy: HTTP {resp.status_code} {detail or resp.text[:200]}"
+            return res
+        res.status = int(session["status_code"])
+        meta = session.get("fetch_metadata") or {}
+        res.meta = {k: meta.get(k) for k in ("proxy_provider", "user_agent", "wire_bytes", "cost_eur")
+                    if meta.get(k) is not None}
+        html = session.get("html_content") or ""
+        if len(html.encode()) > int(parameters.get("crawl.max_bytes")):
+            res.error_kind, res.error = "too_large", f"{len(html.encode())} bytes"
+        else:
+            res.text = html
+        if res.status != 200 and body.get("error"):
+            res.error = body["error"]
+    except httpx.TimeoutException as exc:
+        res.error_kind, res.error = "timeout", f"proxy: {exc or 'timeout'}"
+    except httpx.HTTPError as exc:
+        res.error_kind, res.error = "network", f"proxy: {type(exc).__name__}: {exc}"
     finally:
         res.duration_ms = int((time.monotonic() - started) * 1000)
         if own:

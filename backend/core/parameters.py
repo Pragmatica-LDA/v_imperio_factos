@@ -18,6 +18,7 @@ DEFAULTS: dict[str, tuple[object, str]] = {
     "crawl.timeout_s": (30, "Timeout de cada pedido HTTP (segundos)"),
     "crawl.default_min_delay_s": (1.0, "Intervalo mínimo entre pedidos ao mesmo site, se o site não definir outro"),
     "crawl.max_bytes": (10_000_000, "Tamanho máximo de uma resposta HTTP"),
+    "crawl.proxy_timeout_s": (90, "Timeout de cada pedido pelo proxy (segundos; o proxy é mais lento)"),
     # Descoberta
     "discovery.max_item_age_h": (24, "Itens descobertos mais antigos que isto são ignorados (sem backfill)"),
     "discovery.tick_batch": (50, "Máximo de pontos de entrada postos na fila por tick"),

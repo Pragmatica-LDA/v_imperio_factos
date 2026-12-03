@@ -140,7 +140,8 @@ def process_fetch(article: Article, reason: str, res: http.HttpResult) -> Fetch:
     now = timezone.now()
     site = article.site
     fetch = Fetch(article=article, url=res.url, reason=reason, http_status=res.status,
-                  final_url=res.final_url, redirect_chain=res.chain, duration_ms=res.duration_ms)
+                  final_url=res.final_url, redirect_chain=res.chain, duration_ms=res.duration_ms,
+                  via=res.via)
 
     kind = http.failure_kind(res)
     if kind:

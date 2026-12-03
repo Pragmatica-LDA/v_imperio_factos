@@ -3,6 +3,14 @@
 Registo cronológico do que foi sendo feito. Mais recente primeiro.
 Cada entrada resume a sessão; o detalhe vive em `docs/features/<area>.md`.
 
+## 2026-12-03 — Leitura por proxy, por site
+`Site.fetch_via` (direct | proxy): os sites bloqueados no servidor (Público dá 403 ao IP do Coolify) lêem pela API lab/fetch
+da Pricing Tool (`FETCH_PROXY_URL`, `FETCH_PROXY_TOKEN`); os outros ficam directos. `Fetch.via` e coluna "Via" no
+dashboard. Testado com o JN (extracção igual à leitura directa). Limitação: sem cadeia de redirects nesses sites.
+Primeiro deploy no Coolify a funcionar, com análise no Ollama (`gemma4:31b`).
+- Áreas: [crawl](features/crawl.md#leitura-por-proxy-implementado) · [fontes](features/fontes.md#robotstxt-e-acesso)
+- Commits: —
+
 ## 2026-11-30 — Front-office público (sem login)
 Removida a autenticação do front-end: `/api/front/*` passa a `AllowAny` (`front.PublicView`), sai o login por token
 (`/api/auth/token/`, ecrã de login e botão "Sair"). Backoffice e admin continuam autenticados. Primeiro deploy no Coolify

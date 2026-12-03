@@ -12,8 +12,9 @@ class EntryPointInline(admin.TabularInline):
 
 @admin.register(Site)
 class SiteAdmin(admin.ModelAdmin):
-    list_display = ["slug", "name", "parser_module", "active", "skip_premium_on_discovery", "min_delay_s"]
-    list_filter = ["active", "parser_module"]
+    list_display = ["slug", "name", "parser_module", "active", "fetch_via", "skip_premium_on_discovery", "min_delay_s"]
+    list_filter = ["active", "fetch_via", "parser_module"]
+    list_editable = ["fetch_via"]
     search_fields = ["slug", "name", "base_url"]
     raw_id_fields = ["entity"]
     inlines = [EntryPointInline]

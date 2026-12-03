@@ -9,6 +9,10 @@ class Site(models.Model):
     base_url = models.URLField()
     parser_module = models.CharField(max_length=50)
     active = models.BooleanField(default=True)
+    FETCH_VIA_CHOICES = [("direct", "Directo"), ("proxy", "Proxy (FETCH_PROXY_URL)")]
+    fetch_via = models.CharField(
+        max_length=10, choices=FETCH_VIA_CHOICES, default="direct",
+        help_text="Como se fazem os pedidos HTTP a este site (descoberta e leituras)")
     skip_premium_on_discovery = models.BooleanField(
         default=False, help_text="Premium marcado na descoberta não é descarregado (o site corta o texto)")
     min_delay_s = models.FloatField(null=True, blank=True, help_text="Intervalo mínimo entre pedidos (vazio = parâmetro global)")

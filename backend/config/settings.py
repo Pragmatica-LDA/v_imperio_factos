@@ -203,6 +203,10 @@ OPENAI_BASE_URL = env("OPENAI_BASE_URL", default="")
 OLLAMA_BASE_URL = env("OLLAMA_BASE_URL", default="") or "https://ollama.com"
 OLLAMA_API_KEY = env("OLLAMA_API_KEY", default="")
 
+# Proxy de leitura (Site.fetch_via = "proxy"): API lab/fetch da Pricing Tool; o token fica só no ambiente.
+FETCH_PROXY_URL = env("FETCH_PROXY_URL", default="https://pricingtool.pragmatica.pt/api/v1/lab/fetch")
+FETCH_PROXY_TOKEN = env("FETCH_PROXY_TOKEN", default="")
+
 LOGIN_URL = "/admin/login/"
 
 # Benchmark de LLMs (app benchmark): timeouts, contexto do Ollama e pasta dos artigos da PoC
