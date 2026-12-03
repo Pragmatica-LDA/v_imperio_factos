@@ -1,6 +1,6 @@
 # Duplicados — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Muitas notícias são takes da Lusa ou press releases publicados quase iguais em vários meios. Sem os agrupar, o

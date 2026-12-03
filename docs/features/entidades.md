@@ -1,6 +1,6 @@
 # Entidades — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Tudo o que pode ser referenciado numa notícia: pessoas, partidos, governo, tribunais, PSP, empresas (ex.: Sony),
@@ -44,6 +44,11 @@ papéis e, se for pública, tem uma timeline própria enriquecida por um agente 
 ### Localização geográfica
 - **O quê**: locais normalizados com hierarquia freguesia > concelho > distrito. Permite análises como "crimes em
   Lisboa vs Porto".
+
+### Comparação de entidades (implementado)
+- Comparar 2–6 entidades num período no front-office (`#/comparar`) e análises comparativas guardadas
+  (`entities.Comparison`). Detalhe em [frontend](frontend.md) e [backoffice](backoffice.md#análises-comparativas-implementado).
+- **Adicionado/alterado em**: 2026-12-03.
 
 ## Modelo de dados
 Conceptual:

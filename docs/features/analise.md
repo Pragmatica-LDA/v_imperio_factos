@@ -1,6 +1,6 @@
 # Análise da notícia — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Corre em cada versão de cada notícia e produz a catalogação estruturada: entidades e papéis, sentimento por
@@ -137,6 +137,9 @@ Conceptual:
 - Conjunto de notícias anotadas à mão para validar.
 
 ## Notas e limitações
+- Em produção (Coolify) o provider é o Ollama Cloud (`OLLAMA_API_KEY`, `OLLAMA_BASE_URL` vazio ou `https://ollama.com`);
+  um 401 do ollama.com é chave em falta ou inválida no container (Redeploy depois de mudar a variável). Os valores por
+  omissão em `core/parameters.py` ainda são Anthropic: numa BD nova a 1.ª análise falha até se mudarem os `llm.*`.
 - Os detectores de IA são pouco fiáveis em texto jornalístico curto e editado: indicador, não veredicto.
 - Os atributos das fontes anónimas são para revisitar com casos reais.
 - **Ollama Cloud ignora `format`/`json_schema`** (sem constrained decoding): o schema vai no prompt e a resposta é

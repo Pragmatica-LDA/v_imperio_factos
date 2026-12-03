@@ -1,6 +1,6 @@
 # Factos
 
-> Estado: ⚠️ parcial (pipeline ligado e front-end inicial; falta enriquecimento)  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial (em produção no Coolify, 6 meios, front-end público; falta enriquecimento)  ·  Última actualização: 2026-12-03
 
 Base de dados histórica de notícias portuguesas. Recolhe as notícias dos sites configurados, analisa-as
 (entidades, sentimento por entidade, fontes, temas e edições, tipo de peça, indicador de IA) e regista as

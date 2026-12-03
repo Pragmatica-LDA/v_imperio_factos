@@ -1,6 +1,6 @@
 # Arquitectura — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Stack técnica e organização dos processos. O projecto é **API-first** e pensado para ser **gerido por agentes**:
@@ -60,7 +60,7 @@ o CLI, o agente de gestão e o front-end React usam todos a mesma API.
   tarefa `ping`, comando `ensure_superuser`), `frontend/Dockerfile`, `frontend/vite.config.ts`.
 - **Adicionado/alterado em**: 2026-10-13.
 
-### Deploy no Coolify (preparado, por fazer o primeiro deploy)
+### Deploy no Coolify (em produção)
 - **O quê**: `docker-compose.coolify.yml` na raiz. Sem `ports`, `networks` nem `container_name`; entrada pública pelo
   `nginx` (porta 80, `coolify.expose=true`), todos os outros serviços com `coolify.expose=false`.
 - **Serviços**: `nginx` (build do React + proxy de `/api`, `/admin`, `/dashboard`, `/static` para o Django;
@@ -76,7 +76,17 @@ o CLI, o agente de gestão e o front-end React usam todos a mesma API.
   `DJANGO_SECURE_COOKIES=1`.
 - **Variáveis**: `.env.coolify.example`.
 - **Testado localmente** (2026-10-14) com um Postgres temporário: stack toda saudável, SPA, login, API, admin e estáticos OK.
-- **Adicionado/alterado em**: 2026-10-14; 2026-10-15 (Postgres passou para dentro da stack).
+- **Em produção** desde 2026-11-30 em https://factos.apps-prag.com (front-office `/`, dashboard `/dashboard/crawl/`,
+  admin `/admin/`). Configuração no Coolify: Build Pack **Docker Compose** (não Dockerfile), Base Directory `/`,
+  Docker Compose Location `/docker-compose.coolify.yml`; domínio no serviço `nginx`; `DJANGO_ALLOWED_HOSTS` e
+  `DJANGO_CSRF_TRUSTED_ORIGINS` com o domínio (sem o CSRF o admin recusa gravar). Variáveis obrigatórias: `POSTGRES_*`
+  (sem password o `db` sai logo e o deploy falha por "unhealthy"), `DJANGO_SECRET_KEY`, superuser, `OLLAMA_API_KEY` e
+  `FETCH_PROXY_TOKEN`. Mudar variáveis exige Redeploy.
+- **Numa BD nova** os parâmetros `llm.*` nascem com os valores do código (`anthropic` / `claude-haiku-5-5`): mudar para
+  `ollama` / `gemma4:31b` no admin (ver [analise](analise.md)).
+- **IP do servidor**: JN, Público e Página UM/Expresso podem responder 403/429; esses sites lêem por proxy
+  ([crawl](crawl.md#leitura-por-proxy-implementado)).
+- **Adicionado/alterado em**: 2026-10-14; 2026-10-15 (Postgres passou para dentro da stack); 2026-11-30 (primeiro deploy).
 
 ### Apps Django (backend/)
 | App | Papel |
@@ -154,7 +164,7 @@ API REST (DRF) em `/api/`, documentada em `/api/docs/`. Endpoints por área em [
 
 ## Por fazer
 - Subir para Django 6.1 quando sair um `django-celery-beat` compatível (antes de Abril de 2027).
-- Primeiro deploy no Coolify: definir as variáveis e o domínio.
+- Valores por omissão de `llm.*` no código para `ollama` / `gemma4:31b` (hoje uma BD nova arranca com Anthropic).
 - Backups do Postgres da stack Coolify (`pg_dump` agendado).
 - Remover os scripts PoC (`crawl_*.py`) quando deixarem de ser úteis.
 - Agentes de enriquecimento (fila `enrichment`) por implementar.

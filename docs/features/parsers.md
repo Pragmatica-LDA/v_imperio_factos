@@ -1,6 +1,6 @@
 # Parsers — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Funções puras que transformam o HTML/XML de cada site em dados estruturados: os links de artigos (homepage,

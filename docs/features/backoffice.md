@@ -1,6 +1,6 @@
 # Backoffice — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Revisão e correcção do que os modelos do pipeline propõem: temas, entidades, timelines e parâmetros do sistema.

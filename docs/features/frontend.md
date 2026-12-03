@@ -1,6 +1,6 @@
 # Front-end — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Página "todo-terreno" para perceber o que está a acontecer na actualidade, a partir de tudo o que foi recolhido:
@@ -96,7 +96,6 @@ continua autenticado.
 - Filtro por tom/IA no arquivo (hoje só visível).
 - Timeline das entidades quando houver enriquecimento.
 - Estatísticas de estudo: fontes anónimas por meio, volatilidade/edições, notícias apagadas, exportação.
-- Build de produção e servir o frontend fora do Vite.
 
 ## Notas e limitações
 - **Meios**: quais aparecem vem da API (meios activos no backoffice, ver "Meios dinâmicos"); `format.ts` (`SITES`,

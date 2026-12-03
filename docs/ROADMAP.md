@@ -14,7 +14,7 @@ Cada entrada resume a sessão; o detalhe vive em `docs/features/<area>.md`.
   na homepage só com mais de `front.site_min_articles` (10) notícias; números da homepage só de meios activos.
 - 15 testes novos (`test_compare.py`, `test_sharing.py`, `test_front.py`).
 - Áreas: [frontend](features/frontend.md) · [backoffice](features/backoffice.md#análises-comparativas-implementado) · [duplicados](features/duplicados.md)
-- Commits: —
+- Commits: 5f8c111
 
 ## 2026-12-03 — Novos sites: SOL, Expresso e Página UM
 Parsers novos (`backend/parsers/sol.py`, `expresso.py`, `paginaum.py`), notas em `docs/sites/`, fixtures e testes, e
@@ -23,7 +23,7 @@ Expresso: premium marcado na homepage mas com texto integral no payload, por iss
 (parser feito com amostras do utilizador). Página UM: só homepage na descoberta (o site respondeu 429); colunas
 reconhecidas pela nota biográfica final do autor.
 - Áreas: [parsers](features/parsers.md#parsers-por-site) · [fontes](features/fontes.md)
-- Commits: —
+- Commits: 8f8ccb4
 
 ## 2026-12-03 — Leitura por proxy, por site
 `Site.fetch_via` (direct | proxy): os sites bloqueados no servidor (Público dá 403 ao IP do Coolify) lêem pela API lab/fetch
@@ -31,26 +31,27 @@ da Pricing Tool (`FETCH_PROXY_URL`, `FETCH_PROXY_TOKEN`); os outros ficam direct
 dashboard. Testado com o JN (extracção igual à leitura directa). Limitação: sem cadeia de redirects nesses sites.
 Primeiro deploy no Coolify a funcionar, com análise no Ollama (`gemma4:31b`).
 - Áreas: [crawl](features/crawl.md#leitura-por-proxy-implementado) · [fontes](features/fontes.md#robotstxt-e-acesso)
-- Commits: —
+- Commits: 8af7905, 4b6b111
 
 ## 2026-11-30 — Front-office público (sem login)
 Removida a autenticação do front-end: `/api/front/*` passa a `AllowAny` (`front.PublicView`), sai o login por token
 (`/api/auth/token/`, ecrã de login e botão "Sair"). Backoffice e admin continuam autenticados. Primeiro deploy no Coolify
 em curso (Build Pack Docker Compose; variáveis do `.env.coolify.example` obrigatórias).
 - Áreas: [frontend](features/frontend.md#acesso)
-- Commits: —
+- Commits: 4d57b99
 
 ## 2026-10-15 — Coolify: Postgres dentro da stack
 O Postgres deixou de ser recurso gerido do Coolify: serviço `db` (pgvector) no `docker-compose.coolify.yml`, volume
 `pgdata`, `POSTGRES_HOST=db` fixo. Backups ficam por fazer (`pg_dump`).
+- Commits: dc0a752
 
 ## 2026-10-14 — Deploy no Coolify (preparado)
 `docker-compose.coolify.yml` com nginx (build do React + proxy para o Django), migrate, backend gunicorn, workers, beat
 e os dois Redis; Postgres como recurso gerido do Coolify (pgvector). Imagem de produção do backend com whitenoise e
 `SECURE_PROXY_SSL_HEADER`. Stack testada localmente de ponta a ponta. Login do front-office corrigido (403 por CSRF com
 sessão do admin aberta).
-- Áreas: [arquitectura](features/arquitectura.md#deploy-no-coolify-preparado-por-fazer-o-primeiro-deploy) · [frontend](features/frontend.md)
-- Commits: —
+- Áreas: [arquitectura](features/arquitectura.md#deploy-no-coolify-em-produção) · [frontend](features/frontend.md)
+- Commits: 473fe1b
 
 ## 2026-10-13 — Front-end inicial ("o que está a acontecer")
 React sobre uma API nova só de leitura (`/api/front/`): histórias das últimas 24h (notícias agrupadas por cluster ou

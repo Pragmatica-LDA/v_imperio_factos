@@ -1,6 +1,6 @@
 # Crawl e extracção — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Descobre links de notícias novos desde o último crawl, coloca-os numa fila e processa cada um: descarrega a

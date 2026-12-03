@@ -1,6 +1,6 @@
 # Fontes — Documentação
 
-> Estado: ⚠️ parcial  ·  Última actualização: 2026-10-13
+> Estado: ⚠️ parcial  ·  Última actualização: 2026-12-03
 
 ## Visão geral
 Configuração dos sites de notícias a monitorizar e dos pontos de entrada usados para descobrir notícias novas.
