@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AMOSTRA SINTÉTICA: RSS 2.0 no formato do WordPress (/feed/). O feed real do Página UM não foi visto. -->
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel><title>Página UM</title><link>https://paginaum.pt</link>
+<item><title>Novos bandidos em Espanha, desta vez de direita</title>
+  <link>https://paginaum.pt/2026/12/03/novos-bandidos-em-espanha-desta-vez-de-direita/</link>
+  <dc:creator><![CDATA[Luís Gomes]]></dc:creator><pubDate>Wed, 03 Dec 2026 09:30:00 +0000</pubDate>
+  <category><![CDATA[Opinião]]></category><category><![CDATA[Estátua da Liberdade]]></category>
+  <guid isPermaLink="false">https://paginaum.pt/?p=987654</guid>
+  <description><![CDATA[<p>Luís Gomes contesta a euforia mediática com a vitória da direita espanhola [&#8230;]</p>]]></description></item>
+<item><title>Casas, crianças e boys</title>
+  <link>https://paginaum.pt/2026/11/14/casas-criancas-e-boy/</link>
+  <dc:creator><![CDATA[Redacção PÁGINA UM]]></dc:creator><pubDate>Fri, 14 Nov 2026 18:00:00 +0000</pubDate>
+  <category><![CDATA[P1 Podcast]]></category><guid isPermaLink="false">https://paginaum.pt/?p=987000</guid></item>
+</channel></rss>

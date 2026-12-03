@@ -1,4 +1,4 @@
-"""Fontes de arranque (Observador, JN, Público) e os seus pontos de entrada (ver docs/sites/).
+"""Fontes (Observador, JN, Público, SOL, Expresso, Página UM) e os seus pontos de entrada (ver docs/sites/).
 
 Idempotente: cria o que falta, nunca altera o que existe (as cadências são editáveis pela API).
 """
@@ -42,6 +42,38 @@ SITES = [
             {"name": "homepage", "kind": "homepage", "url": "https://www.publico.pt/", "interval_s": 1200},
             {"name": "feedburner", "kind": "feed", "url": "http://feeds.feedburner.com/PublicoRSS",
              "interval_s": 1800},
+        ],
+    },
+    {
+        # Sitemaps de artigos vazios (news.xml, item_1.xml): o RSS (50 itens, ~25 h) é a fonte principal.
+        "slug": "sol", "name": "SOL", "base_url": "https://sol.iol.pt/",
+        "parser_module": "sol", "min_delay_s": 1.0, "skip_premium_on_discovery": False,
+        "entrypoints": [
+            {"name": "rss", "kind": "feed", "url": "https://sol.iol.pt/rss.xml", "interval_s": 600},
+            {"name": "homepage", "kind": "homepage", "url": "https://sol.iol.pt/", "interval_s": 1200},
+            {"name": "news-sitemap", "kind": "sitemap_news", "url": "https://sol.iol.pt/sitemaps/news.xml",
+             "interval_s": 3600},
+        ],
+    },
+    {
+        # Plataforma GS da Impresa (payload window.__INITIAL_DATA__). Premium marcado na homepage, mas o texto integral
+        # vem no payload: os premium são descarregados. O robots.txt bloqueia os bots do Claude (os agentes não fazem
+        # pedidos ao expresso.pt). News sitemap e RSS (rss.impresa.pt) ainda sem amostra real: o RSS fica de fora.
+        "slug": "expresso", "name": "Expresso", "base_url": "https://expresso.pt/",
+        "parser_module": "expresso", "min_delay_s": 2.0, "skip_premium_on_discovery": False,
+        "entrypoints": [
+            {"name": "news-sitemap", "kind": "sitemap_news", "url": "https://expresso.pt/sitemap/news.xml",
+             "interval_s": 300},
+            {"name": "homepage", "kind": "homepage", "url": "https://expresso.pt/", "interval_s": 1200},
+        ],
+    },
+    {
+        # Next.js + WordPress headless. Respondeu 429 até ao robots.txt: só a homepage (validada); RSS/sitemap por
+        # confirmar (docs/sites/paginaum.md). Poucas peças por dia, cadência conservadora.
+        "slug": "paginaum", "name": "Página UM", "base_url": "https://paginaum.pt/",
+        "parser_module": "paginaum", "min_delay_s": 3.0, "skip_premium_on_discovery": False,
+        "entrypoints": [
+            {"name": "homepage", "kind": "homepage", "url": "https://paginaum.pt/", "interval_s": 1800},
         ],
     },
 ]

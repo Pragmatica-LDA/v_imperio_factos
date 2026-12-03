@@ -56,6 +56,13 @@ Vive em `backend/parsers/` e é chamado pelo backend através de `registry.py`; 
 | Observador | `backend/parsers/observador.py` | [observador](../sites/observador.md) | HTML + JSON-LD + `contextualData` (WordPress) |
 | JN | `backend/parsers/jn.py` | [jn](../sites/jn.md) | Payload RSC do Next.js (`self.__next_f.push`) + JSON-LD |
 | Público | `backend/parsers/publico.py` | [publico](../sites/publico.md) | HTML + JSON-LD + `publicoConfig` |
+| SOL | `backend/parsers/sol.py` | [sol](../sites/sol.md) | HTML (`#articleContent`) + JSON-LD; RSS para a descoberta |
+| Expresso | `backend/parsers/expresso.py` | [expresso](../sites/expresso.md) | Payload `window.__INITIAL_DATA__` (plataforma GS da Impresa) + JSON-LD/meta |
+| Página UM | `backend/parsers/paginaum.py` | [paginaum](../sites/paginaum.md) | Next.js + WordPress headless: meta og/article + `.article-content` (sem JSON-LD) |
+
+- **Validação dos 3 sites novos (2026-12-03)**: SOL com amostras reais de homepage, RSS, sitemaps e 5 artigos; Expresso
+  com homepage e 1 artigo reais (o news sitemap e um 2.º artigo são sintéticos/reconstruídos); Página UM com homepage e
+  1 coluna reais (sitemap/RSS sintéticos). Fixtures sintéticas têm `sintetico` no nome.
 
 - **JN, corpo completo**: artigo gratuito com corpo e sem caixa de paywall → `body_complete=True`. O `WordCount` do JN conta markup e embeds (ex.: 18136675: 219 palavras reais vs 949) e não serve de critério (ver [jn](../sites/jn.md)).
 

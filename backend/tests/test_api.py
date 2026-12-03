@@ -114,8 +114,8 @@ def test_parametros_nao_aceitam_post_nem_delete(api):
 
 
 def test_crud_site_audita(api, user):
-    r = api.post("/api/sites/", {"slug": "expresso", "name": "Expresso", "base_url": "https://expresso.pt/",
-                                 "parser_module": "expresso"}, format="json")
+    r = api.post("/api/sites/", {"slug": "dn", "name": "Diário de Notícias", "base_url": "https://www.dn.pt/",
+                                 "parser_module": "dn"}, format="json")
     assert r.status_code == 201
     sid = r.json()["id"]
     r = api.patch(f"/api/sites/{sid}/", {"active": False}, format="json")

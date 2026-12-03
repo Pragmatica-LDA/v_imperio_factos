@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SINTÉTICO: RSS 2.0 padrão; não há amostra real de https://rss.impresa.pt/feed/latest/expresso.rss -->
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Expresso</title>
+    <item>
+      <title>Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027</title>
+      <link>https://expresso.pt/economia/2026-12-03-garantia-publica-aos-jovens-sera-renovada-por-mais-um-ano-anuncia-o-secretario-de-estado-d2f7ac97?utm_source=rss</link>
+      <description>&lt;p&gt;A garantia pública &lt;b&gt;vai continuar&lt;/b&gt;&lt;/p&gt;</description>
+      <pubDate>Wed, 03 Dec 2026 11:14:09 GMT</pubDate>
+      <dc:creator>Isabel Vicente</dc:creator>
+      <category>Economia</category>
+    </item>
+    <item>
+      <title>Vídeo</title>
+      <link>https://expresso.pt/curtas/2026-11-28-video-podem-desmontar-as-tendas-5c150bd8</link>
+      <pubDate>Fri, 28 Nov 2026 10:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

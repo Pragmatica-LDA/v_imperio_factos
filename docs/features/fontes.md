@@ -25,7 +25,8 @@ Adicionar um site deve ser só uma questão de configuração, sem código novo 
 ### Arranque
 - **Sites de arranque**: Observador, JN e Público (escolha do utilizador, 2026-10-13). Revistas do grupo ficam
   fora; se um dia entrarem, são fontes independentes.
-- **Outros candidatos**: RTP, SIC Notícias, CNN Portugal, DN, ECO, Notícias ao Minuto, Expresso, Lusa.
+- **Acrescentados em 2026-12-03**: SOL, Expresso e Página UM (parsers e notas em [docs/sites/](../sites/)).
+- **Outros candidatos**: RTP, SIC Notícias, CNN Portugal, DN, ECO, Notícias ao Minuto, Lusa.
 
 ### Estratégia de descoberta por site
 A homepage não chega para descobrir notícias: só mostra 21% (JN) a 33–45% (Observador) das notícias publicadas.
@@ -37,6 +38,9 @@ sinal de premium.
 | Observador | `/wp-sitemap.xml`: última página dos tipos post, obs_longform, obs_opinion, obs_factcheck, cada 10–15 min | Homepage 15–30 min; RSS `/feed/` opcional (dá a assinatura Lusa) | Sem news sitemap; o sitemap só tem `loc` + `lastmod` (pode ser anterior à publicação em peças agendadas) |
 | JN | `/feed/news/sitemap.xml` (~48h, título, data, keywords), cada 5–10 min | Sitemaps diários (hoje e ontem) 1–2×/h; homepage 15–30 min | Premium só se vê na homepage; índice `/feed/sitemap.xml` com 1 sitemap por dia desde 2004-06-01 (backfill possível); sem RSS conhecido |
 | Público | `/sitemaps/news.xml` (proposta, não validada) | Homepage 15–30 min; RSS Feedburner | Amostras de sitemap e RSS por fornecer pelo utilizador |
+| SOL | RSS `/rss.xml` (50 itens, ~25 h), cada 10 min | Homepage 20 min; news sitemap 1×/h (hoje vazio) | Sitemaps de artigos vazios; `videos.xml` só tem vídeos (fora do âmbito); sem paywall nas amostras |
+| Expresso | `/sitemap/news.xml` cada 5 min (formato não validado) | Homepage 20 min | Premium marcado na homepage, mas o texto integral vem no payload: entra. RSS `rss.impresa.pt/feed/latest/expresso.rss` por validar, fora do seed |
+| Página UM | Homepage 30 min (única validada) | RSS/sitemap por confirmar | Respondeu 429 ao robots.txt; `min_delay_s` 3 s; sem paywall visível |
 
 Detalhe em [docs/sites/](../sites/) e [parsers](parsers.md).
 - **Adicionado/alterado em**: 2026-10-13 (análise dos agentes de site).
@@ -48,6 +52,10 @@ Detalhe em [docs/sites/](../sites/) e [parsers](parsers.md).
 - **Público**: bloqueia explicitamente cerca de 150 bots de IA, **incluindo o Claude Code**. Os agentes Claude não
   fazem pedidos ao publico.pt (trocar o User-Agent seria evasão). O crawl é corrido pelo utilizador, com o
   crawler dele; as amostras são fornecidas por ele em `sites/`.
+- **SOL** (`sol.iol.pt`): o robots.txt só bloqueia bots da OpenAI e do Bard; sem crawl-delay.
+- **Expresso**: o robots.txt bloqueia explicitamente os bots do Claude (`ClaudeBot`, `Claude-User`, `anthropic-ai`…),
+  como o Público. Os agentes Claude não fazem pedidos ao expresso.pt; o parser foi feito com amostras do utilizador.
+- **Página UM**: respondeu 429 até ao robots.txt (2026-12-03); política desconhecida. Os agentes pararam de fazer pedidos.
 - **Servidor (Coolify)**: o Público e o JN respondem 403 a todos os pedidos vindos do IP do servidor (localmente davam 200;
   o Observador também recusa o `wp-sitemap.xml`, mas os artigos lêem-se directos). Em produção, JN e Público estão em
   `fetch_via=proxy` desde 2026-12-03 e já lêem com sucesso.

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AMOSTRA SINTÉTICA: formato genérico (urlset + news + image). O sitemap real do Página UM não foi visto. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://paginaum.pt/2026/12/03/novos-bandidos-em-espanha-desta-vez-de-direita/</loc><lastmod>2026-12-03T10:00:00+00:00</lastmod>
+    <news:news><news:publication><news:name>Página UM</news:name><news:language>pt</news:language></news:publication>
+      <news:publication_date>2026-12-03T09:30:00+00:00</news:publication_date><news:title>Novos bandidos em Espanha, desta vez de direita</news:title></news:news>
+    <image:image><image:loc>https://p1-media-uploads.s3-accelerate.amazonaws.com/2026/12/fpvsa3gxd5m.jpg</image:loc></image:image></url>
+  <url><loc>https://paginaum.pt/2026/12/01/famalicao-4-0</loc><lastmod>2026-12-01T22:00:00+00:00</lastmod></url>
+  <url><loc>https://paginaum.pt/cat/opiniao</loc></url>
+</urlset>

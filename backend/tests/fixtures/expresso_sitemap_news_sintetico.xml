@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SINTÉTICO: formato Google News padrão; não há amostra real de https://expresso.pt/sitemap/news.xml -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://expresso.pt/economia/economia_energia/2026-12-03-inglesa-pragmacharge-tem-projetos-de-40-milhoes-para-portugal-eis-como-a-empresa-de-joao-galamba-quer-energizar-camioes-eletricos-e8c60b9d</loc>
+    <lastmod>2026-12-03T16:05:00Z</lastmod>
+    <news:news>
+      <news:publication><news:name>Expresso</news:name><news:language>pt</news:language></news:publication>
+      <news:access>Subscription</news:access>
+      <news:publication_date>2026-12-03T16:00:00+00:00</news:publication_date>
+      <news:title>Inglesa PragmaCharge tem projetos de €40 milhões para Portugal</news:title>
+      <news:keywords>Energia, Economia</news:keywords>
+    </news:news>
+    <image:image><image:loc>https://images.impresa.pt/expresso/2026-12-03-pragmacharge2.jpg-ee99c6f3-1</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.expresso.pt/opiniao/2026-12-03-santo-bastao-209bd00e?utm_source=news</loc>
+    <news:news>
+      <news:publication><news:name>Expresso</news:name><news:language>pt</news:language></news:publication>
+      <news:genres>Opinion</news:genres>
+      <news:publication_date>2026-12-03T08:00:00+01:00</news:publication_date>
+      <news:title>Santo bastão</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://expresso.pt/podcasts/expresso-da-manha/2026-12-03-eua-avisam-que-a-guerra-47139373</loc>
+    <news:news>
+      <news:publication><news:name>Expresso</news:name><news:language>pt</news:language></news:publication>
+      <news:publication_date>2026-12-03T06:00:00Z</news:publication_date>
+      <news:title>EUA avisam que a guerra…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://expresso.pt/publicidade/2026-11-23-este-black-friday-a-energia-tambem-e-5dbf8a02</loc>
+    <news:news>
+      <news:publication><news:name>Expresso</news:name><news:language>pt</news:language></news:publication>
+      <news:publication_date>2026-11-23T10:00:00Z</news:publication_date>
+      <news:title>Este Black Friday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://expresso.pt/autores/2015-05-02-miguel-prado-14b44dbf</loc>
+  </url>
+</urlset>

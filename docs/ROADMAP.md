@@ -3,6 +3,15 @@
 Registo cronológico do que foi sendo feito. Mais recente primeiro.
 Cada entrada resume a sessão; o detalhe vive em `docs/features/<area>.md`.
 
+## 2026-12-03 — Novos sites: SOL, Expresso e Página UM
+Parsers novos (`backend/parsers/sol.py`, `expresso.py`, `paginaum.py`), notas em `docs/sites/`, fixtures e testes, e
+entrada no seed (o `bootstrap` cria-os no próximo deploy). SOL descobre pelo RSS (sitemaps de artigos vazios).
+Expresso: premium marcado na homepage mas com texto integral no payload, por isso entra; robots.txt bloqueia o Claude
+(parser feito com amostras do utilizador). Página UM: só homepage na descoberta (o site respondeu 429); colunas
+reconhecidas pela nota biográfica final do autor.
+- Áreas: [parsers](features/parsers.md#parsers-por-site) · [fontes](features/fontes.md)
+- Commits: —
+
 ## 2026-12-03 — Leitura por proxy, por site
 `Site.fetch_via` (direct | proxy): os sites bloqueados no servidor (Público dá 403 ao IP do Coolify) lêem pela API lab/fetch
 da Pricing Tool (`FETCH_PROXY_URL`, `FETCH_PROXY_TOKEN`); os outros ficam directos. `Fetch.via` e coluna "Via" no

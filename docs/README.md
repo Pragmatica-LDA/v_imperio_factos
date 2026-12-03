@@ -14,7 +14,7 @@ versões de cada notícia através de revisitas dinâmicas.
 - **Backoffice**: revisão humana de temas, entidades e timelines.
 - **Sem backfill**: a recolha começa no dia de arranque (o que ainda estiver nas homepages e feeds entra).
 - **Foco inicial**: política é o caso de referência, mas faz-se o crawl de tudo e classifica-se depois.
-- **Sites de arranque**: Observador, JN e Público (ver [fontes](features/fontes.md) e [docs/sites/](sites/)).
+- **Sites**: Observador, JN e Público (arranque); SOL, Expresso e Página UM desde 2026-12-03 (ver [fontes](features/fontes.md) e [docs/sites/](sites/)).
 
 ## Pipeline (conceptual)
 ```

@@ -1,0 +1,1778 @@
+[
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/venda-de-terrenos-da-camara-de-lisboa-volta-a-ser-travada-pela-justica-hasta-publica-fica-suspensa-sem-prazo-definido/20261203/6b11954e0cf29f111c0f59a4",
+    "site_article_id": "6b11954e0cf29f111c0f59a4",
+    "aliases": [],
+    "title": "Venda de terrenos da Câmara de Lisboa volta a ser travada pela Justiça. Hasta pública fica suspensa sem prazo definido",
+    "lead": "O tribunal considerou inválidos os argumentos apresentados pela autarquia de Carlos Moedas para avançar com a venda de oito terrenos municipais, apesar da providência cautelar. José Sá Fernandes fala numa «grande vitória da cidadania» e defende que o património público deve ser pensado para responder à crise da habitação.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T16:14:06+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 0,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6ad1de1d0cf299bc295426fb/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/menino-de-11-anos-agredido-por-colega-de-13-anos-em-escola-de-vila-nova-de-santo-andre-gnr-foi-chamada/20261203/6b1191920cf294b9345eca77",
+    "site_article_id": "6b1191920cf294b9345eca77",
+    "aliases": [],
+    "title": "Menino de 11 anos agredido por colega de 13 anos em escola de Vila Nova de Santo André. GNR foi chamada",
+    "lead": "A criança terá sido agarrada com um golpe conhecido como «mata-leão» por um aluno mais velho, numa agressão que levou os responsáveis da escola a alertar as autoridades. A mãe decidiu levar o filho ao hospital por precaução.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T15:58:10+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 1,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc12c0cf22dd7c7f512b5/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/governo-defende-criacao-de-canais-de-retorno-voluntario-para-o-bangladesh/20261203/6b11899f0cf22114c9129d6f",
+    "site_article_id": "6b11899f0cf22114c9129d6f",
+    "aliases": [],
+    "title": "Governo defende criação de canais de retorno voluntário para o Bangladesh",
+    "lead": "O Executivo defende mecanismos de retorno voluntário e seguro para cidadãos que deixem de reunir condições para permanecer em Portugal. A proposta poderá envolver incentivos à cooperação do Bangladesh através da política de vistos e de medidas comerciais.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-12-03T15:24:15+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 2,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1189890cf2c0fc744b8836/200"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/economia/noticias/festejar-o-dia-mundial-da-criatividade-em-portugal/20261203/6b1187b30cf22114c9129d69",
+    "site_article_id": "6b1187b30cf22114c9129d69",
+    "aliases": [],
+    "title": "Festejar o dia mundial da criatividade em Portugal",
+    "lead": "Em Portugal, a World Creativity Day, iniciativa da WCO, já passou por Amarante, Vila Verde, Barcelos, Fafe e Madeira e prepara-se agora para alargar horizontes",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Economia",
+    "subsection": null,
+    "published_at": "2026-12-03T15:16:03+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 3,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b11867a0cf22114c9129d65/200"
+      },
+      "section_slug": "economia"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/pedro-antunes-dez-meses/20261203/6b11879e0cf294b9345eca46",
+    "site_article_id": "6b11879e0cf294b9345eca46",
+    "aliases": [],
+    "title": "Dez meses",
+    "lead": "Quem arrenda em Portugal é o particular com um ou dois apartamentos, muitas vezes a única poupança que tem, a viver do que sobra depois do IMI, do condomínio e das obras. O senhorio que a esquerda imagina é um fundo do Luxemburgo. O senhorio real é uma viúva de Benfica.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03T15:15:42+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": null,
+    "zones": [],
+    "rank": 4,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/tecnologia/noticias/bruxelas-ameaca-multar-meta-por-nao-travar-milhoes-de-burlas-no-facebook-e-instagram/20261203/6b1182530cf294b9345eca0b",
+    "site_article_id": "6b1182530cf294b9345eca0b",
+    "aliases": [],
+    "title": "Bruxelas ameaça multar Meta por não travar milhões de burlas no Facebook e Instagram",
+    "lead": "A Comissão Europeia acusa a tecnológica de não proteger os utilizadores de anúncios fraudulentos, incluindo esquemas gerados por IA com figuras públicas, podendo aplicar uma coima até 6% do volume de negócios global",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Tecnologia",
+    "subsection": null,
+    "published_at": "2026-12-03T14:53:07+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 5,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6ad774960cf23b0ed4fdecbe/200"
+      },
+      "section_slug": "tecnologia"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/lobo-iberico-morto-e-mutilado-em-braganca-animal-foi-encontrado-sem-caneca-e-patas/20261203/6b117db60cf22114c9129d34",
+    "site_article_id": "6b117db60cf22114c9129d34",
+    "aliases": [],
+    "title": "Lobo-ibérico morto e mutilado em Bragança. Animal foi encontrado sem cabeça e patas",
+    "lead": "O corpo do animal, pertencente a uma espécie protegida, foi descoberto sem cabeça, patas e cauda em Guadramil. A Junta de Freguesia condena o caso e pede que sejam apuradas todas as circunstâncias da morte.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T14:33:26+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 6,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6a22adef0cf21fcd83775969/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/jovem-detido-por-tentativa-de-homicidio-apos-disparar-quatro-vezes-contra-ex-amigo-em-loures/20261203/6b1179d00cf294b9345ec9e9",
+    "site_article_id": "6b1179d00cf294b9345ec9e9",
+    "aliases": [],
+    "title": "Jovem detido por tentativa de homicídio após disparar quatro vezes contra ex-amigo em Loures",
+    "lead": "A vítima, de 25 anos, foi atingida por quatro disparos de caçadeira na Quinta da Fonte, na Apelação. Continua internada no hospital, devido à gravidade dos ferimentos. O suspeito ficou em prisão preventiva.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T14:16:48+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 7,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695abb390cf2c7eb244697f9/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/pneumonias-bacterianas-provocaram-mais-de-6-300-mortes-nos-hospitais-portugueses-em-2025/20261203/6b1171d90cf29f111c0f58ff",
+    "site_article_id": "6b1171d90cf29f111c0f58ff",
+    "aliases": [],
+    "title": "Pneumonias bacterianas provocaram mais de 6.300 mortes nos hospitais portugueses em 2025",
+    "lead": "Mais de 60 mil pessoas foram internadas em Portugal por doenças respiratórias em 2025 e 10.423 morreram durante o internamento. As pneumonias bacterianas estiveram na origem de mais de metade dos casos, sobretudo entre os idosos com 75 ou mais anos",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T13:42:49+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 8,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc00f0cf2d7f14f26e49e/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/desporto/noticias/suarez-assume-bracadeira-de-capitao-do-sporting-paulo-fonseca-muda-lideranca-do-balneario/20261203/6b116f8a0cf294b9345ec9d9",
+    "site_article_id": "6b116f8a0cf294b9345ec9d9",
+    "aliases": [],
+    "title": "Suárez assume braçadeira de capitão do Sporting. Paulo Fonseca muda liderança do balneário",
+    "lead": "O avançado colombiano passa a liderar a hierarquia de capitães dos leões, por escolha do treinador e com o apoio de Frederico Varandas. Altimira fica na segunda posição, numa estrutura que mantém Gonçalo Inácio, Eduardo Quaresma, Maxi Araújo e Nuno Santos.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Desporto",
+    "subsection": null,
+    "published_at": "2026-12-03T13:32:58+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 9,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b116f740cf29f111c0f58f1/200"
+      },
+      "section_slug": "desporto"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/jose-paulo-do-carmo-ca-estamos-os-96-da-avo/20261203/6b116b5b0cf29f111c0f58e6",
+    "site_article_id": "6b116b5b0cf29f111c0f58e6",
+    "aliases": [],
+    "title": "\"Cá estamos\": os 96 da avó",
+    "lead": "Noventa e seis anos a ver o mundo mudar à volta dela. Ela, felizmente, mudou muito pouco.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03T13:15:07+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": null,
+    "zones": [],
+    "rank": 10,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/bacalhau-a-pataco/20261203/6b116ab60cf294b9345ec9ce",
+    "site_article_id": "6b116ab60cf294b9345ec9ce",
+    "aliases": [],
+    "title": "Bacalhau a pataco",
+    "lead": "A isenção de IVA sobre alguns bens alimentares durante 3 meses financiada pela revogação dos benefícios fiscais para os proprietários de casa arrendadas em renda acessível é um disparate.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03T13:12:21+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": null,
+    "zones": [],
+    "rank": 11,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/desporto/noticias/leonardo-jardim-deixa-o-flamengo-apos-conquistar-o-campeonato-brasileiro/20261203/6b116a530cf2c0fc744b87bf",
+    "site_article_id": "6b116a530cf2c0fc744b87bf",
+    "aliases": [],
+    "title": "Leonardo Jardim deixa o Flamengo após conquistar o campeonato brasileiro",
+    "lead": "O treinador português encerra o ciclo no clube carioca depois de vencer o Brasileirão e o Campeonato Carioca na sua época de estreia, numa saída que também abrange o diretor de futebol José Boto",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Desporto",
+    "subsection": null,
+    "published_at": "2026-12-03T13:10:34+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 12,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b116a0c0cf29f111c0f58e4/200"
+      },
+      "section_slug": "desporto"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/feriados-e-pontes-de-2027-seis-miniferias-a-gastar-so-tres-dias/20261203/6b1169d90cf29f111c0f58e3",
+    "site_article_id": "6b1169d90cf29f111c0f58e3",
+    "aliases": [],
+    "title": "Feriados e pontes de 2027. Seis miniférias a gastar só três dias",
+    "lead": "O calendário de 2027 permite seis escapadinhas gastando apenas três dias de férias, e dezembro guarda uma combinação capaz de transformar quatro dias de férias em oito de descanso seguido.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T13:08:41+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 13,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1169710cf22114c9129d00/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/pedro-da-cunha-seria-uma-desgraca-para-os-idosos-acabar-se-com-o-dinheiro/20261203/6b1164370cf22114c9129cf7",
+    "site_article_id": "6b1164370cf22114c9129cf7",
+    "aliases": [],
+    "title": "Pedro da Cunha. \"Seria uma desgraça para os idosos acabar-se com o dinheiro\"",
+    "lead": "Pedro da Cunha é o presidente da Denária, uma plataforma que luta contra o fim do dinheiro físico, e defende que o Parlamento já devia ter legislado contra as empresas que recusam receber em numerário: é proibido, mas não há coimas para os infratores. O líder da Denária dá conta do prejuízo para os mais idosos, bem como para a educação dos mais novos. As pessoas quando têm dinheiro físico controlam muito mais as suas finanças, defende. Diz ainda não ser contra os cartões de crédito.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T12:44:39+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 14,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1164260cf29f111c0f58d4/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/marta-goncalves-base-zero/20261203/6b1161e10cf29f111c0f58cf",
+    "site_article_id": "6b1161e10cf29f111c0f58cf",
+    "aliases": [],
+    "title": "Base zero",
+    "lead": "O Orçamento do Estado para 2027 chegou à votação final com mais de 2800 propostas de alteração. A profissão de Relações Públicas também tem crescido por acréscimos, e está na altura de refazer as contas desde a base",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03T12:34:41+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": null,
+    "zones": [],
+    "rank": 15,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/vaca-alvo-de-abusos-sexuais-durante-praxe-universitaria-ha-denuncias-de-outras-praticas-violentas/20261203/6b115d760cf22114c9129cdf",
+    "site_article_id": "6b115d760cf22114c9129cdf",
+    "aliases": [],
+    "title": "Vaca alvo de abusos sexuais durante praxe universitária. Há denúncias de outras práticas violentas",
+    "lead": "Um estudante de Medicina Veterinária da Universidade de Gante está a ser investigado na Bélgica por suspeitas de abusos sexuais contra uma vaca durante uma atividade de praxe. Há também denúncias de outros episódios violentos e humilhantes numa associação estudantil",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-03T12:15:50+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 16,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b115ced0cf2c0fc744b8797/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/economia/noticias/cabaz-de-natal-atinge-preco-recorde-em-portugal-ha-produtos-que-ja-custam-mais-34-do-que-ha-um-ano/20261203/6b115ce90cf22114c9129cde",
+    "site_article_id": "6b115ce90cf22114c9129cde",
+    "aliases": [],
+    "title": "Cabaz de Natal atinge preço recorde em Portugal. Há produtos que já custam mais 34% do que há um ano",
+    "lead": "O preço do cabaz alimentar recuou numa semana, mas as compras para a época natalícia continuam a ficar mais caras. Bacalhau, óleo alimentar e couve estão entre os produtos que mais pesam na carteira dos consumidores.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Economia",
+    "subsection": null,
+    "published_at": "2026-12-03T12:13:29+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 17,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695a8d6b0cf229bd2f8f8510/200"
+      },
+      "section_slug": "economia"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/greve-nas-prisoes-abre-frente-de-conflito-entre-guardas-e-igreja-catolica-sindicato-acusa-responsaveis-religiosos-de-ignorarem-a-realidade-das-cadeias/20261203/6b1158e40cf22114c9129cda",
+    "site_article_id": "6b1158e40cf22114c9129cda",
+    "aliases": [],
+    "title": "Greve nas prisões abre frente de conflito entre guardas e Igreja Católica. Sindicato acusa responsáveis religiosos de ignorarem a realidade das cadeias",
+    "lead": "A intervenção da Igreja Católica sobre os efeitos da greve na vida dos reclusos não caiu bem junto dos guardas prisionais. O sindicato responde com críticas à posição da instituição e aponta o dedo às condições vividas diariamente nas cadeias portuguesas.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T11:56:20+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 18,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b115aaf0cf294b9345ec997/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/eduardo-oliveira-e-silva-seguro-e-a-oportunidade-perdida/20261203/6b1157770cf29f111c0f58b0",
+    "site_article_id": "6b1157770cf29f111c0f58b0",
+    "aliases": [],
+    "title": "Seguro e a oportunidade perdida",
+    "lead": "No dia da Restauração, o PR podia ter evocado a resistência da Ucrânia e denunciado a ameaça russa.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03T11:50:15+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": null,
+    "zones": [],
+    "rank": 19,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/falta-de-medicos-obriga-a-transferir-chamadas-do-centro-antivenenos-para-o-inem-e-sns24/20261203/6b1156780cf22114c9129cd6",
+    "site_article_id": "6b1156780cf22114c9129cd6",
+    "aliases": [],
+    "title": "Falta de médicos obriga a transferir chamadas do Centro Antivenenos para o INEM e SNS24",
+    "lead": "O INEM confirma constrangimentos nas escalas do CIAV após a aposentação de dois clínicos, assegurando que o serviço será reforçado com mais dois profissionais ainda durante este mês de dezembro",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T11:46:00+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 20,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6a3e74180cf27f6588a6d5f9/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/cultura/noticias/bruno-mars-regressa-a-portugal-apos-dez-anos-concerto-em-lisboa-tera-dois-convidados-especiais/20261203/6b1152f10cf294b9345ec983",
+    "site_article_id": "6b1152f10cf294b9345ec983",
+    "aliases": [],
+    "title": "Bruno Mars regressa a Portugal após dez anos. Concerto em Lisboa terá dois convidados especiais",
+    "lead": "Quase uma década depois da última atuação no país, o cantor norte-americano prepara o regresso aos palcos portugueses. O espetáculo está marcado para agosto e contará também com Anderson .Paak e Janelle Monáe.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Cultura",
+    "subsection": null,
+    "published_at": "2026-12-03T11:30:57+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 21,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1152e10cf29f111c0f58a5/200"
+      },
+      "section_slug": "cultura"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/joao-dias-anthropic-quando-a-seguranca-da-ia-entra-em-bolsa/20261203/6b114faf0cf29f111c0f5892",
+    "site_article_id": "6b114faf0cf29f111c0f5892",
+    "aliases": [],
+    "title": "Anthropic: quando a segurança da IA entra em bolsa",
+    "lead": "Fundada por dissidentes da OpenAI preocupados com a crescente orientação comercial da organização, a Anthropic acaba de concluir a maior oferta pública inicial da história. A segurança, que define a empresa desde a origem, passa agora a ser avaliada também pelos mercados",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03T11:17:02+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": null,
+    "zones": [],
+    "rank": 22,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/excesso-de-velocidade-nas-estradas-portuguesas-psp-apanhou-mais-de-28-mil-condutores-em-dez-meses/20261203/6b114dd00cf29f111c0f5865",
+    "site_article_id": "6b114dd00cf29f111c0f5865",
+    "aliases": [],
+    "title": "Excesso de velocidade nas estradas portuguesas: PSP apanhou mais de 28 mil condutores em dez meses",
+    "lead": "A polícia contabilizou milhares de infrações nos primeiros dez meses do ano, incluindo mais de 1.400 casos muito graves. Os dados são divulgados numa altura em que Portugal regista mais vítimas mortais nas estradas do que no mesmo período de 2025.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T11:09:04+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 23,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dbbcd0cf2d7f14f26e3b3/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/economia/noticias/economia-portuguesa-pode-ganhar-novo-impulso-com-espanha-empresas-tem-oportunidades-para-crescer-e-reforcar-equipas/20261203/6b114acd0cf2c0fc744b8735",
+    "site_article_id": "6b114acd0cf2c0fc744b8735",
+    "aliases": [],
+    "title": "Economia portuguesa pode ganhar novo impulso com Espanha. Empresas têm oportunidades para crescer e reforçar equipas",
+    "lead": "O crescimento da economia portuguesa e a perspetiva de maior dinamismo em Espanha podem abrir novas oportunidades para as empresas nacionais. Com mais de 27% das exportações portuguesas destinadas ao mercado espanhol, a capacidade de recrutar e encontrar profissionais qualificados ganha importância. Plataformas como o BizPliz podem ajudar nesta ligação",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Economia",
+    "subsection": null,
+    "published_at": "2026-12-03T10:56:13+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 24,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b114a4c0cf22114c9129c83/200"
+      },
+      "section_slug": "economia"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/cultura/noticias/morreu-chi-mcbride-ator-que-passou-por-boston-public-e-hawaii-five-0-tinha-65-anos/20261203/6b1149790cf294b9345ec940",
+    "site_article_id": "6b1149790cf294b9345ec940",
+    "aliases": [],
+    "title": "Morreu Chi McBride, ator que passou por \"Boston Public\" e \"Hawaii Five-0\". Tinha 65 anos",
+    "lead": "O ator norte-americano construiu uma carreira entre a televisão e o cinema, com participações em várias produções conhecidas do público. A morte foi confirmada pelo filho, que revelou ter sido uma notícia totalmente inesperada.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Cultura",
+    "subsection": null,
+    "published_at": "2026-12-03T10:50:33+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 25,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1149550cf29f111c0f585b/200"
+      },
+      "section_slug": "cultura"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/duas-mortes-num-suv-estacionado-ford-chama-704-mil-carros-as-oficinas-e-ainda-nao-tem-solucao/20261203/6b1145630cf22114c9129c77",
+    "site_article_id": "6b1145630cf22114c9129c77",
+    "aliases": [],
+    "title": "Duas mortes num SUV estacionado. Ford chama 704 mil carros às oficinas e ainda não tem solução",
+    "lead": "Gases de escape com monóxido de carbono podem chegar ao habitáculo de dois modelos muito vendidos nos EUA. A marca já tinha investigado queixas semelhantes em 2023 e dado o caso por encerrado.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-03T10:33:07+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 26,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b11453e0cf294b9345ec934/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/dois-mil-milhoes-de-estrelas-buracos-negros-e-planetas-desconhecidos-o-novo-mapa-da-via-lactea/20261203/6b1140800cf294b9345ec91f",
+    "site_article_id": "6b1140800cf294b9345ec91f",
+    "aliases": [],
+    "title": "Dois mil milhões de estrelas, buracos negros e planetas desconhecidos: o novo mapa da Via Láctea",
+    "lead": "A missão Gaia, da Agência Espacial Europeia, revelou um dos mais completos retratos da nossa galáxia. Entre as descobertas estão 23 buracos negros que permaneciam praticamente invisíveis, milhares de potenciais exoplanetas e um objeto que bate um recorde de proximidade à Terra.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T10:12:16+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 27,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1140720cf294b9345ec91e/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/isabel-souto-o-silencio-dos-lideres-e-o-maior-aliado-da-corrupcao/20261203/6b113dd20cf22114c9129c5a",
+    "site_article_id": "6b113dd20cf22114c9129c5a",
+    "aliases": [],
+    "title": "O Silêncio dos Líderes é o Maior Aliado da Corrupção",
+    "lead": "Cinco anos depois do Regime Geral de Prevenção da Corrupção, Portugal tem leis exemplares e lideranças ausentes — e é nesse vazio que a corrupção continua a vencer.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03T10:00:50+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": null,
+    "zones": [],
+    "rank": 28,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/homicidios-em-contexto-de-violencia-domestica-atingem-valor-mais-elevado-em-quatro-anos/20261203/6b1135990cf294b9345ec907",
+    "site_article_id": "6b1135990cf294b9345ec907",
+    "aliases": [],
+    "title": "Homicídios em contexto de violência doméstica atingem valor mais elevado em quatro anos",
+    "lead": "Vinte e sete pessoas foram condenadas por homicídio conjugal em 2025, mais 3,8% do que no ano anterior. Os homens continuam a representar a esmagadora maioria dos condenados, segundo os dados da Direção-Geral da Política de Justiça.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T09:25:45+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 29,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/696e45220cf2d7f14f26f0cb/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/homicidio-no-cacem-tera-sido-motivado-por-vinganca-pj-detem-dois-suspeitos/20261203/6b1131010cf294b9345ec8fe",
+    "site_article_id": "6b1131010cf294b9345ec8fe",
+    "aliases": [],
+    "title": "Homicídio no Cacém terá sido motivado por vingança: PJ detém dois suspeitos",
+    "lead": "Dois homens, de 23 e 24 anos, foram detidos por suspeitas de terem matado a tiro um jovem de 21 anos, numa rua do Cacém. A investigação aponta para um possível ajuste de contas relacionado com um episódio de violência ocorrido em 2025.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T09:06:09+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 30,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc6be0cf2d7f14f26e67f/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/guterres-despede-se-da-onu-com-homenagem-a-portugal-tudo-o-que-fiz-de-certo-ou-errado-aprendi-no-meu-proprio-pais/20261203/6b112edc0cf29f111c0f5823",
+    "site_article_id": "6b112edc0cf29f111c0f5823",
+    "aliases": [],
+    "title": "Guterres despede-se da ONU com homenagem a Portugal: \"Tudo o que fiz de certo ou errado aprendi no meu próprio país\"",
+    "lead": "A menos de um mês de abandonar a liderança das Nações Unidas, António Guterres fez um balanço dos dez anos de mandato e atribuiu a Portugal os princípios que orientaram a sua atuação internacional. Na cerimónia de homenagem em Nova Iorque, recordou a ditadura, a pobreza e a consolidação da democracia portuguesa.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-12-03T08:57:00+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 31,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b05b48a0cf2c0fc744b76c8/200"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/rangel-alerta-para-aumento-da-agressividade-russa-apos-novos-ataques-e-um-motivo-de-grande-preocupacao/20261203/6b1129fb0cf294b9345ec8ea",
+    "site_article_id": "6b1129fb0cf294b9345ec8ea",
+    "aliases": [],
+    "title": "Rangel alerta para aumento da agressividade russa após novos ataques: \"É um motivo de grande preocupação\"",
+    "lead": "A reação do ministro dos Negócios Estrangeiros português surge depois de uma nova ofensiva russa contra Kiev, que fez pelo menos quatro mortos esta quinta-feira. Paulo Rangel condenou também os ataques a instalações diplomáticas e manifestou solidariedade à Alemanha.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-03T08:36:11+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 32,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6aa2f3e10cf20dc52778bea7/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/dezembro-marca-o-pico-do-el-nino-fenomeno-devera-prolongar-se-ate-a-primavera-de-2027/20261203/6b1129170cf294b9345ec8e1",
+    "site_article_id": "6b1129170cf294b9345ec8e1",
+    "aliases": [],
+    "title": "Dezembro marca o pico do El Niño. Fenómeno deverá prolongar-se até à primavera de 2027",
+    "lead": "A Organização Meteorológica Mundial prevê que o fenómeno atinja a intensidade máxima este mês e em janeiro, mas alerta que os seus efeitos nas temperaturas, na precipitação e nos ecossistemas marinhos vão persistir muito para além desse período.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T08:32:23+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 33,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6ad631900cf299bc29542abb/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/presidencia-aberta-continua-no-alentejo-seguro-vai-andar-de-comboio-e-visitar-hospitais-e-empresas/20261203/6b11256d0cf22114c9129c1a",
+    "site_article_id": "6b11256d0cf22114c9129c1a",
+    "aliases": [],
+    "title": "Presidência Aberta continua no Alentejo: Seguro vai andar de comboio e visitar hospitais e empresas",
+    "lead": "O Presidente da República dedica o terceiro dia da iniciativa à economia e à fixação de população ativa na região. O programa inclui passagens por Beja, Odemira, Santiago do Cacém, Évora e Arraiolos.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-12-03T08:16:45+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 34,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6aef72d50cf2051820fb0c86/200"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/dinheiro-ou-cartao-os-desafios-dos-pagamentos/20261203/6b1123b70cf29f111c0f5806",
+    "site_article_id": "6b1123b70cf29f111c0f5806",
+    "aliases": [],
+    "title": "Dinheiro ou cartão: Os desafios dos pagamentos",
+    "lead": "Os pagamentos em dinheiro e com cartão apresentam vantagens e limitações, tanto para consumidores como para comerciantes. Entre custos, acessibilidade e riscos de fraude, garantir a liberdade de escolha é fundamental para que ninguém fique de fora.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T08:09:27+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 35,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1123670cf2c0fc744b86e3/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/ataque-a-casal-em-valongo-a-frente-da-filha-bebe-arguidos-confessam-em-tribunale-mostram-se-arrependidos/20261202/6b1073e40cf29f111c0f5764",
+    "site_article_id": "6b1073e40cf29f111c0f5764",
+    "aliases": [],
+    "title": "Ataque a casal em Valongo à frente da filha bebé: arguidos confessam em tribunal e mostram-se arrependidos",
+    "lead": "Seis dos 12 arguidos acusados de atacar violentamente um casal junto a um supermercado admitiram esta quarta-feira, em tribunal, a sua participação nas agressões e manifestaram arrependimento. No arranque do julgamento, foi ainda acordado o pagamento de uma indemnização de 30 mil euros às vítimas",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T19:39:16+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 36,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc6be0cf2d7f14f26e67f/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/antonio-guterres-quer-sucessor-escolhido-o-mais-rapido-possivel-perante-impasse-na-onu/20261202/6b1069e40cf29f111c0f575d",
+    "site_article_id": "6b1069e40cf29f111c0f575d",
+    "aliases": [],
+    "title": "António Guterres quer sucessor escolhido \"o mais rápido possível\" perante impasse na ONU",
+    "lead": "Guterres considera \"absolutamente essencial\" que o seu sucessor na liderança da ONU seja escolhido o quanto antes. O mandato do português termina a 31 de dezembro, mas o processo continua sem uma decisão, depois de dez votações informais no Conselho de Segurança",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-02T18:56:36+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 37,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b05b48a0cf2c0fc744b76c8/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/joao-mauricio-bras-quando-as-maquinas-decidirem-que-ja-nao-precisam-de-nos/20261202/6b1064c90cf22114c9129b6b",
+    "site_article_id": "6b1064c90cf22114c9129b6b",
+    "aliases": [],
+    "title": "Quando as máquinas decidirem que já não precisam de nós",
+    "lead": "O ponto decisivo desta transformação está na possibilidade de um sistema vir a decidir que a intervenção humana é desnecessária ou constitui um obstáculo aos objetivos que procura alcançar. Uma coisa é criar máquinas que decidem sem nós; outra é criar máquinas que possam decidir que nós não devemos participar na decisão.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-02T18:34:49+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": null,
+    "zones": [],
+    "rank": 38,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/suspeito-de-matar-mulher-brasileira-perto-de-uma-loja-em-viseu-fica-em-prisao-preventiva/20261202/6b1063950cf29f111c0f5756",
+    "site_article_id": "6b1063950cf29f111c0f5756",
+    "aliases": [],
+    "title": "Suspeito de matar mulher brasileira perto de uma loja em Viseu fica em prisão preventiva",
+    "lead": "A mulher foi atacada junto a uma loja, na Avenida da Bélgica, e morreu no local. Segundo a Polícia Judiciária, o homem, de 31 anos, perseguia a vítima por motivos passionais. Rayane tinha apresentado queixa contra ele na véspera do homicídio.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T18:29:41+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 39,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695a52400cf2559133784423/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/liga-portuguesa-contra-o-cancro-angaria-1-9-milhoes-de-euros-no-peditorio-de-2026/20261202/6b1060070cf22114c9129b63",
+    "site_article_id": "6b1060070cf22114c9129b63",
+    "aliases": [],
+    "title": "Liga Portuguesa Contra o Cancro angaria 1,9 milhões de euros no peditório de 2026",
+    "lead": "A campanha contou com a ajuda de milhares de voluntários e vai permitir continuar a apoiar doentes oncológicos e famílias que enfrentam dificuldades financeiras durante o tratamento. Apesar de o valor ficar abaixo do registado em 2025, a Liga destaca a solidariedade dos portugueses, numa altura marcada pelo aumento do custo de vida.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T18:14:31+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 40,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b105fff0cf22114c9129b62/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/erro-no-calculo-das-pensoes-mais-de-metade-dos-pensionistas-ja-devolveu-o-dinheiro-recebido-a-mais/20261202/6b1052940cf29f111c0f5719",
+    "site_article_id": "6b1052940cf29f111c0f5719",
+    "aliases": [],
+    "title": "Erro no cálculo das pensões: mais de metade dos pensionistas já devolveu o dinheiro recebido a mais",
+    "lead": "A Caixa Geral de Aposentações reviu o valor de pensões já atribuídas depois de detetar um erro nos cálculos. A ministra do Trabalho revelou que mais de metade dos pensionistas afetados já regularizou a situação e devolveu o montante extra de uma só vez.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T17:17:07+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 41,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695ac21b0cf229bd2f8f903c/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/noite-de-terror-em-nova-jersia-termina-com-duas-criancas-e-um-policia-mortos/20261202/6b104ea60cf22114c9129b12",
+    "site_article_id": "6b104ea60cf22114c9129b12",
+    "aliases": [],
+    "title": "Noite de terror em Nova Jérsia termina com duas crianças e um polícia mortos",
+    "lead": "Duas crianças e um agente policial estão entre as vítimas de uma sequência de tiroteios que terminou com o suspeito morto pelas autoridades. Quatro polícias ficaram feridos durante o confronto, mas não correm risco de vida.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T17:00:22+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 42,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b104e290cf22114c9129b0d/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/isabel-moreira-denuncia-bullying-contra-mulheres-deputadas-na-assembleia-da-republica-e-um-exercicio-de-saude-mental-estar-no-parlamento/20261202/6b104cbe0cf294b9345ec7c9",
+    "site_article_id": "6b104cbe0cf294b9345ec7c9",
+    "aliases": [],
+    "title": "Isabel Moreira denuncia bullying contra mulheres deputadas na Assembleia da República: \"É um exercício de saúde mental estar no Parlamento\"",
+    "lead": "A deputada socialista diz que ser mulher no Parlamento é hoje um \"exercício de extrema brutalidade\". Durante uma reunião da Comissão de Assuntos Constitucionais, Isabel Moreira denunciou um alegado padrão de interrupções e intimidação contra mulheres do PS, do PAN e do Livre.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-12-02T16:52:14+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 43,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b104cb60cf2c0fc744b85d9/200"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/filho-de-marques-detido-em-madrid-por-homicidio-na-noite-de-natal-na-porta-de-casa-uma-intrigante-inscricao-em-latim/20261202/6b1048ad0cf22114c9129afe",
+    "site_article_id": "6b1048ad0cf22114c9129afe",
+    "aliases": [],
+    "title": "Filho de marquês detido em Madrid por homicídio na noite de Natal. Na porta de casa, uma intrigante inscrição em latim",
+    "lead": "Um homem de 63 anos foi encontrado com ferimentos de arma branca numa rua de Madrid, na madrugada de Natal de 2025, e não sobreviveu. Quase um ano depois, a Polícia Nacional deteve o filho de um marquês, de 33 anos, suspeito do crime e de ter tentado envenenar o próprio pai com loendro, uma planta muito tóxica.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-02T16:34:53+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 44,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc2520cf22dd7c7f512ef/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/ryanair-afasta-regresso-aos-acores-e-aponta-taxas-aeroportuarias-nada-aconteceu-para-tornar-o-destino-competitivo/20261202/6b1042eb0cf29f111c0f56ec",
+    "site_article_id": "6b1042eb0cf29f111c0f56ec",
+    "aliases": [],
+    "title": "Ryanair afasta regresso aos Açores e aponta taxas aeroportuárias: \"Nada aconteceu para tornar o destino competitivo\"",
+    "lead": "Ouvido no parlamento regional, o diretor comercial da companhia apontou o aumento das taxas aeroportuárias e dos custos de operação como principais razões para manter os voos suspensos. Jason McGuinness garantiu ainda que a saída não foi motivada pelo alegado incumprimento de um contrato com a Visit Azores, mas admitiu que esse diferendo foi \"a gota de água\".",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T16:10:18+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 45,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695aa9400cf2c7eb24469437/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/pj-detem-mais-dois-suspeitos-de-homicidio-em-camarate-vitima-foi-atraida-para-falso-encontro-sexual/20261202/6b1040710cf2c0fc744b85b0",
+    "site_article_id": "6b1040710cf2c0fc744b85b0",
+    "aliases": [],
+    "title": "PJ detém mais dois suspeitos de homicídio em Camarate. Vítima foi atraída para falso encontro sexual",
+    "lead": "Um homem de 29 anos foi morto a tiro pelas costas, em julho, depois de ter sido atraído para um encontro sexual com o objetivo de ser assaltado. Três pessoas estão em prisão preventiva, incluindo um jovem de 16 anos suspeito de ter efetuado o disparo.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T15:59:45+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 46,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695a6f900cf2c7eb2446877a/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/teatro-italiano-poe-fim-a-tradicao-de-quase-140-anos-atores-brancos-deixam-de-pintar-o-rosto-para-interpretar-personagens-negras/20261202/6b103a770cf29f111c0f56d1",
+    "site_article_id": "6b103a770cf29f111c0f56d1",
+    "aliases": [],
+    "title": "Teatro italiano põe fim a tradição de quase 140 anos: atores brancos deixam de pintar o rosto para interpretar personagens negras",
+    "lead": "Pela primeira vez desde a estreia da ópera no teatro italiano, em 1887, a personagem de Otelo não será representada com recurso a blackface. A mudança acompanha uma tendência já seguida por outras grandes casas de ópera internacionais, mas não convence todos os artistas.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-02T15:34:15+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 47,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b10399d0cf22114c9129adf/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/o-que-esta-a-acontecer-nas-cadeias-portuguesas-esta-a-preocupar-a-igreja-catolica/20261202/6b1038c90cf29f111c0f56ce",
+    "site_article_id": "6b1038c90cf29f111c0f56ce",
+    "aliases": [],
+    "title": "O que está a acontecer nas cadeias portuguesas está a preocupar a Igreja Católica",
+    "lead": "A greve dos guardas prisionais está a provocar dificuldades no funcionamento dos estabelecimentos prisionais. A Comissão Episcopal da Pastoral Social recebeu relatos de instabilidade e pede que sejam salvaguardados os direitos dos reclusos, numa altura em que a paralisação deverá prolongar-se até janeiro.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T15:27:05+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 48,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695ac2eb0cf229bd2f8f9066/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/estradas-portuguesas-registam-mais-mortes-em-2026-ja-ha-435-vitimas-mortais/20261202/6b1035390cf22114c9129ad5",
+    "site_article_id": "6b1035390cf22114c9129ad5",
+    "aliases": [],
+    "title": "Estradas portuguesas registam mais mortes em 2026: já há 435 vítimas mortais",
+    "lead": "O número de pessoas que perderam a vida em acidentes rodoviários aumentou 7,3% face ao mesmo período do ano passado. Entre janeiro e novembro, houve também mais acidentes e feridos graves, segundo os dados provisórios da Autoridade Nacional de Segurança Rodoviária.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02T15:11:53+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": null,
+    "zones": [],
+    "rank": 49,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc7ba0cf2b450a146716e/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "rss:link",
+      "site_article_id": "url",
+      "title": "rss:title",
+      "lead": "rss:description (CDATA, entidades HTML)",
+      "published_at": "rss:pubDate",
+      "section": "url (slug; o RSS não tem category)",
+      "authors": "o RSS não tem autor"
+    }
+  }
+]

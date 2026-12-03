@@ -1,0 +1,2466 @@
+[
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/pedro-antunes-dez-meses/20261203/6b11879e0cf294b9345eca46",
+    "site_article_id": "6b11879e0cf294b9345eca46",
+    "aliases": [],
+    "title": "Dez meses",
+    "lead": null,
+    "authors": [
+      {
+        "name": "Pedro Antunes",
+        "role": "texto",
+        "url": "https://sol.iol.pt/perfil/pedro-antunes/6958f1610cf2c7eb244616c1",
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "Pedro Antunes",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03T15:15:00+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao",
+      "ultimas"
+    ],
+    "rank": 0,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "html:.block--query-time (HH:MM Lisboa) + data do URL",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/jose-paulo-do-carmo-ca-estamos-os-96-da-avo/20261203/6b116b5b0cf29f111c0f58e6",
+    "site_article_id": "6b116b5b0cf29f111c0f58e6",
+    "aliases": [],
+    "title": "\"Cá estamos\": os 96 da avó",
+    "lead": null,
+    "authors": [
+      {
+        "name": "José Paulo do Carmo",
+        "role": "texto",
+        "url": "https://sol.iol.pt/perfil/jose-paulo-do-carmo/69527eac0cf229bd2f8dd1e3",
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "José Paulo do Carmo",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao"
+    ],
+    "rank": 1,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/bacalhau-a-pataco/20261203/6b116ab60cf294b9345ec9ce",
+    "site_article_id": "6b116ab60cf294b9345ec9ce",
+    "aliases": [],
+    "title": "Bacalhau a pataco",
+    "lead": null,
+    "authors": [
+      {
+        "name": "José A. Ferreira Machado",
+        "role": "texto",
+        "url": "https://sol.iol.pt/perfil/jose-a-ferreira-machado/694b3bb70cf28fe430489aaa",
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "José A. Ferreira Machado",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao"
+    ],
+    "rank": 2,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/marta-goncalves-base-zero/20261203/6b1161e10cf29f111c0f58cf",
+    "site_article_id": "6b1161e10cf29f111c0f58cf",
+    "aliases": [],
+    "title": "Base zero",
+    "lead": null,
+    "authors": [
+      {
+        "name": "Marta Gonçalves",
+        "role": "texto",
+        "url": "https://sol.iol.pt/perfil/marta-goncalves/699daec10cf27f6588a62edc",
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "Marta Gonçalves",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao"
+    ],
+    "rank": 3,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/eduardo-oliveira-e-silva-seguro-e-a-oportunidade-perdida/20261203/6b1157770cf29f111c0f58b0",
+    "site_article_id": "6b1157770cf29f111c0f58b0",
+    "aliases": [],
+    "title": "Seguro e a oportunidade perdida",
+    "lead": null,
+    "authors": [
+      {
+        "name": "Eduardo Oliveira",
+        "role": "texto",
+        "url": null,
+        "affiliation": null
+      },
+      {
+        "name": "Silva",
+        "role": "texto",
+        "url": null,
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "Eduardo Oliveira e Silva",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao"
+    ],
+    "rank": 4,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/joao-dias-anthropic-quando-a-seguranca-da-ia-entra-em-bolsa/20261203/6b114faf0cf29f111c0f5892",
+    "site_article_id": "6b114faf0cf29f111c0f5892",
+    "aliases": [],
+    "title": "Anthropic: quando a segurança da IA entra em bolsa",
+    "lead": null,
+    "authors": [
+      {
+        "name": "João Dias",
+        "role": "texto",
+        "url": "https://sol.iol.pt/perfil/joao-dias/6ab4f44d0cf22b9f8904c91a",
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "João Dias",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao"
+    ],
+    "rank": 5,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/isabel-souto-o-silencio-dos-lideres-e-o-maior-aliado-da-corrupcao/20261203/6b113dd20cf22114c9129c5a",
+    "site_article_id": "6b113dd20cf22114c9129c5a",
+    "aliases": [],
+    "title": "O Silêncio dos Líderes é o Maior Aliado da Corrupção",
+    "lead": null,
+    "authors": [
+      {
+        "name": "Isabel Souto",
+        "role": "texto",
+        "url": "https://sol.iol.pt/perfil/isabel-souto/6b113d8e0cf2c0fc744b871d",
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "Isabel Souto",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao"
+    ],
+    "rank": 6,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/joao-mauricio-bras-quando-as-maquinas-decidirem-que-ja-nao-precisam-de-nos/20261202/6b1064c90cf22114c9129b6b",
+    "site_article_id": "6b1064c90cf22114c9129b6b",
+    "aliases": [],
+    "title": "Quando as máquinas decidirem que já não precisam de nós",
+    "lead": null,
+    "authors": [
+      {
+        "name": "João Maurício Brás",
+        "role": "texto",
+        "url": "https://sol.iol.pt/perfil/joao-mauricio-bras/695901920cf255913377dd8b",
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "João Maurício Brás",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao"
+    ],
+    "rank": 7,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/opiniao/noticias/filipe-nunes-o-matuto-e-o-indio/20261202/6b1029690cf29f111c0f568a",
+    "site_article_id": "6b1029690cf29f111c0f568a",
+    "aliases": [],
+    "title": "O Matuto e o Índio",
+    "lead": null,
+    "authors": [
+      {
+        "name": "Filipe Nunes",
+        "role": "texto",
+        "url": "https://sol.iol.pt/perfil/filipe-nunes/695a54700cf229bd2f8f78bf",
+        "affiliation": null
+      }
+    ],
+    "agencies": [],
+    "byline_raw": "Filipe Nunes",
+    "section": "Opinião",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "opiniao",
+    "piece_type_raw": "opiniao",
+    "zone": "opiniao",
+    "zones": [
+      "opiniao"
+    ],
+    "rank": 8,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "/img/icons/icon-pin-arrow.svg"
+      },
+      "section_slug": "opiniao"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "authors": "html:.block--post-author-name a (perfil /perfil/<slug>/<id>)",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/governo-defende-criacao-de-canais-de-retorno-voluntario-para-o-bangladesh/20261203/6b11899f0cf22114c9129d6f",
+    "site_article_id": "6b11899f0cf22114c9129d6f",
+    "aliases": [],
+    "title": "Governo defende criação de canais de retorno voluntário para o Bangladesh",
+    "lead": "O Executivo defende mecanismos de retorno voluntário e seguro para cidadãos que deixem de reunir condições para permanecer em Portugal. A proposta poderá envolver incentivos à cooperação do Bangladesh através da política de vistos e de medidas comerciais.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-12-03T15:24:00+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "destaque",
+    "zones": [
+      "destaque",
+      "ultimas",
+      "politica"
+    ],
+    "rank": 9,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1189890cf2c0fc744b8836/720"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "html:.block--query-time (HH:MM Lisboa) + data do URL",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/dinheiro-ou-cartao-os-desafios-dos-pagamentos/20261203/6b1123b70cf29f111c0f5806",
+    "site_article_id": "6b1123b70cf29f111c0f5806",
+    "aliases": [],
+    "title": "Dinheiro ou cartão: Os desafios dos pagamentos",
+    "lead": "Os pagamentos em dinheiro e com cartão apresentam vantagens e limitações, tanto para consumidores como para comerciantes. Entre custos, acessibilidade e riscos de fraude, garantir a liberdade de escolha é fundamental para que ninguém fique de fora.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "destaque",
+    "zones": [
+      "destaque"
+    ],
+    "rank": 10,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1123670cf2c0fc744b86e3/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/presidencia-aberta-continua-no-alentejo-seguro-vai-andar-de-comboio-e-visitar-hospitais-e-empresas/20261203/6b11256d0cf22114c9129c1a",
+    "site_article_id": "6b11256d0cf22114c9129c1a",
+    "aliases": [],
+    "title": "Presidência Aberta continua no Alentejo: Seguro vai andar de comboio e visitar hospitais e empresas",
+    "lead": "O Presidente da República dedica o terceiro dia da iniciativa à economia e à fixação de população ativa na região. O programa inclui passagens por Beja, Odemira, Santiago do Cacém, Évora e Arraiolos.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "destaque",
+    "zones": [
+      "destaque",
+      "politica"
+    ],
+    "rank": 11,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6aef72d50cf2051820fb0c86/720"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/guterres-despede-se-da-onu-com-homenagem-a-portugal-tudo-o-que-fiz-de-certo-ou-errado-aprendi-no-meu-proprio-pais/20261203/6b112edc0cf29f111c0f5823",
+    "site_article_id": "6b112edc0cf29f111c0f5823",
+    "aliases": [],
+    "title": "Guterres despede-se da ONU com homenagem a Portugal: \"Tudo o que fiz de certo ou errado aprendi no meu próprio país\"",
+    "lead": "A menos de um mês de abandonar a liderança das Nações Unidas, António Guterres fez um balanço dos dez anos de mandato e atribuiu a Portugal os princípios que orientaram a sua atuação internacional. Na cerimónia de homenagem em Nova Iorque, recordou a ditadura, a pobreza e a consolidação da democracia portuguesa.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "destaque",
+    "zones": [
+      "destaque",
+      "politica"
+    ],
+    "rank": 12,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b05b48a0cf2c0fc744b76c8/720"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/pedro-da-cunha-seria-uma-desgraca-para-os-idosos-acabar-se-com-o-dinheiro/20261203/6b1164370cf22114c9129cf7",
+    "site_article_id": "6b1164370cf22114c9129cf7",
+    "aliases": [],
+    "title": "Pedro da Cunha. \"Seria uma desgraça para os idosos acabar-se com o dinheiro\"",
+    "lead": "Pedro da Cunha é o presidente da Denária, uma plataforma que luta contra o fim do dinheiro físico, e defende que o Parlamento já devia ter legislado contra as empresas que recusam receber em numerário: é proibido, mas não há coimas para os infratores. O líder da Denária dá conta do prejuízo para os mais idosos, bem como para a educação dos mais novos. As pessoas quando têm dinheiro físico controlam muito mais as suas finanças, defende. Diz ainda não ser contra os cartões de crédito.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "destaque",
+    "zones": [
+      "destaque",
+      "economia"
+    ],
+    "rank": 13,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1164260cf29f111c0f58d4/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/dezembro-marca-o-pico-do-el-nino-fenomeno-devera-prolongar-se-ate-a-primavera-de-2027/20261203/6b1129170cf294b9345ec8e1",
+    "site_article_id": "6b1129170cf294b9345ec8e1",
+    "aliases": [],
+    "title": "Dezembro marca o pico do El Niño. Fenómeno deverá prolongar-se até à primavera de 2027",
+    "lead": "A Organização Meteorológica Mundial prevê que o fenómeno atinja a intensidade máxima este mês e em janeiro, mas alerta que os seus efeitos nas temperaturas, na precipitação e nos ecossistemas marinhos vão persistir muito para além desse período.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "destaque",
+    "zones": [
+      "destaque"
+    ],
+    "rank": 14,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6ad631900cf299bc29542abb/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/economia/noticias/festejar-o-dia-mundial-da-criatividade-em-portugal/20261203/6b1187b30cf22114c9129d69",
+    "site_article_id": "6b1187b30cf22114c9129d69",
+    "aliases": [],
+    "title": "Festejar o dia mundial da criatividade em Portugal",
+    "lead": "Em Portugal, a World Creativity Day, iniciativa da WCO, já passou por Amarante, Vila Verde, Barcelos, Fafe e Madeira e prepara-se agora para alargar horizontes",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Economia",
+    "subsection": null,
+    "published_at": "2026-12-03T15:16:00+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2",
+      "ultimas",
+      "economia",
+      "cultura"
+    ],
+    "rank": 15,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b11867a0cf22114c9129d65/720"
+      },
+      "section_slug": "economia"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "html:.block--query-time (HH:MM Lisboa) + data do URL",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/tecnologia/noticias/bruxelas-ameaca-multar-meta-por-nao-travar-milhoes-de-burlas-no-facebook-e-instagram/20261203/6b1182530cf294b9345eca0b",
+    "site_article_id": "6b1182530cf294b9345eca0b",
+    "aliases": [],
+    "title": "Bruxelas ameaça multar Meta por não travar milhões de burlas no Facebook e Instagram",
+    "lead": "A Comissão Europeia acusa a tecnológica de não proteger os utilizadores de anúncios fraudulentos, incluindo esquemas gerados por IA com figuras públicas, podendo aplicar uma coima até 6% do volume de negócios global",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Tecnologia",
+    "subsection": null,
+    "published_at": "2026-12-03T14:53:00+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2",
+      "ultimas",
+      "tecnologia"
+    ],
+    "rank": 16,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6ad774960cf23b0ed4fdecbe/720"
+      },
+      "section_slug": "tecnologia"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "html:.block--query-time (HH:MM Lisboa) + data do URL",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/lobo-iberico-morto-e-mutilado-em-braganca-animal-foi-encontrado-sem-caneca-e-patas/20261203/6b117db60cf22114c9129d34",
+    "site_article_id": "6b117db60cf22114c9129d34",
+    "aliases": [],
+    "title": "Lobo-ibérico morto e mutilado em Bragança. Animal foi encontrado sem caneça e patas",
+    "lead": "O corpo do animal, pertencente a uma espécie protegida, foi descoberto sem cabeça, patas e cauda em Guadramil. A Junta de Freguesia condena o caso e pede que sejam apuradas todas as circunstâncias da morte.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T14:33:00+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2",
+      "ultimas",
+      "sociedade"
+    ],
+    "rank": 17,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6a22adef0cf21fcd83775969/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "html:.block--query-time (HH:MM Lisboa) + data do URL",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/jovem-detido-por-tentativa-de-homicidio-apos-disparar-quatro-vezes-contra-ex-amigo-em-loures/20261203/6b1179d00cf294b9345ec9e9",
+    "site_article_id": "6b1179d00cf294b9345ec9e9",
+    "aliases": [],
+    "title": "Jovem detido por tentativa de homicídio após disparar quatro vezes contra ex-amigo em Loures",
+    "lead": "A vítima, de 25 anos, foi atingida por quatro disparos de caçadeira na Quinta da Fonte, na Apelação. Continua internada no hospital, devido à gravidade dos ferimentos. O suspeito ficou em prisão preventiva.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2",
+      "sociedade"
+    ],
+    "rank": 18,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/695abb390cf2c7eb244697f9/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/pneumonias-bacterianas-provocaram-mais-de-6-300-mortes-nos-hospitais-portugueses-em-2025/20261203/6b1171d90cf29f111c0f58ff",
+    "site_article_id": "6b1171d90cf29f111c0f58ff",
+    "aliases": [],
+    "title": "Pneumonias bacterianas provocaram mais de 6.300 mortes nos hospitais portugueses em 2025",
+    "lead": "Mais de 60 mil pessoas foram internadas em Portugal por doenças respiratórias em 2025 e 10.423 morreram durante o internamento. As pneumonias bacterianas estiveram na origem de mais de metade dos casos, sobretudo entre os idosos com 75 ou mais anos",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2"
+    ],
+    "rank": 19,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc00f0cf2d7f14f26e49e/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/desporto/noticias/suarez-assume-bracadeira-de-capitao-do-sporting-paulo-fonseca-muda-lideranca-do-balneario/20261203/6b116f8a0cf294b9345ec9d9",
+    "site_article_id": "6b116f8a0cf294b9345ec9d9",
+    "aliases": [],
+    "title": "Suárez assume braçadeira de capitão do Sporting. Paulo Fonseca muda liderança do balneário",
+    "lead": "O avançado colombiano passa a liderar a hierarquia de capitães dos leões, por escolha do treinador e com o apoio de Frederico Varandas. Altimira fica na segunda posição, numa estrutura que mantém Gonçalo Inácio, Eduardo Quaresma, Maxi Araújo e Nuno Santos.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Desporto",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2",
+      "desporto"
+    ],
+    "rank": 20,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b116f740cf29f111c0f58f1/720"
+      },
+      "section_slug": "desporto"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/desporto/noticias/leonardo-jardim-deixa-o-flamengo-apos-conquistar-o-campeonato-brasileiro/20261203/6b116a530cf2c0fc744b87bf",
+    "site_article_id": "6b116a530cf2c0fc744b87bf",
+    "aliases": [],
+    "title": "Leonardo Jardim deixa o Flamengo após conquistar o campeonato brasileiro",
+    "lead": "O treinador português encerra o ciclo no clube carioca depois de vencer o Brasileirão e o Campeonato Carioca na sua época de estreia, numa saída que também abrange o diretor de futebol José Boto",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Desporto",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2",
+      "desporto"
+    ],
+    "rank": 21,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b116a0c0cf29f111c0f58e4/720"
+      },
+      "section_slug": "desporto"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/feriados-e-pontes-de-2027-seis-miniferias-a-gastar-so-tres-dias/20261203/6b1169d90cf29f111c0f58e3",
+    "site_article_id": "6b1169d90cf29f111c0f58e3",
+    "aliases": [],
+    "title": "Feriados e pontes de 2027. Seis miniférias a gastar só três dias",
+    "lead": "O calendário de 2027 permite seis escapadinhas gastando apenas três dias de férias, e dezembro guarda uma combinação capaz de transformar quatro dias de férias em oito de descanso seguido.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2"
+    ],
+    "rank": 22,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1169710cf22114c9129d00/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/vaca-alvo-de-abusos-sexuais-durante-praxe-universitaria-ha-denuncias-de-outras-praticas-violentas/20261203/6b115d760cf22114c9129cdf",
+    "site_article_id": "6b115d760cf22114c9129cdf",
+    "aliases": [],
+    "title": "Vaca alvo de abusos sexuais durante praxe universitária. Há denúncias de outras práticas violentas",
+    "lead": "Um estudante de Medicina Veterinária da Universidade de Gante está a ser investigado na Bélgica por suspeitas de abusos sexuais contra uma vaca durante uma atividade de praxe. Há também denúncias de outros episódios violentos e humilhantes numa associação estudantil",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-2",
+    "zones": [
+      "grelha-2",
+      "internacional"
+    ],
+    "rank": 23,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b115ced0cf2c0fc744b8797/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/menino-de-11-anos-agredido-por-colega-de-13-anos-em-escola-de-vila-nova-de-santo-andre-gnr-foi-chamada/20261203/6b1191920cf294b9345eca77",
+    "site_article_id": "6b1191920cf294b9345eca77",
+    "aliases": [],
+    "title": "Menino de 11 anos agredido por colega de 13 anos em escola de Vila Nova de Santo André. GNR foi chamada",
+    "lead": "A criança terá sido agarrada com um golpe conhecido como «mata-leão» por um aluno mais velho, numa agressão que levou os responsáveis da escola a alertar as autoridades. A mãe decidiu levar o filho ao hospital por precaução.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03T15:58:00+00:00",
+    "published_at_precision": "datetime",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "ultimas",
+    "zones": [
+      "ultimas",
+      "sociedade"
+    ],
+    "rank": 24,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc12c0cf22dd7c7f512b5/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "published_at": "html:.block--query-time (HH:MM Lisboa) + data do URL",
+      "section": "url (slug → nome do menu)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)",
+      "lead": "html:.block--post-excerpt"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/falcons-em-fim-de-vida-poem-em-risco-missoes-medicas/20261120/6aff4f770cf2778fa9ca713f",
+    "site_article_id": "6aff4f770cf2778fa9ca713f",
+    "aliases": [],
+    "title": "Falcons em fim de vida põem em risco missões médicas",
+    "lead": "Dentro de meses restará apenas um Falcon operacional na esquadra da Força Aérea, revelam documentos internos.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-11-20",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "foco",
+    "zones": [
+      "foco"
+    ],
+    "rank": 25,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/economia/noticias/cabaz-de-natal-atinge-preco-recorde-em-portugal-ha-produtos-que-ja-custam-mais-34-do-que-ha-um-ano/20261203/6b115ce90cf22114c9129cde",
+    "site_article_id": "6b115ce90cf22114c9129cde",
+    "aliases": [],
+    "title": "Cabaz de Natal atinge preço recorde em Portugal. Há produtos que já custam mais 34% do que há um ano",
+    "lead": "O preço do cabaz alimentar recuou numa semana, mas as compras para a época natalícia continuam a ficar mais caras. Bacalhau, óleo alimentar e couve estão entre os produtos que mais pesam na carteira dos consumidores.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Economia",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-3",
+    "zones": [
+      "grelha-3",
+      "economia"
+    ],
+    "rank": 26,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/695a8d6b0cf229bd2f8f8510/720"
+      },
+      "section_slug": "economia"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)",
+      "lead": "html:.block--post-excerpt"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/greve-nas-prisoes-abre-frente-de-conflito-entre-guardas-e-igreja-catolica-sindicato-acusa-responsaveis-religiosos-de-ignorarem-a-realidade-das-cadeias/20261203/6b1158e40cf22114c9129cda",
+    "site_article_id": "6b1158e40cf22114c9129cda",
+    "aliases": [],
+    "title": "Greve nas prisões abre frente de conflito entre guardas e Igreja Católica. Sindicato acusa responsáveis religiosos de ignorarem a realidade das cadeias",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-3",
+    "zones": [
+      "grelha-3"
+    ],
+    "rank": 27,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b115aaf0cf294b9345ec997/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/falta-de-medicos-obriga-a-transferir-chamadas-do-centro-antivenenos-para-o-inem-e-sns24/20261203/6b1156780cf22114c9129cd6",
+    "site_article_id": "6b1156780cf22114c9129cd6",
+    "aliases": [],
+    "title": "Falta de médicos obriga a transferir chamadas do Centro Antivenenos para o INEM e SNS24",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-3",
+    "zones": [
+      "grelha-3"
+    ],
+    "rank": 28,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6a3e74180cf27f6588a6d5f9/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/cultura/noticias/bruno-mars-regressa-a-portugal-apos-dez-anos-concerto-em-lisboa-tera-dois-convidados-especiais/20261203/6b1152f10cf294b9345ec983",
+    "site_article_id": "6b1152f10cf294b9345ec983",
+    "aliases": [],
+    "title": "Bruno Mars regressa a Portugal após dez anos. Concerto em Lisboa terá dois convidados especiais",
+    "lead": "Quase uma década depois da última atuação no país, o cantor norte-americano prepara o regresso aos palcos portugueses. O espetáculo está marcado para agosto e contará também com Anderson .Paak e Janelle Monáe.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Cultura",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "grelha-3",
+    "zones": [
+      "grelha-3",
+      "cultura"
+    ],
+    "rank": 29,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1152e10cf29f111c0f58a5/720"
+      },
+      "section_slug": "cultura"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)",
+      "lead": "html:.block--post-excerpt"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/gta-6-a-febre-que-bateu-recordes-e-alterou-rotinas-em-todo-o-mundo/20261130/6b0d87110cf2c0fc744b821b",
+    "site_article_id": "6b0d87110cf2c0fc744b821b",
+    "aliases": [],
+    "title": "GTA 6: a febre que bateu recordes e alterou rotinas em todo o mundo",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-11-30",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "versa",
+    "zones": [
+      "versa"
+    ],
+    "rank": 30,
+    "excluded_reason": null,
+    "site_meta": {
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:img[alt]",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/duas-mortes-num-suv-estacionado-ford-chama-704-mil-carros-as-oficinas-e-ainda-nao-tem-solucao/20261203/6b1145630cf22114c9129c77",
+    "site_article_id": "6b1145630cf22114c9129c77",
+    "aliases": [],
+    "title": "Duas mortes num SUV estacionado. Ford chama 704 mil carros às oficinas e ainda não tem solução",
+    "lead": "Gases de escape com monóxido de carbono podem chegar ao habitáculo de dois modelos muito vendidos nos EUA. A marca já tinha investigado queixas semelhantes em 2023 e dado o caso por encerrado.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "internacional",
+    "zones": [
+      "internacional",
+      "mais-vistos"
+    ],
+    "rank": 31,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b11453e0cf294b9345ec934/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/rangel-alerta-para-aumento-da-agressividade-russa-apos-novos-ataques-e-um-motivo-de-grande-preocupacao/20261203/6b1129fb0cf294b9345ec8ea",
+    "site_article_id": "6b1129fb0cf294b9345ec8ea",
+    "aliases": [],
+    "title": "Rangel alerta para aumento da agressividade russa após novos ataques: \"É um motivo de grande preocupação\"",
+    "lead": "A reação do ministro dos Negócios Estrangeiros português surge depois de uma nova ofensiva russa contra Kiev, que fez pelo menos quatro mortos esta quinta-feira. Paulo Rangel condenou também os ataques a instalações diplomáticas e manifestou solidariedade à Alemanha.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "internacional",
+    "zones": [
+      "internacional"
+    ],
+    "rank": 32,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6aa2f3e10cf20dc52778bea7/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/filho-de-marques-detido-em-madrid-por-homicidio-na-noite-de-natal-na-porta-de-casa-uma-intrigante-inscricao-em-latim/20261202/6b1048ad0cf22114c9129afe",
+    "site_article_id": "6b1048ad0cf22114c9129afe",
+    "aliases": [],
+    "title": "Filho de marquês detido em Madrid por homicídio na noite de Natal. Na porta de casa, uma intrigante inscrição em latim",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 33,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dc2520cf22dd7c7f512ef/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/um-cranio-encontrado-durante-obras-revelou-o-destino-macabro-de-quatro-mulheres-desaparecidas-ha-quase-uma-decada-nos-eua/20261202/6b102e7b0cf29f111c0f5693",
+    "site_article_id": "6b102e7b0cf29f111c0f5693",
+    "aliases": [],
+    "title": "Um crânio encontrado durante obras revelou o destino macabro de quatro mulheres desaparecidas há quase uma década nos EUA",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 34,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b102e5e0cf22114c9129aaf/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/oficiais-da-psp-fogem-das-promocoes/20261130/6b0d6e420cf2c0fc744b81fe",
+    "site_article_id": "6b0d6e420cf2c0fc744b81fe",
+    "aliases": [],
+    "title": "Oficiais da PSP fogem das promoções",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-11-30",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 35,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b0d6dfb0cf22114c9129739/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/alugou-um-carro-e-nunca-mais-o-devolveu-gnr-encontrou-veiculo-de-32-mil-euros-estacionado-na-rua/20261130/6b0da1a40cf294b9345ec473",
+    "site_article_id": "6b0da1a40cf294b9345ec473",
+    "aliases": [],
+    "title": "Alugou um carro e nunca mais o devolveu. GNR encontrou veículo de 32 mil euros estacionado na rua",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-11-30",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 36,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6a5886d80cf2f6a1a1e70e4f/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/duarte-pio-quer-revisao-da-constituicao-para-permitir-que-portugueses-escolham-entre-monarquia-e-republica/20261130/6b0dbe4a0cf2c0fc744b82b1",
+    "site_article_id": "6b0dbe4a0cf2c0fc744b82b1",
+    "aliases": [],
+    "title": "Duarte Pio quer revisão da Constituição para permitir que portugueses escolham entre Monarquia e República",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-11-30",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 37,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695ac4ef0cf2559133785d1d/200"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/economia/noticias/pensoes-vao-aumentar-em-2027-saiba-quanto-recebe-a-mais-consoante-o-valor-da-reforma/20261130/6b0d6ffa0cf2c0fc744b8200",
+    "site_article_id": "6b0d6ffa0cf2c0fc744b8200",
+    "aliases": [],
+    "title": "Pensões vão aumentar em 2027. Saiba quanto recebe a mais consoante o valor da reforma",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Economia",
+    "subsection": null,
+    "published_at": "2026-11-30",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 38,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695dbe460cf2b450a1466ea0/200"
+      },
+      "section_slug": "economia"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/menina-de-10-anos-engravida-apos-anos-de-abusos-sexuais-suspeito-foi-detido/20261202/6b1009e70cf22114c9129a2b",
+    "site_article_id": "6b1009e70cf22114c9129a2b",
+    "aliases": [],
+    "title": "Menina de 10 anos engravida após anos de abusos sexuais. Suspeito foi detido",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 39,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/695a35b90cf28fe4304a87bb/200"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/influencer-que-sofreu-acidente-durante-direto-nas-redes-sociais-foi-constituida-arguida-pelo-crime-de-conducao-perigosa/20261202/6b0fd1f30cf294b9345ec65f",
+    "site_article_id": "6b0fd1f30cf294b9345ec65f",
+    "aliases": [],
+    "title": "Influencer que sofreu acidente durante direto nas redes sociais constituída arguida pelo crime de condução perigosa",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 40,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b0d9b9e0cf22114c912978e/200"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/vida/noticias/primeiro-o-alho-ou-a-cebola-o-erro-que-arruina-o-refogado-e-quase-toda-a-gente-comete/20260415/69dfabbb0cf27f6588a69024",
+    "site_article_id": "69dfabbb0cf27f6588a69024",
+    "aliases": [],
+    "title": "Primeiro o alho ou a cebola? O erro que arruína o refogado e quase toda a gente comete",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Vida&Lifestyle",
+    "subsection": null,
+    "published_at": "2026-04-15",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "mais-vistos",
+    "zones": [
+      "mais-vistos"
+    ],
+    "rank": 41,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/69dfab860cf27cac6fcf2080/200"
+      },
+      "section_slug": "vida"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "url (slug → nome do menu)",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/cultura/noticias/morreu-chi-mcbride-ator-que-passou-por-boston-public-e-hawaii-five-0-tinha-65-anos/20261203/6b1149790cf294b9345ec940",
+    "site_article_id": "6b1149790cf294b9345ec940",
+    "aliases": [],
+    "title": "Morreu Chi McBride, ator que passou por \"Boston Public\" e \"Hawaii Five-0\". Tinha 65 anos",
+    "lead": "O ator norte-americano construiu uma carreira entre a televisão e o cinema, com participações em várias produções conhecidas do público. A morte foi confirmada pelo filho, que revelou ter sido uma notícia totalmente inesperada.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Cultura",
+    "subsection": null,
+    "published_at": "2026-12-03",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "cultura",
+    "zones": [
+      "cultura"
+    ],
+    "rank": 42,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1149550cf29f111c0f585b/720"
+      },
+      "section_slug": "cultura"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/desporto/noticias/liverpool-cria-projeto-em-memoria-de-diogo-jota-e-andre-silva-para-levar-futebol-a-criancas-com-menos-oportunidades/20261202/6b0feb590cf29f111c0f55bc",
+    "site_article_id": "6b0feb590cf29f111c0f55bc",
+    "aliases": [],
+    "title": "Liverpool cria projeto em memória de Diogo Jota e André Silva para levar futebol a crianças com menos oportunidades",
+    "lead": "A Fundação do Liverpool revelou como vai aplicar os 551 mil euros angariados após a morte de Diogo Jota e do irmão. O plano inclui duas competições para crianças, distribuição de material desportivo e programas de formação.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Desporto",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "desporto",
+    "zones": [
+      "desporto"
+    ],
+    "rank": 43,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b0fe8b70cf29f111c0f55b7/720"
+      },
+      "section_slug": "desporto"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/vida/noticias/bad-bunny-e-drake-entre-os-artistas-mais-ouvidos-do-ano-spotify-wrapped-2026-ja-esta-disponivel/20261202/6b1032460cf2c0fc744b8592",
+    "site_article_id": "6b1032460cf2c0fc744b8592",
+    "aliases": [],
+    "title": "Bad Bunny e Drake entre os artistas mais ouvidos do ano. Spotify Wrapped 2026 já está disponível",
+    "lead": "A retrospectiva anual da plataforma já está disponível e revela as músicas, artistas, álbuns e podcasts que marcaram os últimos meses. A edição deste ano inclui novas funcionalidades, como um \"gémeo musical\" e uma viagem pela evolução dos hábitos de audição. A nível nacional, Plutónio é o artista mais ouvido.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Vida&Lifestyle",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "vida-lifestyle",
+    "zones": [
+      "vida-lifestyle"
+    ],
+    "rank": 44,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b1031750cf29f111c0f56ba/720"
+      },
+      "section_slug": "vida"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/vida/noticias/tecnologia-natureza-e-bem-estar-emocional-pantone-revela-cor-de-2027-escolha-reflete-os-desafios-de-um-mundo-cada-vez-mais-digital/20261202/6b1009410cf2c0fc744b8502",
+    "site_article_id": "6b1009410cf2c0fc744b8502",
+    "aliases": [],
+    "title": "Tecnologia, natureza e bem-estar emocional: Pantone revela cor de 2027. Escolha reflete os desafios de um mundo cada vez mais digital",
+    "lead": "A inteligência artificial, a aceleração tecnológica e a procura por uma maior ligação à natureza estão entre as preocupações que ajudam a explicar a escolha.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Vida&Lifestyle",
+    "subsection": null,
+    "published_at": "2026-12-02",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "vida-lifestyle",
+    "zones": [
+      "vida-lifestyle"
+    ],
+    "rank": 45,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b10078c0cf29f111c0f5623/720"
+      },
+      "section_slug": "vida"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/vida/noticias/chef-com-tres-estrelas-michelin-morre-aos-57-anos/20261130/6b0d79d50cf294b9345ec418",
+    "site_article_id": "6b0d79d50cf294b9345ec418",
+    "aliases": [],
+    "title": "Chef com três estrelas Michelin morre aos 57 anos",
+    "lead": "O cozinheiro, uma das figuras mais influentes da alta gastronomia europeia, morreu subitamente este sábado, em Viena. O restaurante que tinha o seu nome tornou-se, em 2019, o primeiro na Áustria a conquistar três estrelas Michelin.",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Vida&Lifestyle",
+    "subsection": null,
+    "published_at": "2026-11-30",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "vida-lifestyle",
+    "zones": [
+      "vida-lifestyle"
+    ],
+    "rank": 46,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b0d79a10cf294b9345ec417/720"
+      },
+      "section_slug": "vida"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/tecnologia/noticias/russia-prepara-rival-do-starlink-para-reforcar-capacidade-militar-e-desafiar-vantagem-dos-eua/20261129/6b0c15ee0cf29f111c0f5164",
+    "site_article_id": "6b0c15ee0cf29f111c0f5164",
+    "aliases": [],
+    "title": "Rússia prepara rival do Starlink para reforçar capacidade militar e desafiar vantagem dos EUA",
+    "lead": "A Rússia está a desenvolver a Rassvet, uma constelação de satélites que pretende rivalizar com o Starlink. Kiev alerta que o sistema poderá melhorar o controlo de drones e mísseis russos e alterar o equilíbrio militar na Ucrânia",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Tecnologia",
+    "subsection": null,
+    "published_at": "2026-11-29",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "tecnologia",
+    "zones": [
+      "tecnologia"
+    ],
+    "rank": 47,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b0c15870cf22114c9129595/720"
+      },
+      "section_slug": "tecnologia"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/tecnologia/noticias/openai-contra-ataca-apple-em-tribunal-por-roubo-de-segredos-comerciais/20261128/6b0aa67b0cf29f111c0f5073",
+    "site_article_id": "6b0aa67b0cf29f111c0f5073",
+    "aliases": [],
+    "title": "OpenAI contra-ataca Apple em tribunal por roubo de segredos comerciais",
+    "lead": "Em resposta a uma ação judicial da fabricante do iPhone, a criadora do ChatGPT acusa a tecnológica de obter documentos confidenciais através de um funcionário e de coagir fornecedores de hardware",
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Tecnologia",
+    "subsection": null,
+    "published_at": "2026-11-28",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "tecnologia",
+    "zones": [
+      "tecnologia"
+    ],
+    "rank": 48,
+    "excluded_reason": null,
+    "site_meta": {
+      "image": {
+        "url": "https://img.iol.pt/image/id/6acf7fd40cf23b0ed4fde459/720"
+      },
+      "section_slug": "tecnologia"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "lead": "html:.block--post-excerpt",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/multimedia/noticias/a-segundos-da-tragedia-crianca-salta-para-evitar-ser-atingida-por-comboio-na-letonia/20261201/6b0e986b0cf294b9345ec572",
+    "site_article_id": "6b0e986b0cf294b9345ec572",
+    "aliases": [],
+    "title": "A segundos da tragédia: criança salta para evitar ser atingida por comboio na Letónia",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Multimédia",
+    "subsection": null,
+    "published_at": "2026-12-01",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 49,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b0e97ac0cf2c0fc744b836e/720"
+      },
+      "section_slug": "multimedia"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/desporto/noticias/sporting-deixa-escapar-vantagem-mas-suarez-resgata-empate-frente-ao-manchester-united/20261125/6b075d680cf29f111c0f4aa0",
+    "site_article_id": "6b075d680cf29f111c0f4aa0",
+    "aliases": [],
+    "title": "Sporting deixa escapar vantagem, mas Suárez resgata empate frente ao Manchester United",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Desporto",
+    "subsection": null,
+    "published_at": "2026-11-25",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 50,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b075c120cf29f111c0f4a99/720"
+      },
+      "section_slug": "desporto"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/politica/noticias/mulheres-as-direitas-episodio-11-aborda-a-versao-frankenstein-do-orcamento-do-estado-e-a-resposta-da-europa-a-ameaca-russa/20261124/6b05b8290cf29f111c0f481b",
+    "site_article_id": "6b05b8290cf29f111c0f481b",
+    "aliases": [],
+    "title": "Mulheres às Direitas: Episódio 11 aborda a versão \"Frankenstein\" do Orçamento do Estado e a resposta da Europa à ameaça russa",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Política",
+    "subsection": null,
+    "published_at": "2026-11-24",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 51,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b05c9e80cf29f111c0f4858/720"
+      },
+      "section_slug": "politica"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/gnr-teve-de-se-desviar-para-nao-ser-atropelado-video-de-corrida-ilegal-mostra-motociclista-a-passar-a-alta-velocidade/20261123/6b044c0d0cf294b9345eb5cd",
+    "site_article_id": "6b044c0d0cf294b9345eb5cd",
+    "aliases": [],
+    "title": "GNR teve de se desviar para não ser atropelado. Vídeo de corrida ilegal mostra motociclista a passar a alta velocidade",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-11-23",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 52,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6aa05a260cf2b42132dc0b4a/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/terrivel-e-arrepiante-pai-e-filha-detidos-pelo-ice-quando-iam-para-um-batizado-video-da-operacao-gera-indignacao/20261123/6b042ec40cf294b9345eb590",
+    "site_article_id": "6b042ec40cf294b9345eb590",
+    "aliases": [],
+    "title": "\"Terrível e arrepiante\": pai e filha detidos pelo ICE quando iam para um batizado. Vídeo da operação gera indignação",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-11-23",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 53,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b042e830cf29f111c0f44bd/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/jogador-argentino-desmaia-em-entrevista-em-direto-para-a-televisao-apos-conquista-de-trofeu-internacional/20261122/6b0306ae0cf2c0fc744b7258",
+    "site_article_id": "6b0306ae0cf2c0fc744b7258",
+    "aliases": [],
+    "title": "Jogador argentino desmaia em entrevista em direto para a televisão após conquista de troféu internacional",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-11-22",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 54,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b0304e30cf22114c9128764/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/donald-trump-invade-jantar-politico-no-canada-sem-sair-dos-estados-unidos-a-imitacao-que-deixou-mark-carney-na-mira/20261122/6b02d1750cf22114c9128735",
+    "site_article_id": "6b02d1750cf22114c9128735",
+    "aliases": [],
+    "title": "Donald Trump invade jantar político no Canadá… sem sair dos Estados Unidos. A imitação que deixou Mark Carney na mira",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-11-22",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 55,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b02d1330cf29f111c0f436f/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/deputado-australiano-transforma-despedida-politica-num-pedido-de-casamento-foi-a-resposta-mais-direta-dada-neste-espaco/20261122/6b02c5ee0cf22114c9128731",
+    "site_article_id": "6b02c5ee0cf22114c9128731",
+    "aliases": [],
+    "title": "Deputado australiano transforma despedida política num pedido de casamento: \"Foi a resposta mais direta dada neste espaço\"",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-11-22",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 56,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b02c56d0cf294b9345eb450/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/sociedade/noticias/muito-daquilo-que-e-comecou-aqui-bryan-adams-regressa-a-portugal-e-revisita-lugar-marcante-da-infancia-isaltino-morais-prepara-homenagem-especial/20261122/6b02bdac0cf2c0fc744b721d",
+    "site_article_id": "6b02bdac0cf2c0fc744b721d",
+    "aliases": [],
+    "title": "\"Muito daquilo que é começou aqui\": Bryan Adams regressa a Portugal e revisita lugar marcante da infância. Isaltino Morais prepara homenagem especial",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Sociedade",
+    "subsection": null,
+    "published_at": "2026-11-22",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 57,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b02ba110cf22114c912872e/720"
+      },
+      "section_slug": "sociedade"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/desporto/noticias/a-multidao-deixou-de-esperar-por-ronaldo-cr7-tentou-dar-autografos-mas-ninguem-se-aproximou-para-receber/20261121/6b01bd360cf22114c912869e",
+    "site_article_id": "6b01bd360cf22114c912869e",
+    "aliases": [],
+    "title": "A multidão deixou de esperar por Ronaldo? CR7 tentou dar autógrafos... mas ninguém se aproximou para receber",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Desporto",
+    "subsection": null,
+    "published_at": "2026-11-21",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 58,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6abd59250cf22b9f8904d64d/720"
+      },
+      "section_slug": "desporto"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/estas-sao-as-cinzas-das-pessoas-que-vao-matar-sobreviventes-de-cancro-atacam-comissario-europeu-em-protesto-contra-pesticidas/20261120/6b0033190cf22114c91283e9",
+    "site_article_id": "6b0033190cf22114c91283e9",
+    "aliases": [],
+    "title": "\"Estas são as cinzas das pessoas que vão matar\": sobreviventes de cancro atacam comissário europeu em protesto contra pesticidas",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-11-20",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 59,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6b0032090cf2c0fc744b6f05/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  },
+  {
+    "url": "https://sol.iol.pt/internacional/noticias/agricultura-na-lua-cientistas-conseguem-cultivar-batatas-comestiveis-em-solo-lunar-simulado/20261119/6aff08d10cf2e35d2614a1a0",
+    "site_article_id": "6aff08d10cf2e35d2614a1a0",
+    "aliases": [],
+    "title": "Agricultura na Lua? Cientistas conseguem cultivar batatas comestíveis em solo lunar simulado",
+    "lead": null,
+    "authors": [],
+    "agencies": [],
+    "byline_raw": null,
+    "section": "Internacional",
+    "subsection": null,
+    "published_at": "2026-11-19",
+    "published_at_precision": "date",
+    "access": null,
+    "piece_type": "noticia",
+    "piece_type_raw": "noticias",
+    "zone": "multimedia",
+    "zones": [
+      "multimedia"
+    ],
+    "rank": 60,
+    "excluded_reason": null,
+    "site_meta": {
+      "has_video": true,
+      "image": {
+        "url": "https://img.iol.pt/image/id/6aff083b0cf25a4e1b1ad647/720"
+      },
+      "section_slug": "internacional"
+    },
+    "extraction_debug": {
+      "url": "html:a[href]",
+      "site_article_id": "url (id hex de 24 caracteres no fim)",
+      "title": "html:.block--post-title a",
+      "section": "html:.block--post-terms a",
+      "published_at": "url (AAAAMMDD, só data)",
+      "piece_type": "url (secção opiniao → opiniao; resto → noticia; entrevistas só no artigo, pelas tags)",
+      "access": "sem marca de premium na homepage (o SOL não tem paywall nas amostras)"
+    }
+  }
+]
