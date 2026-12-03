@@ -48,7 +48,9 @@ Detalhe em [docs/sites/](../sites/) e [parsers](parsers.md).
 - **Público**: bloqueia explicitamente cerca de 150 bots de IA, **incluindo o Claude Code**. Os agentes Claude não
   fazem pedidos ao publico.pt (trocar o User-Agent seria evasão). O crawl é corrido pelo utilizador, com o
   crawler dele; as amostras são fornecidas por ele em `sites/`.
-- **Servidor (Coolify)**: o Público responde 403 a todos os pedidos vindos do IP do servidor (localmente dava 200).
+- **Servidor (Coolify)**: o Público e o JN respondem 403 a todos os pedidos vindos do IP do servidor (localmente davam 200;
+  o Observador também recusa o `wp-sitemap.xml`, mas os artigos lêem-se directos). Em produção, JN e Público estão em
+  `fetch_via=proxy` desde 2026-12-03 e já lêem com sucesso.
   Decisão do utilizador (2026-12-03): sites bloqueados no servidor passam a ler pelo proxy ([crawl](crawl.md#leitura-por-proxy-implementado)),
   com User-Agent de browser. Isto contorna o bloqueio do site; o risco legal fica para a fase legal
   ([README](../README.md#adiado)). Os agentes Claude continuam a não fazer pedidos ao publico.pt.
