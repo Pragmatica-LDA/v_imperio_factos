@@ -1,11 +1,12 @@
 import type { ReactNode } from 'react'
-import { ago, PIECE, siteShort, SITES } from '../format'
+import { ago, PIECE, siteShort } from '../format'
+import { siteName } from '../sites'
 import { href } from '../router'
 import type { Card, Tone } from '../types'
 
 export function SiteTag({ site }: { site: string }) {
   return (
-    <span className={`site-tag site-${site}`} title={SITES[site]?.name ?? site}>
+    <span className={`site-tag site-${site}`} title={siteName(site)}>
       {siteShort(site)}
     </span>
   )

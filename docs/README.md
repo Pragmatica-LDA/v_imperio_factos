@@ -71,6 +71,8 @@ via CLI + skill. Detalhe e propostas por confirmar em [arquitectura](features/ar
 | Limiar "tema frio" / "tema quente" | 0,5 / 5,0 (`topics.cold_threshold`, `topics.hot_threshold`) | [temas](features/temas.md) |
 | Limiar de similaridade para duplicados | 0,75 (`duplicates.threshold`, MinHash; par BE/MAI mede 0,87) | [duplicados](features/duplicados.md) |
 | Front-office: janela, histórias, tom, IA | 24h, ≥2 entidades e 0,5 de sobreposição, ±0,25, 50 (`front.*`) | [frontend](features/frontend.md) |
+| Meio com coluna própria na homepage | mais de 10 notícias (`front.site_min_articles`) | [frontend](features/frontend.md) |
+| Comparação de entidades | 2–6 entidades, 30 dias por omissão, máx. 366 (`compare.*`) | [backoffice](features/backoffice.md#análises-comparativas-implementado) |
 | Componentes e pesos da volatilidade | a definir | [versoes](features/versoes.md) |
 
 Todos vivem no modelo `Parameter` (valores por omissão em `backend/core/parameters.py`), editáveis pela API (ver [backoffice](features/backoffice.md)).

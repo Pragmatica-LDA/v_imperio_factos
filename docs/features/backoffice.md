@@ -55,6 +55,16 @@ por um backoffice web. O Django admin fica como fallback.
 ### Admin
 - **O quê**: Django admin registado nas apps como fallback.
 
+### Análises comparativas (implementado)
+- **O quê**: comparações de entidades guardadas (ex.: André Ventura vs Luís Montenegro) que aparecem no front-office em
+  `#/comparar/<id>`. Guarda-se a configuração (título, descrição, 2 a `compare.max_entities` entidades, período
+  móvel `days` ou datas fixas `since`/`until`, `published`); os números são calculados quando se abre
+  (`backend/api/compare.py`), por isso acompanham as notícias novas.
+- **Onde**: admin → Entities → Comparisons (autocomplete de entidades) ou `POST/PATCH /api/comparisons/` (auditado;
+  `created_by` = quem criou). Só as `published` aparecem no front.
+- **Ficheiros-chave**: `backend/entities/models.py` (`Comparison`), `backend/api/compare.py`, `backend/tests/test_compare.py`.
+- **Adicionado/alterado em**: 2026-12-03.
+
 ### Fontes
 - **O quê**: adicionar e editar sites e pontos de entrada ([fontes](fontes.md)).
 
@@ -66,7 +76,7 @@ DRF com token auth em `/api/`; OpenAPI em `/api/docs/`. Todas as escritas são a
 - Fontes: `sites`, `entrypoints` (+ `run`), `discovery-runs`.
 - Crawl: `articles` (+ `versions`, `refetch`, `ingest`), `versions` (+ `analyze`), `fetches`, `failures` (+ `retry`).
 - Config: `parameters` (PATCH com `reason`), `audit`.
-- Entidades: `entities` (`review-queue`, `aliases`, `merge`); temas: `topics` (`review-queue`, `hot`, `editions`, `merge`).
+- Entidades: `entities` (`review-queue`, `aliases`, `merge`), `comparisons` (análises comparativas); temas: `topics` (`review-queue`, `hot`, `editions`, `merge`).
 - Análise e duplicados: `analyses`, `duplicates/clusters`.
 - Estatísticas: `stats`, `stats/crawl-health`.
 

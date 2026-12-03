@@ -3,7 +3,11 @@ import { useCallback, useEffect, useState } from 'react'
 
 export async function apiGet<T>(path: string): Promise<T> {
   const r = await fetch(path)
-  if (!r.ok) throw new Error(`${r.status} ${r.statusText}`)
+  if (!r.ok) {
+    // Erros da API vêm como {"detail": "..."} (ex.: 400 do /compare/); mostra-o em vez do status genérico.
+    const detail = await r.json().then((b: { detail?: unknown }) => b?.detail, () => null)
+    throw new Error(typeof detail === 'string' && detail ? detail : `${r.status} ${r.statusText}`)
+  }
   return r.json() as Promise<T>
 }
 

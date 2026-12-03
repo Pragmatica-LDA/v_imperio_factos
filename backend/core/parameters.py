@@ -99,10 +99,17 @@ DEFAULTS: dict[str, tuple[object, str]] = {
     "front.entity_exclude_roles": (["autor"], "Menções só com estes papéis não contam para o destaque"),
     "front.places_limit": (12, "Nº de locais em destaque"),
     "front.latest_per_site": (8, "Últimas notícias por meio"),
+    "front.site_min_articles": (10, "Um meio activo só tem coluna 'últimas por meio' com MAIS do que este nº de notícias"),
     "front.tone_threshold": (0.25, "Média do sentimento por entidade acima/abaixo da qual a notícia é positiva/negativa"),
     "front.ai_threshold": (50, "Indicador de IA (0–100) a partir do qual a notícia conta como 'com IA'"),
     "front.related_limit": (8, "Nº de notícias relacionadas em cada lista do detalhe"),
     "front.entity_days": (14, "Dias da série de menções no detalhe da entidade e do tema"),
+    "front.duplicates_clusters_limit": (40, "Nº de grupos de notícias iguais listados em #/iguais"),
+    "compare.max_entities": (6, "Máximo de entidades numa comparação"),
+    "compare.default_days": (30, "Período por omissão de uma comparação (dias)"),
+    "compare.max_days": (366, "Período máximo de uma comparação (dias)"),
+    "compare.topics_limit": (8, "Nº de temas por entidade na comparação"),
+    "compare.together_limit": (20, "Nº de notícias que citam várias das entidades comparadas"),
 }
 
 

@@ -3,12 +3,14 @@ import { useApi } from '../api'
 import { AiTag, Empty, ErrorBox, Loading, SiteTag, ToneDot } from '../components/ui'
 import { dateTime, num, PIECE } from '../format'
 import { href } from '../router'
+import { useSites } from '../sites'
 import type { Card, Page } from '../types'
 
 const PAGE = 50
 
 export default function Archive({ params }: { params: URLSearchParams }) {
   const [q, setQ] = useState(params.get('q') ?? '')
+  const sites = useSites()
   useEffect(() => setQ(params.get('q') ?? ''), [params])
   const offset = Number(params.get('offset') ?? 0)
   const api = new URLSearchParams()
@@ -36,9 +38,7 @@ export default function Archive({ params }: { params: URLSearchParams }) {
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Palavras no título…" aria-label="Pesquisar no título" />
         <select value={params.get('site') ?? ''} onChange={(e) => go({ site: e.target.value })} aria-label="Meio">
           <option value="">Todos os meios</option>
-          <option value="jn">JN</option>
-          <option value="publico">Público</option>
-          <option value="observador">Observador</option>
+          {sites?.map((s) => <option key={s.slug} value={s.slug}>{s.name}</option>)}
         </select>
         <select value={params.get('piece_type') ?? ''} onChange={(e) => go({ piece_type: e.target.value })} aria-label="Tipo de peça">
           <option value="">Todos os tipos</option>

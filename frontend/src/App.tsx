@@ -4,10 +4,13 @@ import { SiteTag } from './components/ui'
 import { dateLong } from './format'
 import Archive from './pages/Archive'
 import ArticlePage from './pages/ArticlePage'
+import { Compare, SavedComparisonPage } from './pages/Compare'
 import EntityPage from './pages/EntityPage'
+import Sharing from './pages/Sharing'
 import Home from './pages/Home'
 import TopicPage from './pages/TopicPage'
 import { href, useRoute } from './router'
+import { useSites } from './sites'
 import type { SearchResult } from './types'
 
 export default function App() {
@@ -16,6 +19,7 @@ export default function App() {
 
 function Shell() {
   const route = useRoute()
+  const sites = useSites()
   return (
     <div className="paper">
       <header className="masthead">
@@ -24,6 +28,8 @@ function Shell() {
           <nav className="mast-nav">
             <a href={href.home()} className={route.name === 'home' ? 'on' : ''}>Agora</a>
             <a href={href.archive()} className={route.name === 'archive' ? 'on' : ''}>Arquivo</a>
+            <a href={href.compare()} className={route.name === 'compare' || route.name === 'comparison' ? 'on' : ''}>Comparar</a>
+            <a href={href.sharing()} className={route.name === 'sharing' ? 'on' : ''}>Iguais</a>
           </nav>
         </div>
         <div className="mast-main">
@@ -31,7 +37,8 @@ function Shell() {
             Factos<span className="wordmark-dot">.</span>
           </a>
           <p className="mast-tag">
-            O que está a ser notícia, lido em <SiteTag site="jn" /> <SiteTag site="publico" /> <SiteTag site="observador" />
+            O que está a ser notícia{sites?.length ? ', lido em ' : ''}
+            {sites?.map((s) => <span key={s.slug}><SiteTag site={s.slug} /> </span>)}
           </p>
           <SearchBox />
         </div>
@@ -42,6 +49,9 @@ function Shell() {
         {route.name === 'entity' && <EntityPage id={route.id} />}
         {route.name === 'topic' && <TopicPage id={route.id} />}
         {route.name === 'archive' && <Archive params={route.params} />}
+        {route.name === 'compare' && <Compare params={route.params} />}
+        {route.name === 'comparison' && <SavedComparisonPage id={route.id} />}
+        {route.name === 'sharing' && <Sharing params={route.params} />}
       </main>
       <footer className="colophon">
         Factos · arquivo interno de notícias portuguesas · os indicadores (tom, IA, temperatura) são derivados por modelos e configuráveis

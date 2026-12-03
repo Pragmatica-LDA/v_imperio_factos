@@ -1,10 +1,9 @@
 import { useApi } from '../api'
 import { ArticleRow, DayBars, Empty, ErrorBox, Kicker, Loading, Meta, SiteTag, Spark, StackBar, ToneDot } from '../components/ui'
-import { ago, ENTITY_TYPE, num, PIECE, pct } from '../format'
+import { ago, ENTITY_TYPE, num, PIECE, pct, SITE_ORDER } from '../format'
 import { href } from '../router'
 import type { Bucket, HotTopic, Overview, Story, TrendingEntity } from '../types'
 
-const SITE_ORDER = ['jn', 'publico', 'observador']
 
 export default function Home() {
   const { data, error, loading, reload } = useApi<Overview>('/api/front/overview/', 120_000)

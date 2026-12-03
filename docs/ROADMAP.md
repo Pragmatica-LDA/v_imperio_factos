@@ -3,6 +3,19 @@
 Registo cronológico do que foi sendo feito. Mais recente primeiro.
 Cada entrada resume a sessão; o detalhe vive em `docs/features/<area>.md`.
 
+## 2026-12-03 — Comparar entidades, notícias iguais entre meios, meios dinâmicos
+- **Comparar** (`#/comparar`, `/api/front/compare/`): 2–6 entidades num período (notícias, quota de atenção, tom, por
+  meio, série diária sobreposta, temas partilhados, tipos de peça, papéis, notícias em comum). Estado no URL, partilhável.
+  **Análises guardadas** no backoffice (`entities.Comparison`, admin e `/api/comparisons/`), listadas no front e abertas
+  em `#/comparar/<id>`; guardam a configuração, os números são calculados ao abrir. Parâmetros `compare.*`.
+- **Iguais** (`#/iguais`, `/api/front/sharing/`): % de notícias de cada meio que saíram iguais noutro, originais vs
+  réplicas, matriz meio × meio com similaridade média e os grupos com a % de cada membro (a partir dos clusters MinHash).
+- **Meios dinâmicos** (`/api/front/sites/`): cabeçalho e filtros só com os meios activos no backoffice; coluna "por meio"
+  na homepage só com mais de `front.site_min_articles` (10) notícias; números da homepage só de meios activos.
+- 15 testes novos (`test_compare.py`, `test_sharing.py`, `test_front.py`).
+- Áreas: [frontend](features/frontend.md) · [backoffice](features/backoffice.md#análises-comparativas-implementado) · [duplicados](features/duplicados.md)
+- Commits: —
+
 ## 2026-12-03 — Novos sites: SOL, Expresso e Página UM
 Parsers novos (`backend/parsers/sol.py`, `expresso.py`, `paginaum.py`), notas em `docs/sites/`, fixtures e testes, e
 entrada no seed (o `bootstrap` cria-os no próximo deploy). SOL descobre pelo RSS (sitemaps de artigos vazios).

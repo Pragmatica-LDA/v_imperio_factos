@@ -172,10 +172,102 @@ export type TopicDetail = {
   articles: Card[]
 }
 
+/** Meio activo no backoffice; `listed` = mais de front.site_min_articles notícias (entra nas listas da homepage). */
+export type ApiSite = { slug: string; name: string; n_articles: number; listed: boolean }
+
 export type Page<T> = { count: number; next: string | null; previous: string | null; results: T[] }
 
 export type SearchResult = {
   entities: Counted[]
   topics: { id: number; name: string; temperature: number }[]
   articles: Card[]
+}
+
+// Comparar entidades (/api/front/compare/, /api/front/comparisons/) ------------------------------------------
+
+export type ComparePeriod = { since: string; until: string; days: number }
+
+export type CompareSite = { n: number; tone_avg: number | null } & Partial<Record<Tone, number>>
+
+export type CompareEntity = {
+  id: number
+  name: string
+  type: string
+  n_articles: number
+  /** n_articles ÷ soma dos n_articles das entidades comparadas (quota de atenção). */
+  share: number
+  sentiment: Record<Tone, number>
+  /** −1..1; null sem dados. */
+  tone_avg: number | null
+  sites: Record<string, CompareSite>
+  /** Um ponto por dia do período (mesmo com 0). */
+  series: { date: string; n: number }[]
+  piece_types: Record<string, number>
+  roles: Record<string, number>
+  positions: string[]
+  topics: Counted[]
+}
+
+export type CompareLimits = { min_entities: number; max_entities: number; max_days: number; default_days: number }
+
+export type CompareData = {
+  period: ComparePeriod
+  limits: CompareLimits
+  thresholds: { tone: number }
+  entities: CompareEntity[]
+  pairs: { a: number; b: number; n: number }[]
+  /** by_entity indexado pelo id da entidade (como string, chave JSON). */
+  shared_topics: { id: number; name: string; by_entity: Record<string, number> }[]
+  together: Card[]
+}
+
+export type SavedComparison = {
+  id: number
+  title: string
+  description: string
+  entities: { id: number; name: string; type: string }[]
+  days: number | null
+  since: string | null
+  until: string | null
+  updated_at: string
+}
+
+export type SavedComparisonList = { limits: CompareLimits; results: SavedComparison[] }
+
+export type SavedComparisonDetail = SavedComparison & { data: CompareData }
+
+// Notícias iguais entre meios (/api/front/sharing/) ----------------------------------------------------------------
+
+export type SharingSite = {
+  site: string
+  name: string
+  n_articles: number
+  n_shared: number
+  pct_shared: number | null
+  n_original: number
+  n_replica: number
+}
+
+export type SharingMember = {
+  article: number
+  site: string
+  title: string
+  url: string
+  published_at: string
+  is_original: boolean
+  /** Similaridade com o original (0..1). */
+  similarity: number
+}
+
+export type SharingData = {
+  period: ComparePeriod
+  /** Limiar MinHash a partir do qual duas notícias são "a mesma". */
+  threshold: number
+  /** Ainda não enviado pelo backend; se vier, limita os presets de período. */
+  limits?: Pick<CompareLimits, 'max_days' | 'default_days'>
+  totals: { n_articles: number; n_shared: number; pct_shared: number | null; n_clusters: number; by_origin: Record<string, number> }
+  sites: SharingSite[]
+  /** A → B: pct = notícias de A que também saíram em B ÷ notícias de A (assimétrica). */
+  matrix: { from: string; to: string; n: number; pct: number | null; similarity_avg: number | null }[]
+  clusters: { id: number; origin: string; members: SharingMember[] }[]
 }

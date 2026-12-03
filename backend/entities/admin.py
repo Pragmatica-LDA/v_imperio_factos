@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import ArticleEntity, Entity, EntityAlias
+from .models import ArticleEntity, Comparison, Entity, EntityAlias
 
 
 class EntityAliasInline(admin.TabularInline):
@@ -35,3 +35,27 @@ class ArticleEntityAdmin(admin.ModelAdmin):
     search_fields = ("name_in_text", "entity__canonical_name", "evidence")
     raw_id_fields = ("analysis", "entity")
     readonly_fields = ("debug",)
+
+
+@admin.register(Comparison)
+class ComparisonAdmin(admin.ModelAdmin):
+    """Análises comparativas que aparecem no front-office em #/comparar/<id>."""
+
+    list_display = ("id", "title", "entity_names", "days", "since", "until", "published", "updated_at")
+    list_filter = ("published",)
+    search_fields = ("title", "description", "entities__canonical_name")
+    autocomplete_fields = ("entities",)
+    readonly_fields = ("created_by", "created_at", "updated_at")
+
+    @admin.display(description="Entidades")
+    def entity_names(self, obj):
+        return ", ".join(e.canonical_name for e in obj.entities.all())
+
+    def get_queryset(self, request):
+        return super().get_queryset(request).prefetch_related("entities")
+
+    def save_model(self, request, obj, form, change):
+        if not change:
+            obj.created_by = request.user
+        super().save_model(request, obj, form, change)
+

@@ -22,13 +22,37 @@ export const dateLong = (d = new Date()) =>
 
 export const num = (n: number) => n.toLocaleString('pt-PT')
 
+/** Valor com sinal e 2 casas (tom médio −1..1): "+0,21", "−0,21", "—" sem dados. */
+export const signed = (v: number | null | undefined, digits = 2) =>
+  v === null || v === undefined
+    ? '—'
+    : `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toLocaleString('pt-PT', { minimumFractionDigits: digits, maximumFractionDigits: digits })}`
+
+/** "4 nov – 3 dez 2026" a partir de datas AAAA-MM-DD. */
+export const dateRange = (since: string, until: string) => {
+  const a = new Date(`${since}T12:00:00`)
+  const b = new Date(`${until}T12:00:00`)
+  const sameYear = a.getFullYear() === b.getFullYear()
+  const f = (d: Date, y: boolean) =>
+    d.toLocaleDateString('pt-PT', { day: 'numeric', month: 'short', ...(y ? { year: 'numeric' } : {}) })
+  return `${f(a, !sameYear)} – ${f(b, true)}`
+}
+
 export const pct = (a: number, b: number) => (b ? Math.round((100 * a) / b) : 0)
 
+// Rótulos curtos dos meios e a ordem editorial (cabeçalho, filtros, tabelas). Quais aparecem vem da API
+// (/api/front/sites/, meios activos no backoffice; ver sites.ts) e o nome oficial também; `name` é só fallback.
+// Um meio novo ganha aqui o rótulo e em styles.css a cor (--<slug>, .site-<slug>); sem isso aparece no fim.
 export const SITES: Record<string, { short: string; name: string }> = {
   jn: { short: 'JN', name: 'Jornal de Notícias' },
   publico: { short: 'PÚB', name: 'Público' },
   observador: { short: 'OBS', name: 'Observador' },
+  expresso: { short: 'EXP', name: 'Expresso' },
+  sol: { short: 'SOL', name: 'SOL' },
+  paginaum: { short: 'P1', name: 'Página UM' },
 }
+
+export const SITE_ORDER = Object.keys(SITES)
 
 export const siteShort = (slug: string) => SITES[slug]?.short ?? slug.slice(0, 3).toUpperCase()
 
@@ -66,3 +90,17 @@ export const SOURCE_TYPE: Record<string, string> = {
   testemunha: 'Testemunha',
   outro: 'Outro',
 }
+
+/** Origem de um grupo de notícias iguais (duplicates.Cluster.origin). */
+export const ORIGIN: Record<string, string> = {
+  lusa: 'Lusa',
+  agencia: 'Outra agência',
+  press_release: 'Comunicado',
+  desconhecida: 'Desconhecida',
+}
+
+/** Fracção 0..1 em percentagem legível ("11,7%"); "—" sem dados. */
+export const pctLabel = (v: number | null | undefined, digits = 0) =>
+  v === null || v === undefined
+    ? '—'
+    : `${(v * 100).toLocaleString('pt-PT', { minimumFractionDigits: digits, maximumFractionDigits: digits })}%`

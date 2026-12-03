@@ -98,11 +98,15 @@ def test_estatisticas_tom_e_ia(corpus):
 
 
 def test_overview_endpoint(api, corpus):
+    from tests.test_analysis import set_param
+
+    set_param("front.site_min_articles", 0)   # o corpus tem poucas notícias por meio
     r = api.get("/api/front/overview/")
     assert r.status_code == 200
     body = r.json()
     assert body["totals"]["articles_window"] == 3
-    assert {b["site"] for b in body["latest_by_site"]} >= {"jn", "observador", "publico"}
+    # Só meios activos com MAIS de front.site_min_articles notícias (o Público do corpus não tem nenhuma).
+    assert {b["site"] for b in body["latest_by_site"]} >= {"jn", "observador"}
     assert body["stories"] and body["entities"]
 
 
@@ -134,3 +138,24 @@ def test_entidade_tema_pesquisa_arquivo(api, corpus):
     assert s["entities"][0]["name"] == "Ana Costa"
     arch = api.get(f"/api/front/articles/?entity={ana.pk}&site=jn").json()
     assert arch["count"] == 2 and {x["id"] for x in arch["results"]} == {b.pk, c.pk}
+
+
+def test_meios_activos_e_limiar_das_listas(corpus):
+    """Cabeçalho: só meios activos. Listas 'por meio': activos com MAIS de front.site_min_articles notícias."""
+    from django.core.cache import cache
+
+    from sources.models import Site
+    from tests.test_analysis import set_param
+
+    Site.objects.filter(slug="publico").update(active=False)
+    set_param("front.site_min_articles", 1)   # corpus: JN tem 2 notícias activas, Observador 2
+    cache.clear()
+    sites = {s["slug"]: s for s in APIClient().get("/api/front/sites/").json()}
+    assert "publico" not in sites and sites["jn"]["n_articles"] == 2 and sites["jn"]["listed"]
+    assert all(s["listed"] == (s["n_articles"] > 1) for s in sites.values())
+
+    set_param("front.site_min_articles", 2)   # 2 não é mais do que 2: ninguém tem coluna
+    ov = front.compute_overview(timezone.now())
+    assert ov["latest_by_site"] == []
+    set_param("front.site_min_articles", 1)
+    assert {b["site"] for b in front.compute_overview(timezone.now())["latest_by_site"]} == {"jn", "observador"}

@@ -281,7 +281,8 @@ def trending_entities(now, window_h: float, places: bool = False) -> list[dict]:
 
 def compute_stats(now) -> dict:
     """Tom, IA e tipo de peça (arquivo todo e por meio) + série diária de notícias por meio."""
-    arts = dict(Article.objects.filter(status="active").values_list("pk", "site__slug"))
+    # Só meios activos no backoffice (um meio desactivado com histórico não aparece nos números).
+    arts = dict(Article.objects.filter(status="active", site__active=True).values_list("pk", "site__slug"))
     latest = latest_analyses(arts)
     an_to_art = {v: k for k, v in latest.items()}
     avgs = dict(ArticleEntity.objects.filter(analysis_id__in=an_to_art, is_location=False).exclude(sentiment="")
@@ -354,15 +355,26 @@ def hot_topics(now) -> list[dict]:
     return out
 
 
+def active_sites() -> list[dict]:
+    """Meios activos no backoffice (Site.active), com o nº de notícias activas. `listed`: tem mais do que
+    `front.site_min_articles` notícias e por isso entra nas listas por meio da homepage."""
+    min_n = int(P("front.site_min_articles"))
+    rows = (Site.objects.filter(active=True).order_by("name")
+            .annotate(n=Count("articles", filter=Q(articles__status="active"))).values("slug", "name", "n"))
+    return [{"slug": r["slug"], "name": r["name"], "n_articles": r["n"], "listed": r["n"] > min_n} for r in rows]
+
+
 def compute_overview(now) -> dict:
     window = float(P("front.window_h"))
     since = now - timedelta(hours=window)
     recent = _active_articles().filter(t__gte=since, t__lte=now + timedelta(hours=1))
     per_site = int(P("front.latest_per_site"))
     latest_by_site = []
-    for site in Site.objects.filter(active=True).order_by("name"):
-        arts = list(_active_articles().filter(site=site).order_by("-t")[:per_site])
-        latest_by_site.append({"site": site.slug, "name": site.name, "articles": enrich(arts)})
+    for site in active_sites():
+        if not site["listed"]:
+            continue
+        arts = list(_active_articles().filter(site__slug=site["slug"]).order_by("-t")[:per_site])
+        latest_by_site.append({"site": site["slug"], "name": site["name"], "articles": enrich(arts)})
     return {
         "generated_at": now, "window_h": window,
         "totals": {
@@ -690,3 +702,70 @@ class SearchView(PublicView):
             "topics": [{"id": t.pk, "name": t.name, "temperature": round(t.temperature, 3)} for t in topics],
             "articles": enrich(arts),
         })
+
+
+# Comparação de entidades ------------------------------------------------------------------------------------------
+
+class SitesView(PublicView):
+    @extend_schema(responses=OpenApiTypes.OBJECT)
+    def get(self, request):
+        """Meios activos no backoffice (cabeçalho e filtros do front-office), com `listed` (> front.site_min_articles)."""
+        data = cache.get("api:front:sites")
+        if data is None:
+            data = active_sites()
+            cache.set("api:front:sites", data, int(P("cache.front_s")))
+        return Response(data)
+
+
+class CompareView(PublicView):
+    @extend_schema(responses=OpenApiTypes.OBJECT, parameters=[
+        OpenApiParameter("e", OpenApiTypes.STR, description="IDs das entidades, separados por vírgulas (2 a compare.max_entities)"),
+        OpenApiParameter("days", OpenApiTypes.INT), OpenApiParameter("since", OpenApiTypes.DATE),
+        OpenApiParameter("until", OpenApiTypes.DATE)])
+    def get(self, request):
+        """Compara entidades no período: notícias, quota de atenção, tom, por meio, série, temas e notícias em comum."""
+        from api import compare
+
+        q = request.query_params
+        d0, d1 = compare.period(q.get("days"), q.get("since"), q.get("until"))
+        return Response(compare.compare(compare.parse_ids(q.get("e")), d0, d1))
+
+
+class ComparisonListView(PublicView):
+    @extend_schema(responses=OpenApiTypes.OBJECT)
+    def get(self, request):
+        """Análises comparativas guardadas no backoffice (só as publicadas)."""
+        from api.compare import comparison_summary
+        from entities.models import Comparison
+
+        from api.compare import limits
+
+        qs = Comparison.objects.filter(published=True).prefetch_related("entities")
+        return Response({"limits": limits(), "results": [comparison_summary(c) for c in qs]})
+
+
+class ComparisonDetailView(PublicView):
+    @extend_schema(responses=OpenApiTypes.OBJECT)
+    def get(self, request, pk: int):
+        """Uma análise guardada: configuração + dados calculados agora."""
+        from api import compare
+        from entities.models import Comparison
+
+        c = get_object_or_404(Comparison.objects.prefetch_related("entities"), pk=pk, published=True)
+        d0, d1 = compare.comparison_period(c)
+        ids = sorted(c.entities.values_list("pk", flat=True))
+        return Response({**compare.comparison_summary(c), "data": compare.compare(ids, d0, d1)})
+
+
+class SharingView(PublicView):
+    @extend_schema(responses=OpenApiTypes.OBJECT, parameters=[
+        OpenApiParameter("days", OpenApiTypes.INT), OpenApiParameter("since", OpenApiTypes.DATE),
+        OpenApiParameter("until", OpenApiTypes.DATE)])
+    def get(self, request):
+        """Notícias iguais entre meios: % partilhada por meio, matriz meio × meio e os grupos mais recentes."""
+        from api import compare, sharing
+
+        q = request.query_params
+        d0, d1 = compare.period(q.get("days"), q.get("since"), q.get("until"))
+        return Response(sharing.sharing(d0, d1))
+

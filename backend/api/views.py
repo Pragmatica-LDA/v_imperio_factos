@@ -24,7 +24,7 @@ from core import parameters
 from core.models import AuditLog, Parameter
 from crawl.models import Article, ArticleLink, Fetch, TechnicalFailure, Version
 from duplicates.models import Cluster, ClusterMember
-from entities.models import Entity, EntityAlias
+from entities.models import Comparison, Entity, EntityAlias
 from entities.normalize import normalize
 from sources.models import DiscoveryRun, EntryPoint, Site
 from topics.models import Edition, Topic
@@ -400,3 +400,16 @@ class AuditLogViewSet(ReadOnlyViewSet):
     queryset = AuditLog.objects.select_related("actor")
     serializer_class = s.AuditLogSerializer
     filterset_class = filters.AuditLogFilter
+
+
+class ComparisonViewSet(AuditedModelViewSet):
+    """Backoffice: análises comparativas guardadas (o front-office lê-as em /api/front/comparisons/)."""
+
+    queryset = Comparison.objects.prefetch_related("entities")
+    serializer_class = s.ComparisonSerializer
+    filterset_fields = ["published"]
+
+    def perform_create(self, serializer):
+        serializer.validated_data["created_by"] = self.request.user if self.request.user.is_authenticated else None
+        super().perform_create(serializer)
+

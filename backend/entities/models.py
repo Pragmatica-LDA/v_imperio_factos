@@ -69,3 +69,25 @@ class ArticleEntity(models.Model):
     is_location = models.BooleanField(default=False)
     evidence = models.TextField(blank=True)
     debug = models.JSONField(default=dict, blank=True)
+
+
+class Comparison(models.Model):
+    """Análise comparativa guardada no backoffice: 2+ entidades num período. Guarda a configuração, não os números:
+    os dados são calculados na altura (api/compare.py), por isso acompanham as notícias novas."""
+
+    title = models.CharField(max_length=200)
+    description = models.TextField(blank=True)
+    entities = models.ManyToManyField(Entity, related_name="comparisons")
+    days = models.PositiveIntegerField(null=True, blank=True, help_text="Período móvel (últimos N dias); vazio = datas fixas")
+    since = models.DateField(null=True, blank=True, help_text="Início fixo (com 'até'); ignorado se houver 'dias'")
+    until = models.DateField(null=True, blank=True)
+    published = models.BooleanField(default=True, help_text="Visível no front-office")
+    created_by = models.ForeignKey("auth.User", null=True, blank=True, on_delete=models.SET_NULL, related_name="+")
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        ordering = ["-updated_at"]
+
+    def __str__(self):
+        return self.title

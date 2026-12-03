@@ -21,13 +21,23 @@ mesmo conteúdo conta várias vezes e distorce as estatísticas.
 - **Réplicas**: relação "derivada de" com a % de similaridade, não só sim/não. Um meio que pega no take e
   acrescenta 2 parágrafos fica abaixo do limiar, mas continua a ser derivado.
 
+### Notícias iguais entre meios (implementado)
+- **O quê**: `GET /api/front/sharing/?days|since|until` (público; página `#/iguais` do front-office) agrega os clusters
+  por meio: % das notícias de cada meio que têm uma igual noutro meio, originais (publicou primeiro) vs réplicas, matriz
+  A → B (% das notícias de A que também saíram em B, assimétrica) com a similaridade média do par, origem dos grupos e
+  os grupos mais recentes (`front.duplicates_clusters_limit`) com a % de cada membro.
+- **Similaridade de um par**: se um é o original, é a similaridade medida do outro; entre duas réplicas é uma
+  aproximação (o mínimo das duas similaridades com o original). Só meios activos; só clusters com ≥2 meios no período.
+- **Ficheiros-chave**: `backend/api/sharing.py`, `backend/tests/test_sharing.py`.
+- **Adicionado/alterado em**: 2026-12-03.
+
 ## Modelo de dados
 Conceptual:
 - **Cluster**: notícia original, origem identificada (Lusa, press release, desconhecida).
 - **Réplica**: cluster, notícia, % de similaridade.
 
 ## Endpoints
-`/api/duplicates/clusters/` (ver [backoffice](backoffice.md#endpoints)).
+`/api/duplicates/clusters/` (ver [backoffice](backoffice.md#endpoints)); `/api/front/sharing/` (público).
 
 ## Por fazer
 - Validar o limiar com mais clusters reais (smoke test: 4 clusters Lusa Observador+JN).

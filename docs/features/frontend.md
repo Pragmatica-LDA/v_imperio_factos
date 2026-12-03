@@ -47,6 +47,32 @@ edições, entidades, notícias.
 Tabela paginada com filtros (título, meio, tipo de peça, datas, tema, entidade). Pesquisa rápida no cabeçalho
 (entidades e aliases, temas, títulos).
 
+### Comparar (`#/comparar`, `#/comparar/<id>`)
+Comparação de entidades lado a lado (`pages/Compare.tsx`); mínimo, máximo, período por omissão e máximo de dias vêm
+de `limits` (`/compare/` e `/comparisons/`, parâmetros `compare.*`) e o tom médio é pintado com `thresholds.tone`. Estado no URL (`?e=12,34&days=30` ou
+`since`/`until`), actualizado com `replaceRoute` (sem scroll nem histórico), por isso partilhável. Topo: análises
+guardadas no backoffice (`/api/front/comparisons/`); selector de entidades (pesquisa `/api/front/search/`, chips,
+máx. 6) e de período (7/30/90 dias ou datas). Resultados (`/api/front/compare/`): quota de atenção, cabeçalho por
+entidade (notícias, quota, tom médio −1..+1), série diária sobreposta (SVG, hover), tom, tabela meio × entidade, temas
+partilhados e de cada um, tipo de peça/papéis/cargos, pares e notícias com várias. Cor por entidade (`--cmp-0…5`,
+≥ 4,5:1 sobre o papel) + traço distinto na série. Selector de período partilhado em `components/PeriodPicker.tsx`
+(presets acima de `max_days` escondidos). `#/comparar/<id>` mostra uma análise guardada com "Editar esta
+comparação". A página de entidade tem "Comparar com…".
+
+### Iguais (`#/iguais`)
+Notícias iguais entre meios (`pages/Sharing.tsx`, `/api/front/sharing/`), a partir dos clusters de duplicados
+(MinHash ≥ `duplicates.threshold`). Período no URL (`?days=` ou `since`/`until`). Resumo (% de notícias com uma igual
+noutro meio, notícias iguais, grupos, origem Lusa/agência/comunicado/desconhecida, nota sobre o método); por meio
+(% partilhada, originais vs réplicas); matriz meio × meio em heatmap (lê-se por linha: % das notícias de A que também
+saíram em B, assimétrica; em pequeno a similaridade média); grupos mais recentes com o original e a % de igualdade de
+cada réplica.
+
+### Meios dinâmicos
+Os meios mostrados vêm de `/api/front/sites/` (só `Site.active`; `listed` = mais de `front.site_min_articles`
+notícias), carregados uma vez pelo hook `useSites()` (`frontend/src/sites.ts`): cabeçalho, filtro "Meio" do Arquivo e
+tabela meio × entidade do Comparar. A homepage recebe `latest_by_site` já filtrado (activos + listed) e só o ordena.
+`format.ts` `SITES` fica com os rótulos curtos e a ordem editorial (`SITE_ORDER`); o nome oficial vem da API.
+
 ### Acesso
 Público, sem login (desde 2026-11-30). Os endpoints `/api/front/*` herdam de `front.PublicView` (`AllowAny`, sem
 autenticação, para um token antigo ou uma sessão do admin nunca darem 401/403). O resto da API (`/api/`, backoffice)
@@ -58,6 +84,8 @@ continua autenticado.
   (60 s, fila `maintenance`), guardado por 2 × `cache.front_s`.
 - `GET /api/front/articles/?q&site&topic&entity&piece_type&since&until&limit&offset`
 - `GET /api/front/articles/<id>/`, `/api/front/entities/<id>/`, `/api/front/topics/<id>/`, `/api/front/search/?q`
+- `GET /api/front/compare/?e&days|since&until`, `/api/front/comparisons/` (`{limits, results}`), `/api/front/comparisons/<id>/`
+- `GET /api/front/sites/`, `/api/front/sharing/?days|since&until`
 
 ## Ficheiros-chave
 `backend/api/front.py`, `backend/api/tasks.py`, `backend/tests/test_front.py` (11 testes);
@@ -71,5 +99,8 @@ continua autenticado.
 - Build de produção e servir o frontend fora do Vite.
 
 ## Notas e limitações
+- **Meios**: quais aparecem vem da API (meios activos no backoffice, ver "Meios dinâmicos"); `format.ts` (`SITES`,
+  `SITE_ORDER`) dá o rótulo curto e a ordem, e `styles.css` a cor (`--<slug>`, `.site-<slug>`). Um meio novo sem estas
+  entradas aparece no fim, com rótulo derivado do slug e sem cor.
 - Uso interno. Fontes (Newsreader, Instrument Sans, JetBrains Mono) via Google Fonts.
 - O overview a frio leva ~12 s na BD em Docker local; por isso é pré-calculado.

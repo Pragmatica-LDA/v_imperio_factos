@@ -11,7 +11,7 @@ from core import parameters
 from core.models import AuditLog, Parameter
 from crawl.models import ArticleLink, Article, ArticleURL, Fetch, TechnicalFailure, Version
 from duplicates.models import Cluster, ClusterMember
-from entities.models import ArticleEntity, Entity, EntityAlias
+from entities.models import ArticleEntity, Comparison, Entity, EntityAlias
 from sources.models import DiscoveryRun, EntryPoint, Site
 from topics.models import ArticleTopic, Edition, Topic
 
@@ -301,3 +301,33 @@ class AuditLogSerializer(serializers.ModelSerializer):
 class TaskQueuedSerializer(serializers.Serializer):
     task_id = serializers.CharField()
     queue = serializers.CharField()
+
+
+class ComparisonSerializer(serializers.ModelSerializer):
+    """Análise comparativa guardada. Período: `days` (móvel) ou `since` + `until` (fixo)."""
+
+    entities = serializers.PrimaryKeyRelatedField(many=True, queryset=Entity.objects.all())
+
+    class Meta:
+        model = Comparison
+        fields = ["id", "title", "description", "entities", "days", "since", "until", "published",
+                  "created_by", "created_at", "updated_at"]
+        read_only_fields = ["created_by", "created_at", "updated_at"]
+
+    def validate(self, attrs):
+        from core import parameters
+
+        ents = attrs.get("entities", getattr(self.instance, "entities", None))
+        n = len(ents) if isinstance(ents, list) else (ents.count() if ents is not None else 0)
+        max_n = int(parameters.get("compare.max_entities"))
+        if not 2 <= n <= max_n:
+            raise serializers.ValidationError({"entities": f"entre 2 e {max_n} entidades"})
+        days = attrs.get("days", getattr(self.instance, "days", None))
+        since = attrs.get("since", getattr(self.instance, "since", None))
+        until = attrs.get("until", getattr(self.instance, "until", None))
+        if not days and not (since and until):
+            raise serializers.ValidationError({"days": "indica 'days' ou 'since' + 'until'"})
+        if not days and since > until:
+            raise serializers.ValidationError({"until": "'until' tem de ser ≥ 'since'"})
+        return attrs
+

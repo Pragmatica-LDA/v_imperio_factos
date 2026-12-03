@@ -21,6 +21,7 @@ export default function EntityPage({ id }: { id: number }) {
         <h1 className="detail-title">{e.name}</h1>
         {e.positions.length > 0 && <p className="detail-lead">{e.positions.join(' · ')}</p>}
         {e.aliases.length > 0 && <p className="muted">Também: {e.aliases.join(', ')}</p>}
+        <a className="btn-outline" href={href.compare({ e: [e.id] })}>Comparar com…</a>
       </header>
 
       <div className="stat-row">

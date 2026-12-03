@@ -14,6 +14,7 @@ router.register("links", views.ArticleLinkViewSet, basename="link")
 router.register("failures", views.FailureViewSet, basename="failure")
 router.register("parameters", views.ParameterViewSet, basename="parameter")
 router.register("entities", views.EntityViewSet, basename="entity")
+router.register("comparisons", views.ComparisonViewSet, basename="comparison")
 router.register("topics", views.TopicViewSet, basename="topic")
 router.register("analyses", views.AnalysisViewSet, basename="analysis")
 router.register("duplicates/clusters", views.ClusterViewSet, basename="cluster")
@@ -28,5 +29,10 @@ urlpatterns = [
     path("front/entities/<int:pk>/", front.EntityDetailView.as_view(), name="front-entity"),
     path("front/topics/<int:pk>/", front.TopicDetailView.as_view(), name="front-topic"),
     path("front/search/", front.SearchView.as_view(), name="front-search"),
+    path("front/sites/", front.SitesView.as_view(), name="front-sites"),
+    path("front/sharing/", front.SharingView.as_view(), name="front-sharing"),
+    path("front/compare/", front.CompareView.as_view(), name="front-compare"),
+    path("front/comparisons/", front.ComparisonListView.as_view(), name="front-comparisons"),
+    path("front/comparisons/<int:pk>/", front.ComparisonDetailView.as_view(), name="front-comparison"),
     *router.urls,
 ]
