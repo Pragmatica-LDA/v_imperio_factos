@@ -563,6 +563,19 @@ class ArticleDetailView(PublicView):
                 cluster.append({**c, "similarity": mates[c["id"]].similarity,
                                 "is_original": mates[c["id"]].is_original})
         content = version.content if version else {}
+        from api.annotate import annotate
+        from entities.models import EntityAlias
+
+        aliases: dict[int, list[str]] = defaultdict(list)
+        for eid, alias in EntityAlias.objects.filter(entity_id__in={e["id"] for e in entities}).values_list(
+                "entity_id", "alias"):
+            aliases[eid].append(alias)
+        marks = annotate(version.text if version else "", entities, aliases, sources,
+                         min_excerpt=int(P("front.annotate_min_excerpt")))
+        for e, n in zip(entities, marks["entity_counts"]):
+            e["mentions_in_text"] = n
+        for s, ok in zip(sources, marks["sources_located"]):
+            s["located"] = ok
         return Response({
             **card,
             "lead": content.get("lead") or content.get("subtitle") or "",
@@ -573,6 +586,7 @@ class ArticleDetailView(PublicView):
                          "version_number": an.version.number, "piece_type_reasoning": an.piece_type_reasoning,
                          "ai_indicator": an.ai_indicator, "debug": an.debug} if an else None,
             "entities": entities, "topics_full": topics, "sources": sources,
+            "text_marks": marks["paragraphs"],
             "versions": list(article.versions.order_by("number").values("number", "created_at", "change_ratio",
                                                                        "word_count")),
             "duplicates": cluster,

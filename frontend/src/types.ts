@@ -121,9 +121,12 @@ export type ArticleDetail = Omit<Card, 'entities'> & {
     sentiment_score: number | null
     evidence: string
     is_location: boolean
+    mentions_in_text?: number
   }[]
+  // Texto partido em parágrafos e troços marcados: `e` = índice em `entities`, `s` = índices em `sources`.
+  text_marks?: { t: string; e: number | null; s: number[] }[][]
   topics_full: { id: number; name: string; weight: number; parent: string | null; edition: string | null; temperature: number }[]
-  sources: { type: string; name: string; partial_attribute: string; excerpt: string; entity_id: number | null }[]
+  sources: { type: string; name: string; partial_attribute: string; excerpt: string; entity_id: number | null; located?: boolean }[]
   versions: { number: number; created_at: string; change_ratio: number; word_count: number }[]
   duplicates: (Card & { similarity: number; is_original: boolean })[]
   related: { same_topic: Related[]; other_topics: Related[] }

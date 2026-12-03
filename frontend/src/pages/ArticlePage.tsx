@@ -1,13 +1,14 @@
 import { useState } from 'react'
 import { useApi } from '../api'
 import { AiTag, ArticleRow, Empty, ErrorBox, Kicker, Loading, SiteTag, ToneDot } from '../components/ui'
-import { dateTime, ENTITY_TYPE, PIECE, SOURCE_TYPE } from '../format'
+import { dateTime, ENTITY_TYPE, mainRole, PIECE, ROLE_LABEL, SOURCE_TYPE } from '../format'
 import { href } from '../router'
 import type { ArticleDetail, Related } from '../types'
 
 export default function ArticlePage({ id }: { id: number }) {
   const { data: a, error, reload } = useApi<ArticleDetail>(`/api/front/articles/${id}/`)
   const [showText, setShowText] = useState(false)
+  const [marks, setMarks] = useState({ ent: true, src: true })
   if (!a || a.id !== id) return error ? <ErrorBox error={error} retry={reload} /> : <Loading />
   const people = a.entities.filter((e) => !e.is_location)
   const places = a.entities.filter((e) => e.is_location)
@@ -66,7 +67,10 @@ export default function ArticlePage({ id }: { id: number }) {
                         <a href={href.entity(e.id)}>{e.name}</a>
                         <small>{ENTITY_TYPE[e.type] ?? e.type}{e.position ? ` · ${e.position}` : ''}</small>
                       </td>
-                      <td>{e.roles.join(', ')}</td>
+                      <td>
+                        {e.roles.map((r) => ROLE_LABEL[r] ?? r).join(', ')}
+                        {e.mentions_in_text ? <small>{e.mentions_in_text}× no texto</small> : null}
+                      </td>
                       <td><ToneDot tone={e.sentiment} /> {e.sentiment}</td>
                       <td className="evidence">{e.evidence}</td>
                     </tr>
@@ -96,6 +100,7 @@ export default function ArticlePage({ id }: { id: number }) {
                       {s.partial_attribute && <em> — {s.partial_attribute}</em>}
                     </span>
                     {s.excerpt && <q>{s.excerpt}</q>}
+                    {s.excerpt && s.located === false && <small className="muted"> (não encontrado no texto)</small>}
                   </li>
                 ))}
               </ul>
@@ -104,8 +109,20 @@ export default function ArticlePage({ id }: { id: number }) {
 
           <section>
             <Kicker>Texto</Kicker>
+            {a.text_marks && (
+              <div className="mark-legend" role="group" aria-label="Marcações no texto">
+                <label><input type="checkbox" checked={marks.ent} onChange={(e) => setMarks({ ...marks, ent: e.target.checked })} /> Entidades, pelo papel:</label>
+                <span className="mk-ent role-visado">visado/acusado</span>
+                <span className="mk-ent role-fonte">fonte/citado</span>
+                <span className="mk-ent role-mencionado">mencionado</span>
+                <label><input type="checkbox" checked={marks.src} onChange={(e) => setMarks({ ...marks, src: e.target.checked })} /> <span className="mk-src">Fontes citadas</span></label>
+                <small className="muted">Os papéis são da notícia inteira; a marca mostra onde a entidade aparece.</small>
+              </div>
+            )}
             <div className={`fulltext ${showText ? 'open' : ''}`}>
-              {a.text.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)}
+              {a.text_marks
+                ? a.text_marks.map((par, i) => <p key={i}>{par.map((seg, j) => <Segment key={j} seg={seg} a={a} marks={marks} />)}</p>)
+                : a.text.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)}
             </div>
             <button type="button" className="link-btn" onClick={() => setShowText((v) => !v)}>
               {showText ? 'Recolher' : `Mostrar o texto todo (${a.word_count} palavras)`}
@@ -173,3 +190,25 @@ function RelatedList({ title, items, empty, note }: { title: string; items: Rela
     </section>
   )
 }
+
+/** Um troço do texto: entidade (link, cor pelo papel) e/ou fonte citada (realce), conforme as marcações ligadas. */
+function Segment({ seg, a, marks }: {
+  seg: { t: string; e: number | null; s: number[] }
+  a: ArticleDetail
+  marks: { ent: boolean; src: boolean }
+}) {
+  let node: React.ReactNode = seg.t
+  const ent = marks.ent && seg.e !== null ? a.entities[seg.e] : null
+  if (ent) {
+    const role = mainRole(ent.roles)
+    const title = `${ent.name} · ${ent.roles.map((r) => ROLE_LABEL[r] ?? r).join(', ') || 'sem papel'}${ent.sentiment ? ` · tom ${ent.sentiment}` : ''}`
+    node = <a href={href.entity(ent.id)} className={`mk-ent role-${role}`} title={title}>{node}</a>
+  }
+  const srcs = marks.src ? seg.s.map((i) => a.sources[i]).filter(Boolean) : []
+  if (srcs.length) {
+    const title = srcs.map((s) => `Fonte ${SOURCE_TYPE[s.type] ?? s.type}${s.name ? `: ${s.name}` : ''}${s.partial_attribute ? ` (${s.partial_attribute})` : ''}`).join('\n')
+    node = <mark className={`mk-src src-bg-${srcs[0].type}`} title={title}>{node}</mark>
+  }
+  return <>{node}</>
+}
+

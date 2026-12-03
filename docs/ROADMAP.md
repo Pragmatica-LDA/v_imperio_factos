@@ -3,6 +3,13 @@
 Registo cronológico do que foi sendo feito. Mais recente primeiro.
 Cada entrada resume a sessão; o detalhe vive em `docs/features/<area>.md`.
 
+## 2026-12-03 — Marcações de entidades e fontes no texto da notícia
+No detalhe da notícia, as entidades ficam sublinhadas onde aparecem (cor pelo papel, tooltip com papéis e tom; pessoas
+também pelo apelido) e os trechos de cada fonte citada ficam realçados, com legenda para ligar/desligar. Contagem de
+menções no texto e aviso das fontes não encontradas. `backend/api/annotate.py`, campo `text_marks`.
+- Áreas: [frontend](features/frontend.md#marcações-no-texto-implementado)
+- Commits: —
+
 ## 2026-12-03 — Pesquisa no Typesense
 A pesquisa do front-office (cabeçalho e selector da comparação) passa ao Typesense: ignora acentos ("andre" → André
 Ventura) e tolera erros ("montenrgro" → Luís Montenegro). Serviço novo nos dois compose, sincronização periódica

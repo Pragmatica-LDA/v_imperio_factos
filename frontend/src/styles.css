@@ -331,6 +331,19 @@ button { font: inherit; cursor: pointer; }
 .fulltext.open { max-height: none; }
 .fulltext p { margin: 0 0 0.9em; }
 
+/* Marcações no texto da notícia: entidades (sublinhado pela cor do papel) e fontes citadas (realce). */
+.mark-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0 0 12px; font: 0.8rem var(--sans); }
+.mark-legend label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+.mark-legend small { flex-basis: 100%; }
+.mk-ent { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; text-decoration-color: var(--neu); }
+.mk-ent:hover { background: var(--paper-2); }
+.mk-ent.role-visado, .mk-ent.role-acusado, .mk-ent.role-vitima { text-decoration-color: var(--neg); }
+.mk-ent.role-fonte, .mk-ent.role-citado, .mk-ent.role-entrevistado, .mk-ent.role-autor_opiniao { text-decoration-color: var(--pos); }
+.mk-ent.role-mencionado { text-decoration-color: var(--neu); text-decoration-style: dotted; }
+.mark-legend .mk-ent { padding: 0 2px; }
+.mk-src { background: rgba(229, 161, 0, 0.22); color: inherit; padding: 1px 0; border-radius: 2px; }
+.mk-src.src-bg-anonima { background: rgba(168, 38, 44, 0.14); }
+
 .versions-list { list-style: none; padding: 0; margin: 0; font-size: 0.84rem; }
 .versions-list li { padding: 3px 0; }
 

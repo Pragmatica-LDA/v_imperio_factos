@@ -38,6 +38,21 @@ Resumo, entidades com papel/tom/justificação, locais, fontes citadas, texto in
 de origem), **mesmo tema** e **outros temas, mesmas pessoas** (entidades partilhadas pesadas pelo IDF, ≥
 `front.story_min_shared`), link para o original.
 
+#### Marcações no texto (implementado)
+- **O quê**: no texto da notícia, cada entidade aparece sublinhada onde é referida, com a cor do papel principal
+  (vermelho = visado/acusado/vítima, verde = fonte/citado/entrevistado/autor de opinião, pontilhado = mencionado; tooltip
+  com papéis e tom; link para a entidade), e o trecho de onde saiu cada **fonte citada** fica realçado (tooltip com o
+  tipo e o nome). Legenda com interruptores para ligar/desligar entidades e fontes. A tabela "Quem aparece e como" mostra
+  quantas vezes cada entidade aparece no texto; as fontes cujo excerto não se encontra ficam com "(não encontrado no texto)".
+- **Como** (`backend/api/annotate.py`, campo `text_marks` do detalhe): procura sem acentos nem maiúsculas o
+  `name_in_text`, o nome canónico e os aliases; siglas curtas (CP, IL, PS) só em maiúsculas e como palavra inteira;
+  pessoas também pelo apelido (≥4 letras, com maiúscula, único entre as pessoas da notícia); o nome mais comprido ganha
+  ("Infraestruturas de Portugal" em vez de "Portugal"). Fontes: o `excerpt`, partido nas reticências, cada parte com
+  pelo menos `front.annotate_min_excerpt` (15) caracteres.
+- **Limitação**: os papéis são da notícia inteira; a análise não diz que frase justifica cada papel, por isso a marca
+  mostra onde a entidade aparece, não a prova do papel. Para isso seria preciso mudar o prompt (evidência por papel).
+- **Adicionado/alterado em**: 2026-12-03.
+
 ### Entidade (`#/entidade/<id>`) e tema (`#/tema/<id>`)
 Entidade: notícias, tom das menções, por meio, série diária (`front.entity_days`), papéis, cargos, entidades que
 aparecem com ela, temas. Tema: caminho, temperatura e histórico, série diária, subtemas (incluídos nas contagens),

@@ -113,6 +113,7 @@ DEFAULTS: dict[str, tuple[object, str]] = {
     "search.articles_limit": (8, "Nº de notícias na pesquisa rápida"),
     "search.timeout_s": (5, "Timeout dos pedidos ao Typesense (segundos)"),
     "search.import_batch": (1000, "Documentos por lote na sincronização do Typesense"),
+    "front.annotate_min_excerpt": (15, "Caracteres mínimos de cada parte do excerto de uma fonte para a marcar no texto"),
     "front.duplicates_clusters_limit": (40, "Nº de grupos de notícias iguais listados em #/iguais"),
     "compare.max_entities": (6, "Máximo de entidades numa comparação"),
     "compare.default_days": (30, "Período por omissão de uma comparação (dias)"),

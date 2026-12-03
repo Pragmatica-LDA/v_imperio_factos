@@ -79,6 +79,14 @@ export const ENTITY_TYPE: Record<string, string> = {
   outro: 'Outro',
 }
 
+// Papel que dá a cor à marcação da entidade no texto (o primeiro desta lista que a entidade tiver).
+export const ROLE_PRIORITY = ['acusado', 'visado', 'vitima', 'fonte', 'citado', 'entrevistado', 'autor_opiniao', 'mencionado']
+export const ROLE_LABEL: Record<string, string> = {
+  acusado: 'acusado', visado: 'visado', vitima: 'vítima', fonte: 'fonte', citado: 'citado',
+  entrevistado: 'entrevistado', autor_opiniao: 'autor de opinião', mencionado: 'mencionado',
+}
+export const mainRole = (roles: string[]) => ROLE_PRIORITY.find((r) => roles.includes(r)) ?? 'mencionado'
+
 export const SOURCE_TYPE: Record<string, string> = {
   anonima: 'Anónima',
   oficial: 'Oficial',
